@@ -1,0 +1,188 @@
+.stars,
+.win,
+.transition {
+  position: absolute;
+  inset: 0;
+  z-index: 7;
+  display: grid;
+  justify-items: center;
+  pointer-events: none;
+}
+.stars i,
+.spark {
+  position: absolute;
+  width: 4cqw;
+  aspect-ratio: 1;
+  background: white;
+  clip-path: polygon(
+    50% 0,
+    62% 38%,
+    100% 50%,
+    62% 62%,
+    50% 100%,
+    38% 62%,
+    0 50%,
+    38% 38%
+  );
+  animation: shine 0.88s both;
+}
+.win {
+  background: var(--shade);
+  animation: fade 0.35s 1.65s both;
+  pointer-events: auto;
+}
+.title {
+  position: absolute;
+  top: 11%;
+  font: 900 6.3cqw/1 Nunito;
+  text-align: center;
+  color: white;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 1cqw var(--ink);
+  animation: bounce 0.5s 1.8s both;
+}
+.title strong {
+  display: block;
+  color: #ffda90;
+  font: 900 11cqw/1.1 Nunito;
+  transform: rotate(-4deg);
+  text-shadow: 0 1cqw #b66314;
+  -webkit-text-stroke: 1.6cqw var(--ink);
+}
+.photo {
+  position: absolute;
+  top: 27%;
+  height: 44%;
+  aspect-ratio: 0.69;
+  border: 1.3cqw solid #fff4d8;
+  box-shadow:
+    -1cqw 0.6cqw #e5c199,
+    1cqw 1cqw #bb8458;
+  animation: photo 0.7s 1.95s both;
+}
+.crop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.picture {
+  position: absolute;
+  height: 100%;
+  aspect-ratio: 1;
+  left: 50%;
+  transform: translateX(-50%);
+  background-size: 100% 128%;
+  background-position: bottom;
+}
+.before {
+  position: absolute;
+  inset: 0;
+  animation: wipe 0.95s 3.2s both;
+}
+.before img {
+  position: absolute;
+}
+.clip,
+.broom {
+  position: absolute;
+  filter: drop-shadow(0 0 2px white);
+  transform: rotate(-15deg);
+  width: 10%;
+  left: 5%;
+  top: -6%;
+}
+.broom {
+  left: 87%;
+  top: 80%;
+  width: 21%;
+  transform: rotate(17deg);
+}
+.win button {
+  position: absolute;
+  top: 80%;
+  animation: bounce 0.4s 2.2s both;
+}
+.win button:disabled {
+  opacity: 1;
+}
+.spark {
+  width: 3cqw;
+  animation: shine 0.88s both 3;
+  pointer-events: none;
+}
+.flying {
+  width: 7cqw;
+  position: absolute;
+  top: 81%;
+  animation: fly 0.8s both;
+  pointer-events: none;
+}
+.transition {
+  z-index: 12;
+  place-items: center;
+  background: #ffdbac;
+  font: 900 14cqw/1 Nunito;
+  color: white;
+  -webkit-text-stroke: 2cqw #965222;
+  paint-order: stroke fill;
+  animation: fade 0.24s both;
+}
+@keyframes fly {
+  0% {
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(var(--x)) rotateY(360deg);
+  }
+  100% {
+    top: clamp(8px, calc(10cqh - 8cqw), 12cqw);
+    transform: translate(-41cqw, 2cqw) rotateY(720deg);
+    opacity: 0;
+  }
+}
+@keyframes shine {
+  0%,
+  100% {
+    scale: 0;
+    opacity: 0;
+  }
+  50% {
+    scale: 1.2;
+    opacity: 1;
+    rotate: 90deg;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes photo {
+  from {
+    transform: scale(0.3) rotate(25deg);
+    opacity: 0;
+  }
+  65% {
+    transform: scale(1.14) rotate(-7deg);
+  }
+}
+@keyframes bounce {
+  from {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.1);
+  }
+}
+@keyframes wipe {
+  from {
+    clip-path: inset(0);
+  }
+  to {
+    clip-path: inset(0 0 100% 0);
+  }
+}

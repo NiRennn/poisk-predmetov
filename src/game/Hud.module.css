@@ -1,0 +1,465 @@
+.hud {
+  position: absolute;
+  top: clamp(8px, calc(10cqh - 8cqw), 12cqw);
+  left: 5%;
+  width: 90%;
+  font:
+    900 3.5cqw/1 Nunito,
+    sans-serif;
+  color: var(--ink);
+  pointer-events: none;
+}
+.hud button {
+  pointer-events: auto;
+  min-height: 0;
+  padding: 0;
+  border-radius: 1.6cqw;
+  color: inherit;
+  font: inherit;
+}
+.hud button:disabled {
+  opacity: 1;
+}
+.hud header {
+  height: 10cqw;
+  padding: 0;
+  position: relative;
+}
+.hud header strong {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  color: white;
+  text-transform: uppercase;
+  font-size: 4.5cqw;
+  -webkit-text-stroke: 0.72cqw #4e282e;
+  paint-order: stroke fill;
+  text-shadow: 0 0.45cqw #552e32;
+}
+.hud header span {
+  position: relative;
+  background: var(--paper);
+  border: var(--edge);
+  border-radius: 3cqw;
+  padding: 0.55cqw 2cqw 0.55cqw 7cqw;
+  box-shadow: var(--lift);
+}
+.hud header span > svg {
+  position: absolute;
+  left: -0.6cqw;
+  top: -1.3cqw;
+  width: 7cqw;
+}
+
+.hud header button {
+  width: 9cqw;
+  height: 9cqw;
+  background: var(--paper);
+  border: var(--edge);
+  box-shadow: var(--lift);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin-right: -1cqw;
+}
+.hud header button svg {
+  width: 6cqw;
+}
+.boxes {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 1%;
+  height: 23cqw;
+}
+.boxes > div {
+  width: 29.5%;
+  position: relative;
+}
+.box,
+.empty,
+.locked {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: 0.4cqw solid transparent;
+  box-shadow: none;
+}
+.locked {
+  color: #403838;
+}
+.box b,
+.locked b {
+  position: absolute;
+  left: -4%;
+  width: 108%;
+  top: 12%;
+  height: 28%;
+  border: 0.35cqw solid #795e50;
+  border-radius: 0.8cqw;
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+  box-shadow: 0 0.4cqw 0.5cqw #66493459;
+  font:
+    900 3.55cqw/1 Nunito,
+    sans-serif;
+}
+.locked b {
+  background: linear-gradient(#c9c9c9, #aaa);
+  font-size: 2.8cqw;
+}
+.locked > svg {
+  position: absolute;
+  width: 28%;
+  left: 36%;
+  bottom: 13%;
+}
+.box > img {
+  position: absolute;
+  left: 24%;
+  width: 52%;
+  height: 53%;
+  object-fit: contain;
+  top: 39%;
+}
+.box i,
+.box span {
+  position: absolute;
+  border: 0.32cqw solid #63443b;
+  box-shadow: 0 0.3cqw 0.4cqw #4d342055;
+}
+.box i {
+  right: -6%;
+  top: -6%;
+  width: 5cqw;
+  height: 5cqw;
+  border-radius: 50%;
+  background: #ffeacb;
+  font: 900 4cqw/1 Georgia;
+}
+.box span {
+  bottom: -5%;
+  right: -6%;
+  padding: 0.9cqw 1.65cqw;
+  border-radius: 1.55cqw;
+  background: linear-gradient(#86b99a, #497e65);
+  color: #fff;
+  font:
+    900 4cqw/1 Nunito,
+    sans-serif;
+  -webkit-text-stroke: 0.72cqw #304f3b;
+  paint-order: stroke fill;
+  box-shadow:
+    inset 0 0.45cqw #ffffff80,
+    0 0.3cqw 0.4cqw #4d342055;
+}
+
+.tray {
+  margin: 3.1cqw auto 0;
+  width: 82%;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1cqw;
+  background: var(--paper);
+  border: var(--edge);
+  box-shadow:
+    inset 0 -0.85cqw #e3bf91,
+    0 0.4cqw 0.4cqw #4321224d;
+  padding: 1.3cqw 1.4cqw 1.8cqw;
+  border-radius: 3cqw;
+}
+.tray > * {
+  aspect-ratio: 1;
+  border-radius: 1.3cqw;
+  background: var(--pocket);
+  box-shadow: inset 0 0.3cqw 0.6cqw #4738214d;
+  border: 0.28cqw solid #c6a37b;
+}
+.tray button {
+  background: linear-gradient(#cbc4b7, #aba69a);
+  border-color: #806e59;
+}
+.tray svg {
+  width: 62%;
+  vertical-align: middle;
+}
+.tray img {
+  width: 100%;
+  display: block;
+}
+.samples {
+  padding: 2cqw;
+  border-radius: 4cqw;
+  background: var(--pocket);
+  box-shadow: var(--inlay);
+  gap: 1cqw;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.samples img {
+  width: 100%;
+}
+
+.lid,
+.check {
+  display: none;
+  pointer-events: none;
+}
+[data-closed] {
+  z-index: 2;
+  --closing: 1120ms;
+}
+.lid {
+  position: absolute;
+  inset: -3% -5% auto;
+  width: 110%;
+  height: 38%;
+  z-index: 3;
+  filter: drop-shadow(0 0.55cqw 0.38cqw #41221160);
+}
+.empty .lid,
+[data-closed] .lid {
+  display: block;
+}
+[data-closed] .lid {
+  animation: cover var(--closing) both linear;
+}
+[data-closed] .contents img {
+  animation: sink var(--closing) both;
+}
+[data-closed] .box > b,
+[data-closed] .mouth {
+  animation: hideLabel var(--closing) both;
+}
+[data-closed] .box > img,
+[data-closed] .box > i,
+[data-closed] .box > span {
+  animation: fadeLabel var(--closing) both;
+}
+[data-closed] .check {
+  display: block;
+  position: absolute;
+  width: 43%;
+  top: 46%;
+  left: 28%;
+  animation: stamp var(--closing) both;
+}
+[data-closed] .box {
+  transform-origin: 50% 95%;
+  animation: pack var(--closing) both;
+}
+@keyframes sink {
+  0%,
+  8% {
+    translate: 0 0;
+  }
+  32%,
+  100% {
+    translate: 0 130%;
+  }
+}
+@keyframes cover {
+  0%,
+  12% {
+    transform: translateY(-215%) rotate(-7deg);
+    opacity: 0;
+  }
+  24% {
+    transform: translateY(-184%) rotate(-4deg);
+    opacity: 1;
+  }
+  36% {
+    transform: translateY(-132%) rotate(-2deg);
+  }
+  49% {
+    transform: translateY(0);
+  }
+  55% {
+    transform: translateY(-13%);
+  }
+  62%,
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes hideLabel {
+  0%,
+  46% {
+    opacity: 1;
+  }
+  49%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes fadeLabel {
+  0%,
+  33% {
+    opacity: 1;
+  }
+  46%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes stamp {
+  0%,
+  47% {
+    scale: 0;
+  }
+  58% {
+    scale: 1.2;
+  }
+  67%,
+  100% {
+    scale: 1;
+  }
+}
+@keyframes pack {
+  0%,
+  48% {
+    transform: none;
+    opacity: 1;
+  }
+  52% {
+    transform: scale(1.05, 0.93);
+  }
+  61% {
+    transform: scale(0.99, 1.02);
+  }
+  68%,
+  80% {
+    transform: none;
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-23%) scale(0.58);
+    opacity: 0;
+  }
+}
+.hud:has(+ [role="presentation"]) header span,
+.hud[data-dim] header span {
+  z-index: 9;
+}
+@media (max-height: 660px) {
+  .hud {
+    top: 1cqw;
+  }
+}
+
+.box::before,
+.locked::before,
+.empty::before {
+  content: "";
+  position: absolute;
+  inset: 14% -0.4cqw -0.4cqw;
+  border: 0.4cqw solid #50352d;
+  border-radius: 0 0 1.6cqw 1.6cqw;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 2px, #976d4610 2px 3px),
+    repeating-linear-gradient(transparent 0 2px, #976d460b 2px 3px),
+    linear-gradient(
+      90deg,
+      #d9cbb9,
+      #eee6d9 8%,
+      #f2ebdf 55%,
+      #e7ded2 93%,
+      #cec3b3
+    );
+  box-shadow:
+    inset 0 -0.7cqw 0.8cqw #836a5636,
+    0 0.65cqw 0.7cqw #45281855;
+}
+.locked::before {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 2px, #3331 2px 3px),
+    repeating-linear-gradient(transparent 0 2px, #3331 2px 3px),
+    linear-gradient(90deg, #929292, #aaa 8%, #b2b2b2 55%, #aaa 93%, #929292);
+}
+.mouth {
+  position: absolute;
+  inset: -1.6% -4% auto;
+  height: 20%;
+  background: #5b4034;
+  clip-path: polygon(0 76%, 10% 0, 90% 0, 100% 76%, 100% 100%, 0 100%);
+}
+.mouth:before,
+.box .mouth:after {
+  content: "";
+  position: absolute;
+  inset: 8% 1% 0;
+  background: #fffaf0;
+  clip-path: inherit;
+}
+.locked .mouth:before {
+  background: linear-gradient(#d3d3d3, #a5a5a5);
+}
+.box .mouth:after {
+  inset: 20% 7% 15%;
+  background: linear-gradient(
+    90deg,
+    #d9c8ac,
+    #927c66 13%,
+    #b4a18c 52%,
+    #927c66 87%,
+    #e6d6c1
+  );
+  box-shadow: inset 0 0.7cqw 0.9cqw #43270c55;
+}
+.contents {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 88%;
+  height: 64%;
+  overflow: hidden;
+  pointer-events: none;
+}
+.contents img {
+  position: absolute;
+  filter: drop-shadow(0 1px 1px #44251455);
+  animation: settle 0.24s ease-out;
+}
+@keyframes settle {
+  0% {
+    translate: 0 12%;
+  }
+  55% {
+    translate: 0 -6%;
+  }
+}
+.box b,
+.locked b {
+  box-shadow:
+    inset 0 0.55cqw #fff,
+    0 0.52cqw 0.55cqw #51302255;
+}
+.box > img {
+  width: 44%;
+  left: 28%;
+  height: 47%;
+  top: 45%;
+  filter: drop-shadow(0 0.3cqw 0.22cqw #38231740);
+}
+
+.hud.previewHud {
+  position: static;
+  width: 100%;
+  display: grid;
+  place-items: center;
+}
+.previewHud .tray {
+  width: 94%;
+  margin: 0;
+}
+.previewBox {
+  width: 26cqw;
+  height: 23cqw;
+  transform: scale(1.23);
+}
+.previewHud button {
+  pointer-events: none;
+}

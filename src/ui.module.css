@@ -1,0 +1,220 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+body {
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+}
+main {
+  --paper: linear-gradient(#fff9e9, #ffedcd);
+  --line: #875335;
+  --edge: max(1px, 0.42cqw) solid var(--line);
+  --mint: linear-gradient(#78ad83, #467e62);
+  --pocket: #f3ddbd;
+  --shade: #341f19a8;
+  --lift: inset 0 0.65cqw #fff9, 0 0.65cqw #b77c50, 0 1.15cqw 1.7cqw #65341d42;
+  --inlay: inset 0 0.45cqw 0.85cqw #8a55282e, 0 0.35cqw #fff9;
+
+  height: 100vh;
+  height: var(--vh, 100dvh);
+  padding: max(env(safe-area-inset-top), var(--top, 0px))
+    max(env(safe-area-inset-right), var(--right, 0px))
+    max(env(safe-area-inset-bottom), var(--bottom, 0px))
+    max(env(safe-area-inset-left), var(--left, 0px));
+  display: grid;
+  place-items: center;
+  background: var(--cream);
+  color: var(--ink);
+  font: 600 16px/1.2 var(--font);
+  font-variant-numeric: tabular-nums;
+  container-type: size;
+}
+.menu,
+.game {
+  position: relative;
+  width: min(100%, 500px, 65cqh);
+  height: min(100%, 205cqw, 1000px);
+  background: var(--cream);
+  overflow: hidden;
+}
+.menu {
+  container-type: inline-size;
+  background-size: 100% 100%;
+  height: min(100%, 220cqw, 980px);
+}
+h1 {
+  position: absolute;
+  clip-path: inset(100%);
+}
+nav,
+header,
+footer,
+.boxes,
+label,
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav {
+  padding: 12px;
+}
+button {
+  color: inherit;
+  font: inherit;
+  background: var(--cream);
+  border: 0;
+  border-radius: 16px;
+  cursor: pointer;
+  min-height: 44px;
+  padding: 8px 16px;
+  transition: transform 0.12s;
+}
+button:hover {
+  filter: brightness(0.97);
+}
+button:focus-visible {
+  outline: 3px solid var(--accent);
+}
+button:active {
+  transform: scale(0.96);
+}
+button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.actions {
+  position: absolute;
+  bottom: 0;
+  height: 24%;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 3cqw;
+  width: 100%;
+}
+.actions button {
+  width: 63%;
+  height: min(14cqw, 10cqh);
+}
+.actions button + button {
+  height: min(12cqw, 8cqh);
+  font-size: 4.65cqw;
+}
+.actions svg {
+  width: 1em;
+}
+.list {
+  width: 100%;
+  display: grid;
+  gap: 2.5cqw;
+  font-size: 4.5cqw;
+}
+.list p,
+.list section,
+.list .row {
+  margin: 0;
+  border-radius: 3.5cqw;
+  padding: 2.6cqw;
+  background: var(--pocket);
+  box-shadow: var(--inlay);
+  line-height: 1.25;
+}
+.list small {
+  display: block;
+  font-weight: 600;
+  margin-top: 1cqw;
+}
+.list .row {
+  justify-content: start;
+  gap: 3cqw;
+  text-align: left;
+}
+.list .row:enabled {
+  background: var(--paper);
+  border: var(--edge);
+  box-shadow: var(--lift);
+}
+.row img {
+  width: 14cqw;
+  height: 13cqw;
+  object-fit: cover;
+  border-radius: 2.2cqw;
+  border: 1px solid #b98658;
+}
+.game {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: min(100%, 500px);
+  container-type: inline-size;
+}
+.loading {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  background: var(--cream) center/100% 100% no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  padding-bottom: 8%;
+  gap: 8px;
+}
+.loading span {
+  background: var(--paper);
+  border: var(--edge);
+  box-shadow: var(--lift);
+  border-radius: 5cqw;
+  padding: 2cqw 4cqw;
+  font-weight: 900;
+}
+.loading progress {
+  flex: none;
+  width: 68%;
+  accent-color: var(--accent);
+  height: 24px;
+}
+header,
+footer {
+  padding: 8px 12px;
+  gap: 8px;
+  flex: none;
+}
+progress {
+  width: 20%;
+  flex: 1;
+  accent-color: var(--accent);
+  height: 16px;
+}
+.playfield,
+.room {
+  position: absolute;
+  inset: 0;
+}
+canvas {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+  cursor: grab;
+}
+canvas:active {
+  cursor: grabbing;
+}
+.notice {
+  pointer-events: none;
+  position: absolute;
+  z-index: 4;
+  bottom: 8px;
+  background: var(--paper);
+  border: var(--edge);
+  box-shadow: var(--lift);
+  padding: 8px;
+  border-radius: 12px;
+  left: 5%;
+  text-align: center;
+  width: 90%;
+}

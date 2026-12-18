@@ -1,0 +1,29 @@
+{
+  "name": "cozy-sort",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest run",
+    "atlas": "node scripts/atlas.mjs",
+    "overlaps": "node scripts/overlaps.mjs"
+  },
+  "dependencies": {
+    "@fontsource/nunito": "^5.2.5",
+    "pixi.js": "^8.11.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3",
+    "sharp": "^0.34",
+    "typescript": "^5.8",
+    "vite": "^7",
+    "vitest": "^3.2"
+  }
+}
