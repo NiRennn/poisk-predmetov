@@ -1,3 +1,14 @@
+.rating {
+  font: 900 3.8cqw/1.2 var(--font);
+  text-wrap: balance;
+  padding: 2.6cqw;
+  border-radius: 3cqw;
+  background: #ffe0a6;
+}
+.rating div {
+  font-size: 5.7cqw;
+  margin-bottom: 1.5cqw;
+}
 .hud {
   position: absolute;
   top: clamp(8px, calc(10cqh - 8cqw), 12cqw);
@@ -19,6 +30,15 @@
 }
 .hud button:disabled {
   opacity: 1;
+}
+.hud[data-lesson="1"] [data-box="1"],
+.hud[data-lesson="2"] [data-cell="0"],
+.hud[data-lesson="3"] [data-box="0"] {
+  filter: drop-shadow(0 0 0.75cqw #fff6bd) drop-shadow(0 0 1.6cqw #ffc342);
+}
+.hud[data-lesson="2"] [data-cell="0"] {
+  background: #fff3bb;
+  border-color: #b97632;
 }
 .hud header {
   height: 10cqw;
@@ -75,6 +95,14 @@
 .boxes > div {
   width: 29.5%;
   position: relative;
+}
+.hud[data-practice] .boxes {
+  justify-content: center;
+  gap: 7%;
+}
+.hud[data-practice] .tray {
+  width: 60%;
+  grid-template-columns: repeat(5, 1fr);
 }
 .box,
 .empty,
@@ -184,6 +212,10 @@
 .tray svg {
   width: 62%;
   vertical-align: middle;
+}
+.tray img,
+.samples img {
+  filter: drop-shadow(0 0 0.18cqw #5c30229e);
 }
 .tray img {
   width: 100%;
@@ -420,7 +452,7 @@
 }
 .contents img {
   position: absolute;
-  filter: drop-shadow(0 1px 1px #44251455);
+  filter: drop-shadow(0 0 0.14cqw #5c30228a) drop-shadow(0 1px 1px #44251455);
   animation: settle 0.24s ease-out;
 }
 @keyframes settle {
@@ -442,7 +474,8 @@
   left: 28%;
   height: 47%;
   top: 45%;
-  filter: drop-shadow(0 0.3cqw 0.22cqw #38231740);
+  filter: drop-shadow(0 0 0.18cqw #5c30229e)
+    drop-shadow(0 0.3cqw 0.22cqw #38231740);
 }
 
 .hud.previewHud {

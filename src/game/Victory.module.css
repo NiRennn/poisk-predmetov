@@ -52,13 +52,71 @@
 .photo {
   position: absolute;
   top: 27%;
-  height: 44%;
+  height: 41%;
   aspect-ratio: 0.69;
   border: 1.3cqw solid #fff4d8;
   box-shadow:
     -1cqw 0.6cqw #e5c199,
     1cqw 1cqw #bb8458;
   animation: photo 0.7s 1.95s both;
+}
+.awards {
+  position: absolute;
+  top: 69%;
+  font-size: min(10cqw, 8cqh);
+}
+.nap {
+  position: absolute;
+  left: 34%;
+  bottom: 8%;
+  width: 32%;
+  height: 28%;
+  animation: fade 0.5s 3.9s both;
+}
+.kitten {
+  position: absolute;
+  right: 4%;
+  bottom: 28%;
+  width: 27%;
+  height: 17%;
+  animation: cheer 2.65s 1.8s both;
+}
+.nap img,
+.kitten img {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  translate: -50% 0;
+  object-fit: contain;
+  filter: drop-shadow(0 1cqw 0.9cqw #522c2259);
+}
+.nap img {
+  height: 68%;
+  animation: breathe 3s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+.kitten img {
+  height: 94%;
+}
+@keyframes breathe {
+  50% {
+    transform: scale(1.015, 1.055);
+  }
+}
+@keyframes cheer {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translateY(25%) scale(0.4);
+  }
+  20%,
+  65% {
+    opacity: 1;
+    transform: translateY(-10%) rotate(9deg);
+  }
+  45% {
+    transform: translateY(0) rotate(-5deg);
+  }
 }
 .crop {
   position: absolute;
@@ -99,7 +157,7 @@
 }
 .win button {
   position: absolute;
-  top: 80%;
+  top: 82%;
   animation: bounce 0.4s 2.2s both;
 }
 .win button:disabled {
@@ -125,7 +183,17 @@
   color: white;
   -webkit-text-stroke: 2cqw #965222;
   paint-order: stroke fill;
-  animation: fade 0.24s both;
+  animation: curtain 0.52s both;
+}
+@keyframes curtain {
+  from {
+    clip-path: circle(0% at 50% 54%);
+    opacity: 0.2;
+  }
+  to {
+    clip-path: circle(80% at 50% 54%);
+    opacity: 1;
+  }
 }
 @keyframes fly {
   0% {

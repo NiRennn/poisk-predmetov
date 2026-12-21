@@ -32,10 +32,12 @@ export function Settings({
   close,
   home,
   restart,
+  tutorial,
 }: {
   close: () => void;
   home?: () => void;
   restart?: () => void;
+  tutorial?: () => void;
 }) {
   const s = settingsStore(),
     [languages, set] = useState(false);
@@ -93,6 +95,11 @@ export function Settings({
         <button className={c.green} onClick={() => set(true)}>
           {t.language}
         </button>
+        {tutorial && (
+          <button className={c.secondary} onClick={tutorial}>
+            {t.tutorial}
+          </button>
+        )}
       </div>
       {home && (
         <div className={c.actions}>

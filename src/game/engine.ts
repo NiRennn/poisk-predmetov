@@ -13,27 +13,63 @@ export type Item = {
 export type Level = {
   name: string;
   room: string;
+  boxSize: number;
+  practice?: boolean;
   order: string[];
   items: Item[];
 };
 export type Board = {
+  boxSize: number;
+  practice: boolean;
   items: Item[];
   boxes: ({ key: string; contents: string[] } | null)[];
   queue: string[];
   buffer: Item[];
+  dust: string[];
   capacity: number;
 };
+const baseSlots = 5;
+const baseBoxes = 2;
 export function start(l: Level): Board {
+  const dusty = l.order.length >= 16;
+  const exposed = l.items.filter(
+    (i) =>
+      !i.blockedBy.length && l.order.slice(0, baseBoxes).includes(i.categoryId),
+  );
+  const first = exposed.sort(
+    (a, b) => Math.abs(a.x - 0.5) - Math.abs(b.x - 0.5),
+  )[0];
   return {
+    boxSize: l.boxSize,
+    practice: !!l.practice,
     items: l.items,
-    boxes: l.order.slice(0, 2).map((key) => ({ key, contents: [] })),
-    queue: l.order.slice(2),
+    boxes: l.order.slice(0, baseBoxes).map((key) => ({ key, contents: [] })),
+    queue: l.order.slice(baseBoxes),
     buffer: [],
-    capacity: 5,
+    dust: dusty
+      ? l.items
+          .filter((i, k) => i === first || (i.blockedBy.length && k % 21 === 9))
+          .map((i) => i.id)
+      : [],
+    capacity: baseSlots,
   };
 }
-export const blocker = (b: Board, i: Item) =>
-  b.items.find((a) => i.blockedBy.includes(a.id));
+export function stars(b: Board) {
+  // Empty boxes keep their positions after a category is completed.
+  const purchases = b.capacity - baseSlots + (b.boxes.length - baseBoxes);
+  return Math.max(1, 3 - purchases);
+}
+export function wipe(b: Board, id: string): Board {
+  const item = b.items.find((i) => i.id === id);
+  if (!item || !b.dust.includes(id) || blocker(b, item)) return b;
+  return { ...b, dust: b.dust.filter((key) => key !== id) };
+}
+export function blocker(b: Board, i: Item) {
+  // Items are stored back to front. Prefer the visible top of the stack.
+  for (let k = b.items.length - 1; k >= 0; k--) {
+    if (i.blockedBy.includes(b.items[k].id)) return b.items[k];
+  }
+}
 export const slot = (b: Board, i: Item) =>
   b.boxes.findIndex((x) => x?.key === i.categoryId);
 export const legal = (b: Board, i: Item) =>
@@ -45,18 +81,19 @@ export function status(b: Board) {
 export function move(b: Board, id: string): Board {
   const i = b.items.find((a) => a.id === id);
   if (!i || !legal(b, i)) return b;
+  if (b.dust.includes(id)) return wipe(b, id);
   const items = b.items.filter((a) => a !== i),
     k = slot(b, i);
   if (k < 0) return { ...b, items, buffer: [...b.buffer, i] };
   const boxes = b.boxes.slice(),
     box = boxes[k]!;
-  if (box.contents.length < 5) {
+  if (box.contents.length + 1 < b.boxSize) {
     boxes[k] = { ...box, contents: [...box.contents, i.spriteId] };
     return { ...b, items, boxes };
   }
   return refill({ ...b, items }, k);
 }
-// With six or seven cells a whole category can already be waiting.
+// The tray may already contain the entire next category.
 function refill(b: Board, k: number): Board {
   const boxes = b.boxes.slice(),
     queue = b.queue.slice();
@@ -68,7 +105,7 @@ function refill(b: Board, k: number): Board {
       .filter((i) => i.categoryId === key)
       .map((i) => i.spriteId);
     buffer = buffer.filter((i) => i.categoryId !== key);
-    if (contents.length !== 6) {
+    if (contents.length !== b.boxSize) {
       boxes[k] = { key, contents };
       break;
     }
@@ -77,9 +114,12 @@ function refill(b: Board, k: number): Board {
 }
 export type Upgrade = "box" | "cell";
 export function upgrade(b: Board, type: Upgrade): Board {
+  if (b.practice) return b;
   if (type === "cell")
     return b.capacity < 7 ? { ...b, capacity: b.capacity + 1 } : b;
-  return b.boxes.length === 2 && b.queue.length ? refill(b, 2) : b;
+  return b.boxes.length === baseBoxes && b.queue.length
+    ? refill(b, baseBoxes)
+    : b;
 }
 // Prefer filling an open box, then expose a blocked target.
 export function solutionStep(b: Board) {
@@ -106,7 +146,9 @@ export function solutionStep(b: Board) {
 export function verify(l: Level) {
   if (
     new Set(l.items.map((i) => i.id)).size !== l.items.length ||
-    l.order.some((k) => l.items.filter((i) => i.categoryId === k).length !== 6)
+    l.order.some(
+      (k) => l.items.filter((i) => i.categoryId === k).length !== l.boxSize,
+    )
   )
     return false;
   let b = start(l);

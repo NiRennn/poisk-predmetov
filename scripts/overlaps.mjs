@@ -4,6 +4,8 @@ import fs from "node:fs";
 // Rasterize the transformed opaque silhouettes onto the same square grid as the camera.
 const blocked = {},
   resolution = 1500;
+// Ignore translucent outlines. An edge touch shouldn't lock an entire item.
+const minCoverage = 0.025;
 for (const l of layouts) {
   const shapes = [];
   for (const item of l.items) {
@@ -32,7 +34,7 @@ for (const l of layouts) {
           dy = ((row / resolution - y) * 192) / scale;
         const u = Math.floor(96 + dx * c + dy * s),
           v = Math.floor(96 + dy * c - dx * s);
-        if (u >= 0 && u < 192 && v >= 0 && v < 192 && mask[v * 192 + u] > 35)
+        if (u >= 0 && u < 192 && v >= 0 && v < 192 && mask[v * 192 + u] >= 128)
           pixels.add(row * resolution + col);
       }
     }
@@ -40,9 +42,12 @@ for (const l of layouts) {
       const reach = 0.72 * (lower.scale + scale);
       if (Math.abs(lower.x - x) > reach || Math.abs(lower.y - y) > reach)
         continue;
+      const required = Math.ceil(
+        minCoverage * Math.min(pixels.size, lower.pixels.size),
+      );
       let count = 0;
       for (const p of pixels)
-        if (lower.pixels.has(p) && ++count >= 6) {
+        if (lower.pixels.has(p) && ++count >= required) {
           (blocked[lower.id] ??= []).unshift(id);
           break;
         }

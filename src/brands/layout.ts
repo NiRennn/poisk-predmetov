@@ -4,6 +4,14 @@ import type { Item, Level } from "../game/engine";
 type Placement = [number, number, number, number, number, boolean?];
 // Each set of six gets the same bounded size range, starting at a different variant.
 const sizes = [1.08, 0.85, 1.15, 0.96, 1.04, 0.92];
+// Offsets in room percentages for stacks that should visibly overlap.
+const offsets: Record<string, [number, number]> = {
+  "3-purse_03": [0, 1.6],
+  "4-bottle_05": [-1.4, -1.5],
+  "4-fruit_04": [3.2, -0.8],
+  "6-milk_04": [2, -0.8],
+  "7-camera_05": [2.4, 0],
+};
 // The first three hand-placed rooms use a different box order from their sprite list.
 const queues = [
   "plush shoe sock book pillow bag",
@@ -44,15 +52,17 @@ function room(
       variant = counts[n]++,
       spriteId = categoryId + "_0" + (variant + 1);
     const factor = sizes[(file + n + variant) % sizes.length];
+    const id = file + "-" + spriteId;
+    const [dx, dy] = offsets[id] ?? [0, 0];
     const width = Math.min(20, Math.max(7.5, size * factor));
     const inset = width * 0.53;
     const inside = (p: number) => Math.max(inset, Math.min(100 - inset, p));
     return {
-      id: file + "-" + spriteId,
+      id,
       categoryId,
       spriteId,
-      x: inside(x) / 100,
-      y: inside(y) / 100,
+      x: inside(x + dx) / 100,
+      y: inside(y + dy) / 100,
       scale: width / 100,
       rotation,
       zIndex: queue.indexOf(categoryId) + random() * span,
@@ -66,6 +76,7 @@ function room(
   return {
     name,
     room: "/default/panorama" + file + ".webp",
+    boxSize: 6,
     order: queue,
     items,
   };
@@ -123,7 +134,38 @@ function furnishedRoom(
     }),
   );
 }
+// Hand-placed back to front so the first three taps uncover one another.
+const practiceItems: [string, number, number, number, number][] = [
+  ["plush_01", 32, 21, 14, -8],
+  ["plush_02", 64, 21, 15, 8],
+  ["book_01", 25, 68, 16, -12],
+  ["book_02", 74, 65, 16, 16],
+  ["shoe_02", 33, 72, 15, 12],
+  ["shoe_03", 67, 70, 14, -18],
+  ["plush_03", 54, 34, 16, 8],
+  ["book_03", 46, 38, 15, 24],
+  ["shoe_01", 50, 42, 14, -8],
+];
+const practice: Level = {
+  name: "Обучение",
+  room: "/default/6.webp",
+  practice: true,
+  order: ["plush", "shoe", "book"],
+  boxSize: 3,
+  items: practiceItems.map(([spriteId, x, y, size, rotation], zIndex) => ({
+    id: "practice-" + spriteId,
+    categoryId: spriteId.split("_")[0],
+    spriteId,
+    x: x / 100,
+    y: y / 100,
+    scale: size / 100,
+    rotation,
+    zIndex,
+    blockedBy: [],
+  })),
+};
 export const layouts = [
+  practice,
   room("Спальня", 0, "plush book shoe pillow sock bag", [
     // hooks, nightstand, window
     [5, 45.7, 16.3, 13, 6, true],
@@ -152,7 +194,7 @@ export const layouts = [
     [4, 36, 55, 10, 32],
     [5, 42, 60, 15, 12],
     [0, 36, 59, 12, -15],
-    [2, 48, 59, 11, -20],
+    [2, 48, 57.4, 11, -20],
     // desk
     [1, 87, 68, 14, 28],
     [4, 91, 67, 10, 32],

@@ -5,9 +5,11 @@ import { Coin } from "./Hud";
 import { sound } from "../features/audio";
 import c from "./Victory.module.css";
 import d from "./Dialog.module.css";
+import { Stars } from "./Stars";
+import { stars } from "./engine";
 
 export function Victory({ home }: { home: () => void }) {
-  const { level, claimed } = gameStore();
+  const { level, claimed, board } = gameStore();
   const l = brand.levels[level];
   const [transition, set] = useState(false);
   const [ready, enable] = useState(false);
@@ -55,6 +57,9 @@ export function Victory({ home }: { home: () => void }) {
               className={c.picture}
               style={{ backgroundImage: "url(" + l.room + ")" }}
             >
+              <div className={c.nap}>
+                <img src="/default/sleep.webp" alt="" />
+              </div>
               <div className={c.before}>
                 {l.items.map((i) => (
                   <img
@@ -96,6 +101,12 @@ export function Victory({ home }: { home: () => void }) {
             />
             <rect x="13" y="46" rx="4" width="26" height="9" fill="#bc68ec" />
           </svg>
+        </div>
+        <div className={c.awards}>
+          <Stars count={stars(board)} animate />
+        </div>
+        <div className={c.kitten}>
+          <img src="/default/jump.webp" alt="" />
         </div>
         <button
           className={d.green}

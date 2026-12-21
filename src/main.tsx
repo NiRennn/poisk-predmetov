@@ -3,6 +3,8 @@ import { useEffect, useState } from "react";
 import "@fontsource/nunito/latin-600.css";
 import "@fontsource/nunito/cyrillic-600.css";
 import { Victory } from "./game/Victory";
+import { House } from "./game/House";
+import { Stars } from "./game/Stars";
 import d from "./game/Dialog.module.css";
 import { Dialog, Settings } from "./game/Dialog";
 import "@fontsource/nunito/cyrillic-900.css";
@@ -14,6 +16,7 @@ import {
   progressStore,
   begin,
   pause,
+  checkpoint,
 } from "./game/store";
 import { lazy, Suspense } from "react";
 const Scene = lazy(() =>
@@ -67,8 +70,21 @@ function Icon({
 }
 function Scores() {
   const { best, total } = progressStore();
+  const en = settingsStore((s) => s.language === "en");
   return (
     <>
+      <div className={c.guide}>
+        <Stars count={3} />
+        <span>
+          {en ? "No extra boxes or slots" : "Без доп. коробок и слотов"}
+        </span>
+        <Stars count={2} />
+        <span>
+          {en ? "One extra box or slot" : "Одна коробка или один слот"}
+        </span>
+        <Stars count={1} />
+        <span>{en ? "Two or more upgrades" : "Две покупки или больше"}</span>
+      </div>
       {Object.values(best).length ? (
         <>
           <p>
@@ -79,7 +95,8 @@ function Scores() {
             .sort((a, b) => b.points - a.points)
             .map((r) => (
               <section key={r.level}>
-                {brand.levels[r.level].name} · {r.points}
+                {brand.levels[r.level].name} · {r.points}{" "}
+                <Stars count={r.stars ?? 1} />
                 <small>
                   {t.found} {r.found} · {t.moves} {r.actions} ·{" "}
                   {Math.floor(r.seconds / 60)}:
@@ -105,14 +122,24 @@ function Board({ home }: { home: () => void }) {
       if (document.hidden && game.getState().status === "playing") pause();
     };
     document.addEventListener("visibilitychange", hide);
-    return () => document.removeEventListener("visibilitychange", hide);
+    const save = () => checkpoint();
+    window.addEventListener("pagehide", save);
+    return () => {
+      document.removeEventListener("visibilitychange", hide);
+      window.removeEventListener("pagehide", save);
+    };
   }, []);
   return (
-    <div className={c.game} data-found={g.found} aria-busy={g.busy}>
+    <div
+      className={c.game}
+      data-found={g.found}
+      data-teaching={g.tutorial || undefined}
+      aria-busy={g.busy}
+    >
       <div className={c.playfield}>
         <div className={c.room}>
           <Suspense fallback={t.loading}>
-            <Scene key={g.level} level={l} />
+            <Scene key={g.attempt} level={l} />
           </Suspense>
           {g.notice && <span className={c.notice}>{g.notice}</span>}
         </div>
@@ -120,11 +147,18 @@ function Board({ home }: { home: () => void }) {
         {won && <Victory home={home} />}
       </div>
       {g.status === "paused" && panel === null && (
-        <Settings close={pause} restart={() => begin(g.level)} home={home} />
+        <Settings
+          close={pause}
+          restart={() => begin(g.level, false, true)}
+          home={home}
+        />
       )}
       {lost && (
         <Dialog title={t.lost} close={home}>
-          <button className={d.green} onClick={() => begin(g.level)}>
+          <button
+            className={d.green}
+            onClick={() => begin(g.level, false, true)}
+          >
             {t.restart}
           </button>
           <button className={d.secondary} onClick={home}>
@@ -141,14 +175,15 @@ function App() {
     "home" | "game" | "settings" | "scores" | "rooms"
   >("home");
   const unlocked = progressStore((s) => s.unlocked);
+  const recent = progressStore((s) => s.recent);
   const enabled = settingsStore((s) => s.music);
   const paused = game((s) => s.status === "paused");
   useEffect(
     () => (enabled && !paused ? music() : undefined),
     [enabled, paused],
   );
-  const play = (n: number) => {
-    begin(n);
+  const play = (n: number, tutorial = false) => {
+    begin(n, tutorial);
     set("game");
   };
   return (
@@ -156,29 +191,37 @@ function App() {
       {page === "game" ? (
         <Board
           home={() => {
-            begin(0);
+            game.setState({ status: "playing" });
             set("home");
           }}
         />
       ) : (
         <div
           className={c.menu}
+          data-map={page === "rooms" || undefined}
           style={{ backgroundImage: "url(" + brand.logo + ")" }}
         >
           <h1>{brand.name}</h1>
-          <nav>
+          <nav inert={page !== "home"} aria-hidden={page !== "home"}>
             <Icon name="scores" onClick={() => set("scores")} />
             <Icon name="settings" onClick={() => set("settings")} />
           </nav>
-          <div className={c.actions}>
-            <button className={d.green} onClick={() => play(unlocked - 1)}>
+          <div
+            className={c.actions}
+            inert={page !== "home"}
+            aria-hidden={page !== "home"}
+          >
+            <button
+              className={d.green}
+              onClick={() => play(recent ?? unlocked - 1)}
+            >
               <svg aria-hidden="true" viewBox="0 0 24 24">
                 <path
                   fill="currentColor"
                   d="M5 5Q5 1 9 3L21 10Q24 12 21 14L9 21Q5 23 5 19Z"
                 />
               </svg>
-              {t.play}
+              {recent === undefined ? t.play : t.resume}
             </button>
             <button className={d.secondary} onClick={() => set("rooms")}>
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
@@ -198,27 +241,18 @@ function App() {
               {t.rooms}
             </button>
           </div>
-          {page === "settings" ? (
-            <Settings close={() => set("home")} />
+          {page === "rooms" ? (
+            <House close={() => set("home")} play={(n) => play(n)} />
+          ) : page === "settings" ? (
+            <Settings
+              close={() => set("home")}
+              tutorial={() => play(0, true)}
+            />
           ) : (
             page !== "home" && (
               <Dialog title={t[page]} close={() => set("home")}>
                 <div className={c.list}>
-                  {page === "scores" ? (
-                    <Scores />
-                  ) : (
-                    brand.levels.map((l, i) => (
-                      <button
-                        className={c.row}
-                        key={l.name}
-                        disabled={i >= unlocked}
-                        onClick={() => play(i)}
-                      >
-                        <img src={l.room} alt="" />
-                        {i + 1}. {l.name}
-                      </button>
-                    ))
-                  )}
+                  <Scores />
                 </div>
                 <button className={d.secondary} onClick={() => set("home")}>
                   {t.back}

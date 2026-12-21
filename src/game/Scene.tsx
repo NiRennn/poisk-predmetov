@@ -13,7 +13,16 @@ import {
 } from "pixi.js";
 import c from "../ui.module.css";
 import { brand, t } from "../brands/config";
-import { gameStore as game, commit } from "./store";
+import {
+  gameStore as game,
+  commit,
+  finishTutorial,
+  checkpoint,
+  cleanItem,
+} from "./store";
+import { dustyTexture, puff } from "./effects";
+import { Tutorial } from "./Tutorial";
+import { tutorialItems, panStep } from "./lesson";
 import { blocker, move, slot, type Item, type Level } from "./engine";
 import { sound } from "../features/audio";
 
@@ -44,7 +53,7 @@ function alphaHit(texture: Texture) {
         v >= 0 &&
         u < width &&
         v < height &&
-        data[(v * width + u) * 4 + 3] > 35
+        data[(v * width + u) * 4 + 3] >= 128
       );
     },
   };
@@ -87,6 +96,10 @@ async function mount(
   const shadows = stage.addChild(new Graphics());
   const ordered = [...l.items].sort((a, b) => a.zIndex - b.zIndex);
   const sprites = new Map<string, Sprite>();
+  const dust = new Map<string, { original: Texture; coated: Texture }>();
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let entrance = reduced ? 1 : 0,
+    wipeTarget: Item | undefined;
 
   let w = 0,
     h = 0,
@@ -209,9 +222,15 @@ async function mount(
     };
   }
   async function pick(i: Item) {
-    const { board, busy, status } = game.getState();
+    const { board, busy, status, tutorial, found } = game.getState();
     if (busy || status !== "playing") return;
+    if (tutorial && i.spriteId !== tutorialItems[found]) return;
     clearTimeout(timer);
+    if (board.dust.includes(i.id) && !blocker(board, i)) {
+      game.setState({ notice: t.dust });
+      timer = window.setTimeout(() => game.setState({ notice: "" }), 3000);
+      return;
+    }
     const next = move(board, i.id),
       s = sprites.get(i.id)!;
     if (next === board) {
@@ -221,10 +240,12 @@ async function mount(
         busy: true,
         notice: over ? t.blocked : t.full,
       });
-      const x = i.x;
+      const focus = over ?? i;
+      const sprite = sprites.get(focus.id)!;
       await animate(
         250,
-        (p) => (s.x = x * side - panX + 4 * Math.sin(4 * Math.PI * p)),
+        (p) =>
+          (sprite.x = focus.x * side - panX + 5 * Math.sin(4 * Math.PI * p)),
       );
       game.setState({ busy: false });
       timer = window.setTimeout(() => game.setState({ notice: "" }), 1500);
@@ -269,7 +290,7 @@ async function mount(
     );
 
     if (signal.aborted) return;
-    if (k >= 0 && board.boxes[k]?.contents.length === 5) {
+    if (k >= 0 && board.boxes[k]?.contents.length === board.boxSize - 1) {
       game.setState({
         board: {
           ...board,
@@ -300,7 +321,9 @@ async function mount(
       }
       if (signal.aborted) return;
       delete box.dataset.closed;
-      const transfer = board.buffer.filter((a) => !next.buffer.includes(a));
+      const transfer = board.buffer.filter(
+        (a) => a.categoryId === next.boxes[k]?.key,
+      );
       if (transfer.length) {
         game.setState({
           board: {
@@ -343,6 +366,19 @@ async function mount(
     const texture = sheets.find((sheet) => sheet.textures[i.spriteId])!
       .textures[i.spriteId];
     const s = stage.addChild(new Sprite(texture));
+    if (game.getState().board.dust.includes(i.id)) {
+      dust.set(i.id, { original: texture, coated: dustyTexture(texture) });
+      s.on("pointerdown", () => {
+        const g = game.getState();
+        if (
+          !g.busy &&
+          g.status === "playing" &&
+          g.board.dust.includes(i.id) &&
+          !blocker(g.board, i)
+        )
+          wipeTarget = i;
+      });
+    }
     s.anchor.set(0.5);
     s.angle = i.rotation;
     s.hitArea = alphaHit(texture);
@@ -361,7 +397,33 @@ async function mount(
     panY = 0,
     dragged = false,
     ready = false;
-  let zoom = 1;
+  const saved = game.getState().view;
+  let zoom = saved?.zoom ?? 1;
+  let vx = 0,
+    vy = 0,
+    last = 0,
+    coast = 0,
+    saveTimer = 0,
+    swiped = 0;
+  function saveView() {
+    if (ready && !signal.aborted)
+      checkpoint({ x: (panX + w / 2) / side, y: (panY + h / 2) / side, zoom });
+  }
+  function glide(now: number) {
+    if (signal.aborted || pointers.size || game.getState().status !== "playing")
+      return;
+    const dt = Math.max(1, Math.min(32, now - last));
+    last = now;
+    const decay = Math.exp(-dt / 84);
+    vx *= decay;
+    vy *= decay;
+    panX -= vx * dt;
+    panY -= vy * dt;
+    view();
+    if (Math.hypot(vx, vy) > 0.035) coast = requestAnimationFrame(glide);
+    else saveView();
+  }
+  let swipeStart: number | undefined;
   const pointers = new Map<number, { x: number; y: number }>();
   const clamp = (v: number, max: number) => Math.max(0, Math.min(v, max));
   function view() {
@@ -389,6 +451,17 @@ async function mount(
       )
         return;
       dragged = pointers.size > 0;
+      cancelAnimationFrame(coast);
+      vx = vy = swiped = 0;
+      last = performance.now();
+      if (dragged) wipeTarget = undefined;
+      if (entrance < 1) {
+        entrance = 1;
+        sync();
+      }
+      const { tutorial, found, busy } = game.getState();
+      swipeStart =
+        tutorial && found === panStep && !busy && !dragged ? panX : undefined;
       pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       canvas.setPointerCapture(e.pointerId);
     },
@@ -403,6 +476,21 @@ async function mount(
         dy = e.clientY - point.y;
       if (!dragged && Math.hypot(dx, dy) < 6) return;
       dragged = true;
+      if (wipeTarget) {
+        swiped += Math.hypot(dx, dy);
+        const s = sprites.get(wipeTarget.id)!;
+        if (
+          swiped >= Math.min(42, s.width * 0.42) &&
+          game.getState().board.dust.includes(wipeTarget.id)
+        ) {
+          cleanItem(wipeTarget.id);
+          puff(el, s.x, s.y, s.width);
+          sound("pick");
+        }
+        point.x = e.clientX;
+        point.y = e.clientY;
+        return;
+      }
       const other = Array.from(pointers.values()).find((p) => p !== point);
       if (other) {
         const rect = canvas.getBoundingClientRect();
@@ -417,6 +505,11 @@ async function mount(
         panX -= dx / 2;
         panY -= dy / 2;
       } else {
+        const now = performance.now(),
+          dt = Math.max(12, now - last);
+        vx = Math.max(-0.72, Math.min(0.72, dx / dt)) * 0.55 + vx * 0.45;
+        vy = Math.max(-0.72, Math.min(0.72, dy / dt)) * 0.55 + vy * 0.45;
+        last = now;
         panX -= dx;
         panY -= dy;
       }
@@ -431,15 +524,46 @@ async function mount(
     "pointercancel",
     "lostpointercapture",
   ] as const) {
-    canvas.addEventListener(name, (e) => pointers.delete(e.pointerId), {
-      signal,
-    });
+    canvas.addEventListener(
+      name,
+      (e) => {
+        if (!pointers.delete(e.pointerId)) return;
+        const wasWiping = !!wipeTarget;
+        wipeTarget = undefined;
+        if (name === "pointerup" && dragged && !pointers.size && !wasWiping) {
+          saveView();
+          if (
+            !reduced &&
+            !game.getState().tutorial &&
+            performance.now() - last < 65
+          )
+            coast = requestAnimationFrame(glide);
+        }
+        if (
+          name === "pointerup" &&
+          swipeStart !== undefined &&
+          Math.abs(panX - swipeStart) >= w * 0.08 &&
+          game.getState().tutorial
+        ) {
+          finishTutorial();
+          game.setState({ notice: t.ready });
+          timer = window.setTimeout(() => game.setState({ notice: "" }), 4000);
+        }
+        swipeStart = undefined;
+      },
+      {
+        signal,
+      },
+    );
   }
   canvas.addEventListener(
     "wheel",
     (e) => {
       e.preventDefault();
       if (game.getState().status !== "playing") return;
+      cancelAnimationFrame(coast);
+      clearTimeout(saveTimer);
+      saveTimer = window.setTimeout(saveView, 160);
       const rect = canvas.getBoundingClientRect();
       scaleAt(
         Math.exp(-e.deltaY * (e.deltaMode === 0 ? 0.0015 : 0.04)),
@@ -452,6 +576,29 @@ async function mount(
   );
   function sync() {
     const g = game.getState();
+    const target = g.tutorial
+      ? ordered.find((i) => i.spriteId === tutorialItems[g.found])
+      : undefined;
+    if (target && !g.busy) {
+      // Allow panning and zoom, but keep the selected item between the HUD and lesson.
+      const x = target.x * side;
+      const y = target.y * side;
+      panX = clamp(
+        x - Math.max(w * 0.2, Math.min(w * 0.8, x - panX)),
+        side - w,
+      );
+      const minY = Math.min(h * 0.55, w * 0.76);
+      const maxY = Math.max(minY, h - w * 0.53);
+      panY = Math.max(
+        -side * 0.28,
+        Math.min(side - h, y - Math.max(minY, Math.min(maxY, y - panY))),
+      );
+      el.style.setProperty("--target-x", x - panX + "px");
+      el.style.setProperty("--target-y", top + y - panY + "px");
+      el.style.setProperty("--target-size", target.scale * side + "px");
+      el.style.setProperty("--target-angle", target.rotation + "deg");
+    }
+    room.tint = target ? 0x99827b : 0xffffff;
     room.position.set(-panX, top - panY - side * 0.28);
     canvas.dataset.pan = [panX, panY, side, top].join(",");
 
@@ -466,14 +613,26 @@ async function mount(
       s.visible = g.board.items.includes(i) && !airborne.has(s);
       if (!s.visible) continue;
       s.position.set(side * i.x - panX, top + side * i.y - panY);
-      s.width = s.height = i.scale * side;
-      s.alpha = 1;
+      const skin = dust.get(i.id);
+      if (skin)
+        s.texture = g.board.dust.includes(i.id) ? skin.coated : skin.original;
+      const p = clamp(entrance * 1.65 - i.y * 0.65, 1);
+      s.width = s.height =
+        i.scale *
+        side *
+        (1 - 0.32 * (1 - p) ** 3 + 0.06 * Math.sin(p * Math.PI));
+      s.alpha = Math.min(1, p * 2);
 
       if (!i.hanging)
         shadows
           .ellipse(s.x, s.y + s.width * 0.39, s.width * 0.39, s.width * 0.072)
-          .fill({ color: 0x50280c, alpha: 0.16 });
-      s.tint = blocker(g.board, i) ? 0xf3e7d9 : 0xffffff;
+          .fill({ color: 0x50280c, alpha: 0.16 * s.alpha });
+      s.tint =
+        target && i !== target
+          ? 0x99827b
+          : blocker(g.board, i)
+            ? 0xf3e7d9
+            : 0xffffff;
     }
 
     app.render();
@@ -487,10 +646,14 @@ async function mount(
     const next = Math.max(h / 1.26, w * 1.36) * zoom;
     panX = ready
       ? clamp(((panX + w / 2) * next) / side - w / 2, next - w)
-      : (next - w) / 2;
+      : saved
+        ? clamp(saved.x * next - w / 2, next - w)
+        : (next - w) / 2;
     panY = ready
       ? Math.max(-next * 0.28, Math.min(next - h, panY))
-      : Math.min(next - h, -next * 0.21);
+      : saved
+        ? Math.max(-next * 0.28, Math.min(next - h, saved.y * next - h / 2))
+        : Math.min(next - h, -next * 0.21);
     side = next;
     ready = true;
     room.width = side;
@@ -504,12 +667,30 @@ async function mount(
   ro.observe(el);
   resize();
   const off = game.subscribe(sync);
+  let intro = 0;
+  const started = performance.now();
+  function appear(now: number) {
+    if (entrance >= 1 || signal.aborted) return;
+    entrance = clamp((now - started) / 410, 1);
+    sync();
+    if (entrance < 1) intro = requestAnimationFrame(appear);
+  }
+  if (!saved) intro = requestAnimationFrame(appear);
+  else {
+    entrance = 1;
+    sync();
+  }
+  window.addEventListener("pagehide", saveView, { signal });
   signal.addEventListener(
     "abort",
     () => {
       off();
       ro.disconnect();
       clearTimeout(timer);
+      clearTimeout(saveTimer);
+      cancelAnimationFrame(coast);
+      cancelAnimationFrame(intro);
+      for (const { coated } of dust.values()) coated.destroy(true);
       cancelAnimationFrame(frame);
       destroy();
     },
@@ -554,7 +735,9 @@ export function Scene({ level }: { level: Level }) {
         >
           {t.error} · {t.retry}
         </button>
-      ) : null}
+      ) : (
+        <Tutorial />
+      )}
     </div>
   );
 }

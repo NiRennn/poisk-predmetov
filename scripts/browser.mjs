@@ -36,6 +36,7 @@ try {
   await click("Закрыть");
   let captured = false;
   await click("Играть");
+  await click("Пропустить");
   const stackOnly = process.argv.includes("--stack");
   levelsLoop: for (const [n, l] of levels.entries()) {
     await p.setViewportSize(
@@ -58,7 +59,7 @@ try {
       throw Error("layout");
     const pan = () =>
       canvas.evaluate((e) => e.dataset.pan.split(",").map(Number));
-    if (!n) {
+    if (n === 1) {
       await click("Настройки");
       await p.waitForTimeout(380);
       await shot("settings");
@@ -85,7 +86,7 @@ try {
         .locator('[data-box="2"] b')
         .filter({ hasText: category })
         .waitFor();
-      await p.getByText("330", { exact: true }).waitFor();
+      await p.getByText("360", { exact: true }).waitFor();
       await click("Настройки");
       await click("Повторить");
     }
@@ -129,12 +130,31 @@ try {
       ]) {
         const a = r.x + i.x * size - x + dx * size * i.scale,
           d = i.y * size - y + dy * size * i.scale;
+        if (b.dust.includes(i.id)) {
+          await p.mouse.move(a, d);
+          await p.mouse.down();
+          await p.mouse.move(a + (a > r.width / 2 ? -55 : 55), d, { steps: 6 });
+          await p.mouse.up();
+          const clean = await p.evaluate(
+            ({ n, id }) => {
+              const run = JSON.parse(localStorage.getItem("Cozy Sort-rooms"))
+                .state.runs[n];
+              return run && !run.board.dust.includes(id);
+            },
+            { n, id: i.id },
+          );
+          if (clean) break;
+          if (dy === 0.3) throw Error("Dust " + i.id);
+          continue;
+        }
         if (n === 1) await p.mouse.click(a, d);
         else await p.touchscreen.tap(a, d);
         if (
           !captured &&
           b.boxes.some(
-            (box) => box?.contents.length === 5 && box.key === i.categoryId,
+            (box) =>
+              box?.contents.length === b.boxSize - 1 &&
+              box.key === i.categoryId,
           )
         ) {
           await p.locator("[data-closed]").waitFor();
@@ -243,7 +263,7 @@ try {
         await p.waitForTimeout(300);
         await shot("stack" + n + "-" + peak);
       }
-      if (stackOnly && peak === 5) break;
+      if (stackOnly && peak === b.boxSize - 1) break;
     }
     if (stackOnly) break;
     await p.getByText("GREAT!").waitFor();

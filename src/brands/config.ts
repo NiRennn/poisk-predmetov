@@ -10,7 +10,7 @@ const text = {
   cancel: "Закрыть",
   coins: "Монеты",
   boxInfo: "Разблокировать еще один ящик.",
-  cellInfo: "Добавить пустые слоты в лоток.",
+  cellInfo: "Добавить одно место в лоток.",
   language: "Язык",
   reward: "Награда",
   play: "Играть",
@@ -36,10 +36,34 @@ const text = {
   done: "Пройдено",
   empty: "Здесь появятся результаты после первой уборки",
   blocked: "Сначала уберите верхний предмет",
-  full: "Выберите предмет для открытой коробки",
+  full: "Лоток заполнен. Выберите предмет для открытой коробки.",
   loading: "Открываем комнату…",
   error: "Не удалось открыть комнату",
   retry: "Повторить",
+  tutorial: "Как играть",
+  dust: "Проведи по запылённой вещи, затем нажми на неё.",
+  skip: "Пропустить",
+  lesson: [
+    [
+      "Собери по 3 вещи",
+      "Нажми на красную туфельку. Она сама полетит в коробку «Обувь».",
+    ],
+    [
+      "Освободи котёнка",
+      "Сними синюю книгу с котёнка. Коробки для книг пока нет, поэтому книга попадёт в лоток.",
+    ],
+    [
+      "Возьми котёнка",
+      "Нажми на котёнка. Книга сама уйдёт из лотка, когда появится её коробка.",
+    ],
+    [
+      "Осмотри комнату",
+      "Проведи в сторону, чтобы увидеть больше вещей. Для приближения раздвинь два пальца.",
+    ],
+  ],
+  desktopPan:
+    "Перетащи комнату мышью, чтобы найти другие вещи. Колёсико меняет масштаб.",
+  ready: "Теперь твоя очередь! Собери ещё 6 вещей, чтобы открыть спальню.",
 };
 export interface BrandConfig {
   economy: { initial: number; box: number; cell: number; reward: number };
@@ -118,10 +142,34 @@ const en: typeof text = {
   done: "Completed",
   empty: "Finish a room to see your scores",
   blocked: "Remove the top item first",
-  full: "Pick an item for an open box",
+  full: "Tray full. Pick an item for an open box.",
   loading: "Loading…",
   error: "Could not load room",
   retry: "Retry",
+  tutorial: "How to play",
+  dust: "Swipe across the dusty item, then tap it to collect.",
+  skip: "Skip",
+  lesson: [
+    [
+      "Collect three per box",
+      "Tap the red shoe. It will fly into the Shoes box.",
+    ],
+    [
+      "Free the kitten",
+      "Tap the blue book on the kitten. There’s no Books box yet, so the book goes into the tray.",
+    ],
+    [
+      "Pick up the kitten",
+      "Tap the kitten. The book will leave the tray automatically when its box appears.",
+    ],
+    [
+      "Explore the room",
+      "Drag sideways to see more items. Spread two fingers to zoom in.",
+    ],
+  ],
+  desktopPan:
+    "Drag the room with your mouse to find more items. Use the scroll wheel to zoom.",
+  ready: "Your turn! Collect the last 6 items to unlock the bedroom.",
 };
 const russianRooms = levels.map((l) => l.name);
 const englishCatalog = Object.fromEntries(
@@ -141,6 +189,7 @@ export function setLanguage(lang: string) {
       (l.name =
         lang === "en"
           ? ([
+              "Tutorial",
               "Bedroom",
               "Living room",
               "Kitchen",

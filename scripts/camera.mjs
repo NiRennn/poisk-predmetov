@@ -19,6 +19,13 @@ try {
     throw e;
   });
   await p.goto("http://localhost:5197");
+  await p.evaluate(() =>
+    localStorage.setItem(
+      "Cozy Sort-rooms",
+      JSON.stringify({ state: { unlocked: 2 }, version: 1 }),
+    ),
+  );
+  await p.reload();
   await p.getByText("Играть", { exact: true }).click();
   const canvas = p.locator("canvas[data-pan]");
   const state = () =>
@@ -82,16 +89,18 @@ try {
   await p.screenshot({ path: "art/zoomed.png" });
   console.log({ before, moved, zoomed, pinched });
   // Inspect the later rooms in a separate test profile without replaying previous levels.
+  await p.reload();
   await p.evaluate(() =>
     localStorage.setItem(
       "Cozy Sort-rooms",
-      JSON.stringify({ state: { unlocked: 3 }, version: 0 }),
+      JSON.stringify({ state: { unlocked: 4 }, version: 1 }),
     ),
   );
-  for (const name of ["2. Гостиная", "3. Кухня"]) {
+  for (const name of ["3. Гостиная", "4. Кухня"]) {
     await p.reload();
     await p.getByText("Выбор уровня", { exact: true }).click();
-    await p.getByText(name, { exact: true }).click();
+    await p.getByRole("button", { name, exact: true }).click();
+    await p.getByRole("dialog").getByRole("button", { name: "Играть" }).click();
     await canvas.waitFor();
     await p.waitForTimeout(500);
     await p.screenshot({ path: "art/dense" + name[0] + ".png" });

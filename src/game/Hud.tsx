@@ -1,8 +1,15 @@
 import { useId } from "react";
 import { brand, t } from "../brands/config";
-import { gameStore, progressStore, pause, purchase } from "./store";
+import {
+  gameStore,
+  progressStore,
+  pause,
+  purchase,
+  settingsStore,
+} from "./store";
 import { stack, pieceWidth } from "./stack";
-import { upgrade, type Board, type Upgrade } from "./engine";
+import { upgrade, stars, type Board, type Upgrade } from "./engine";
+import { Stars, Sparkles } from "./Stars";
 import c from "./Hud.module.css";
 import { Dialog } from "./Dialog";
 import d from "./Dialog.module.css";
@@ -90,10 +97,12 @@ export function Coin() {
 }
 function CategoryBox({
   box,
+  boxSize,
   disabled,
   onOpen,
 }: {
   box: Board["boxes"][number];
+  boxSize: number;
   disabled: boolean;
   onOpen?: () => void;
 }) {
@@ -139,7 +148,9 @@ function CategoryBox({
           <img src={brand.icon(box.key + "_01")} />
           <i>i</i>
 
-          <span>{box.contents.length}/6</span>
+          <span>
+            {box.contents.length}/{boxSize}
+          </span>
           <svg className={c.check} viewBox="0 0 42 32" aria-hidden="true">
             <path
               d="M5 15L16 26 37 5"
@@ -176,7 +187,7 @@ function Tray({
 }) {
   return (
     <div className={c.tray}>
-      {Array.from({ length: 7 }, (_, i) =>
+      {Array.from({ length: board.practice ? board.capacity : 7 }, (_, i) =>
         i < board.capacity ? (
           <div data-cell={onBuy ? i : undefined} key={i}>
             {board.buffer[i] && (
@@ -213,11 +224,15 @@ export function Hud({
     pause();
   };
   const price = typeof panel === "string" ? brand.economy[panel] : 0;
+  const en = settingsStore((s) => s.language === "en");
+  const limit = typeof panel === "string" ? stars(upgrade(b, panel)) : 0;
   const key = typeof panel === "number" ? b.boxes[panel]?.key : null;
   return (
     <>
       <div
         className={c.hud}
+        data-practice={b.practice || undefined}
+        data-lesson={g.tutorial ? g.found + 1 : undefined}
         data-dim={g.status !== "playing" ? true : undefined}
       >
         <header>
@@ -246,16 +261,18 @@ export function Hud({
           </button>
         </header>
         <div className={c.boxes}>
-          {[0, 1, 2].map((k) => {
+          {(b.practice ? [0, 1] : [0, 1, 2]).map((k) => {
             const box = b.boxes[k],
               locked = k === 2 && b.boxes.length === 2 && b.queue.length > 0;
             return (
               <div key={k} data-box={k}>
+                <Sparkles />
                 {box || locked ? (
                   <CategoryBox
                     key={box?.key ?? "locked"}
                     box={box}
-                    disabled={g.busy}
+                    boxSize={b.boxSize}
+                    disabled={g.busy || g.tutorial}
                     onOpen={() => show(locked ? "box" : k)}
                   />
                 ) : (
@@ -267,7 +284,11 @@ export function Hud({
             );
           })}
         </div>
-        <Tray board={b} disabled={g.busy} onBuy={() => show("cell")} />
+        <Tray
+          board={b}
+          disabled={g.busy || g.tutorial}
+          onBuy={() => show("cell")}
+        />
       </div>
       {panel !== null && (
         <Dialog
@@ -289,6 +310,7 @@ export function Hud({
                   {panel === "box" ? (
                     <div className={c.previewBox}>
                       <CategoryBox
+                        boxSize={b.boxSize}
                         box={
                           upgrade(b, "box").boxes[2] ?? {
                             key: b.queue[0],
@@ -304,6 +326,14 @@ export function Hud({
                 </div>
               </div>
               <p>{panel === "box" ? t.boxInfo : t.cellInfo}</p>
+              <div className={c.rating}>
+                <div>
+                  <Stars count={stars(b)} /> → <Stars count={limit} />
+                </div>
+                {en
+                  ? `This attempt only. Up to ${limit} ${limit === 1 ? "star" : "stars"} after purchase.`
+                  : `До конца попытки. После покупки максимум — ${limit === 1 ? "1 звезда" : "2 звезды"}.`}
+              </div>
               <button
                 className={d.green}
                 disabled={coins < price}
@@ -322,5 +352,3 @@ export function Hud({
     </>
   );
 }
-
-

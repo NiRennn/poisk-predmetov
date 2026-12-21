@@ -1,0 +1,122 @@
+.map {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  align-items: center;
+  background: linear-gradient(#b8e3f9, #ffebc1 41%, #eac48d);
+  overflow: auto;
+}
+.map > * {
+  flex-shrink: 0;
+}
+.house {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2/3;
+  background: url("/default/house.webp") center/100% 100%;
+  flex: none;
+}
+.top,
+.destination {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 900;
+  width: 100%;
+  padding: 2cqw 4cqw;
+  z-index: 1;
+}
+.top {
+  font-size: 6.7cqw;
+  text-shadow: 0 0.6cqw #fff6d8;
+  margin-bottom: -7cqw;
+}
+.top button {
+  font: 900 9cqw/1 var(--font);
+  padding-bottom: 1cqw;
+}
+.top span {
+  font-size: 3.9cqw;
+  background: var(--paper);
+  border: var(--edge);
+  padding: 1cqw 2cqw;
+  border-radius: 4cqw;
+}
+.destination {
+  background: var(--paper);
+  border: var(--edge);
+  border-radius: 4cqw;
+  width: 94%;
+  box-shadow: var(--lift);
+  font-size: 4.7cqw;
+  gap: 2cqw;
+  margin-top: -6cqw;
+  padding: 3cqw;
+}
+.destination button {
+  width: 43%;
+  flex: none;
+  font-size: 4.2cqw;
+  height: 11cqw;
+}
+.room {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  background: transparent;
+  padding: 0 0 1.5cqw;
+  border-radius: 1cqw;
+  font-size: 6cqw;
+  min-height: 0;
+}
+.room strong {
+  position: absolute;
+  top: 1.6cqw;
+  left: 1.6cqw;
+  background: var(--paper);
+  font: 900 4.9cqw/1.5 var(--font);
+  width: 7.7cqw;
+  border-radius: 50%;
+  box-shadow: var(--lift);
+  border: var(--edge);
+}
+.room:disabled {
+  background: #34273592;
+  backdrop-filter: saturate(0.34);
+  opacity: 1;
+  justify-content: center;
+}
+.room:disabled strong {
+  opacity: 0.82;
+}
+.room img {
+  width: 58%;
+  filter: drop-shadow(0 0.6cqw 0.8cqw #4d271b70);
+}
+.room[data-done="true"] {
+  background: linear-gradient(#fff4a92b, transparent 65%, #69391088);
+}
+.room[aria-pressed="true"] {
+  box-shadow:
+    inset 0 0 0 1cqw #fff7bc,
+    inset 0 0 4cqw 1cqw #ffb82c;
+  outline: 0.6cqw solid #e88823;
+}
+.room[aria-pressed="true"] strong {
+  background: var(--mint);
+  color: white;
+}
+@media (max-aspect-ratio: 1/2) {
+  .top {
+    margin-bottom: 3cqw;
+  }
+  .destination {
+    margin-top: 3cqw;
+  }
+}

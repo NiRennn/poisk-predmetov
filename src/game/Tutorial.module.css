@@ -1,0 +1,111 @@
+.guide {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: var(--ink);
+}
+.card {
+  position: absolute;
+  bottom: 4cqw;
+  left: 4%;
+  width: 92%;
+  background: var(--paper);
+  border: var(--edge);
+  border-radius: 5cqw;
+  box-shadow: var(--lift);
+}
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 2cqw;
+  padding: 0 3cqw;
+  background: linear-gradient(#ffda98, #f5b865);
+  border-radius: 4.5cqw 4.5cqw 0 0;
+  border-bottom: 0.4cqw dashed #fff8df;
+  font: 900 4.45cqw/1.1 var(--font);
+}
+.heading span {
+  border-radius: 4cqw;
+  font-size: 3.4cqw;
+  padding: 1cqw 2cqw;
+  background: var(--mint);
+  color: white;
+  white-space: nowrap;
+}
+.heading button {
+  pointer-events: auto;
+  background: none;
+  font-size: 3.5cqw;
+  padding: 0 0 0 1cqw;
+  margin-left: auto;
+  min-height: 11cqw;
+  text-decoration: underline;
+  text-underline-offset: 0.6cqw;
+}
+.card p {
+  margin: 0;
+  padding: 3cqw 4cqw 3.5cqw;
+  font: 600 4.3cqw/1.28 var(--font);
+  text-wrap: pretty;
+}
+.target,
+.swipe {
+  position: absolute;
+  left: var(--target-x);
+  top: var(--target-y);
+  width: var(--target-size);
+  aspect-ratio: 1;
+  translate: -50% -50%;
+}
+.target img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  rotate: var(--target-angle);
+  filter: drop-shadow(0 0 0.25cqw #5c30229e) drop-shadow(0 0 0.5cqw white)
+    drop-shadow(0 0 1.8cqw #ffdb75);
+}
+.hand {
+  position: absolute;
+  width: 12cqw;
+  left: 53%;
+  top: 63%;
+  rotate: -27deg;
+  filter: drop-shadow(0 0.75cqw 0.6cqw #49281966);
+  animation: tap 1.05s ease-in-out infinite;
+}
+.swipe {
+  left: 50%;
+  top: 55%;
+  width: 12cqw;
+}
+.swipe .hand {
+  inset: 0;
+  animation: drag 1.6s ease-in-out infinite;
+}
+@keyframes tap {
+  0%,
+  100% {
+    transform: translateY(18%);
+  }
+  48% {
+    transform: translateY(-8%) scale(0.9);
+  }
+}
+@keyframes drag {
+  0%,
+  100% {
+    translate: -16cqw 0;
+    rotate: -15deg;
+  }
+  50% {
+    translate: 16cqw 0;
+    rotate: 12deg;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hand,
+  .swipe .hand {
+    animation: none;
+  }
+}

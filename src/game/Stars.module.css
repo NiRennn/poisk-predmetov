@@ -1,0 +1,89 @@
+.stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22em;
+  vertical-align: middle;
+  line-height: 1;
+}
+.stars svg {
+  width: 1em;
+  height: 1em;
+  filter: drop-shadow(0 0.07em 0.03em #773e2377);
+}
+.stars svg:nth-child(2) {
+  translate: 0 -0.13em;
+  scale: 1.16;
+  animation-delay: 2.3s;
+}
+.stars[data-animate] svg {
+  animation: pop 0.5s 2.15s both;
+}
+.stars[data-animate] svg:nth-child(2) {
+  animation-delay: 2.34s;
+}
+.stars[data-animate] svg:last-child {
+  animation-delay: 2.52s;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.1) rotate(-35deg);
+  }
+  65% {
+    transform: scale(1.3);
+  }
+}
+.burst {
+  display: none;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  filter: drop-shadow(0 0 0.6cqw #ffa313);
+}
+[data-closed] .burst {
+  display: block;
+}
+.burst i {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+.burst i::before {
+  content: "";
+  width: 3.9cqw;
+  height: 3.9cqw;
+  background: radial-gradient(white 10%, #ffdb53 48%, #ffab16);
+  clip-path: polygon(
+    50% 0,
+    64% 36%,
+    100% 50%,
+    64% 64%,
+    50% 100%,
+    36% 64%,
+    0 50%,
+    36% 36%
+  );
+  animation: spark 0.67s 0.41s both;
+}
+.burst i:nth-child(even)::before {
+  width: 2.6cqw;
+  height: 2.6cqw;
+  animation-delay: 0.48s;
+}
+@keyframes spark {
+  from {
+    opacity: 0;
+    transform: translateY(-9cqw) scale(0.1);
+  }
+  32%,
+  60% {
+    opacity: 1;
+    transform: translateY(-15cqw) scale(1.1) rotate(30deg);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-21cqw) scale(0.3) rotate(90deg);
+  }
+}

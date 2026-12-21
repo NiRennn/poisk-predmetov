@@ -1,29 +1,21 @@
 {
-  "0-bag_04": [
-    "0-plush_05",
-    "0-book_03",
-    "0-sock_04",
-    "0-shoe_03",
-    "0-bag_03"
+  "practice-book_01": [
+    "practice-shoe_02"
+  ],
+  "practice-book_02": [
+    "practice-shoe_03"
+  ],
+  "practice-plush_03": [
+    "practice-shoe_01",
+    "practice-book_03"
+  ],
+  "practice-book_03": [
+    "practice-shoe_01"
   ],
   "0-pillow_01": [
-    "0-plush_02",
     "0-sock_02",
-    "0-book_01",
     "0-pillow_02",
     "0-book_02"
-  ],
-  "0-sock_01": [
-    "0-pillow_04"
-  ],
-  "0-book_02": [
-    "0-shoe_01",
-    "0-plush_03",
-    "0-pillow_03"
-  ],
-  "0-bag_01": [
-    "0-bag_02",
-    "0-book_01"
   ],
   "0-pillow_02": [
     "0-plush_02",
@@ -38,6 +30,9 @@
     "0-pillow_06",
     "0-shoe_05"
   ],
+  "0-bag_01": [
+    "0-bag_02"
+  ],
   "0-book_01": [
     "0-plush_01",
     "0-bag_02"
@@ -50,6 +45,12 @@
     "0-shoe_06",
     "0-sock_06"
   ],
+  "0-bag_04": [
+    "0-plush_05",
+    "0-book_03",
+    "0-sock_04",
+    "0-shoe_03"
+  ],
   "0-sock_06": [
     "0-pillow_05"
   ],
@@ -57,19 +58,21 @@
     "0-plush_01"
   ],
   "0-pillow_04": [
-    "0-plush_05",
     "0-sock_04",
     "0-book_04"
   ],
   "0-bag_03": [
     "0-shoe_01",
     "0-book_03",
-    "0-plush_03",
     "0-sock_04"
   ],
   "0-book_04": [
     "0-plush_05",
     "0-sock_04"
+  ],
+  "0-book_02": [
+    "0-shoe_01",
+    "0-plush_03"
   ],
   "0-book_05": [
     "0-sock_05",
@@ -99,23 +102,11 @@
   "0-book_03": [
     "0-shoe_01"
   ],
-  "0-sock_03": [
-    "0-shoe_02",
-    "0-shoe_01"
-  ],
   "0-plush_06": [
     "0-sock_05"
   ],
-  "1-book_04": [
-    "1-pad_04",
-    "1-purse_04",
-    "1-radio_05",
-    "1-plant_03",
-    "1-phones_05",
-    "1-hat_05",
-    "1-clock_04",
-    "1-camera_04",
-    "1-sweater_04"
+  "0-sock_03": [
+    "0-shoe_02"
   ],
   "1-book_03": [
     "1-purse_03",
@@ -125,7 +116,6 @@
     "1-phones_04",
     "1-car_03",
     "1-hat_04",
-    "1-camera_03",
     "1-sweater_03"
   ],
   "1-sweater_02": [
@@ -141,21 +131,14 @@
     "1-phones_02",
     "1-hat_02"
   ],
-  "1-sweater_01": [
-    "1-purse_02",
-    "1-pad_01",
-    "1-guitar_01",
-    "1-plush_01",
-    "1-umbrella_02",
-    "1-pencil_02",
-    "1-pencil_03",
-    "1-camera_02",
-    "1-car_02",
-    "1-clock_02",
-    "1-phones_03",
-    "1-book_02",
-    "1-hat_03",
-    "1-hat_02"
+  "1-book_04": [
+    "1-pad_04",
+    "1-purse_04",
+    "1-plant_03",
+    "1-phones_05",
+    "1-hat_05",
+    "1-clock_04",
+    "1-camera_04"
   ],
   "1-sweater_04": [
     "1-ball_06",
@@ -181,11 +164,8 @@
     "1-camera_03"
   ],
   "1-book_05": [
-    "1-purse_06",
-    "1-plush_05",
     "1-ball_04",
     "1-guitar_06",
-    "1-car_06",
     "1-plant_06",
     "1-phones_06"
   ],
@@ -193,12 +173,10 @@
     "1-radio_04",
     "1-ball_03",
     "1-umbrella_04",
-    "1-guitar_05",
     "1-clock_05",
     "1-plant_04"
   ],
   "1-camera_03": [
-    "1-ball_02",
     "1-purse_03",
     "1-pad_03",
     "1-umbrella_03",
@@ -212,10 +190,8 @@
     "1-ball_06",
     "1-pad_04",
     "1-purse_04",
-    "1-plush_06",
     "1-pencil_04",
     "1-car_04",
-    "1-phones_05",
     "1-hat_05",
     "1-clock_04"
   ],
@@ -233,10 +209,23 @@
   ],
   "1-book_01": [
     "1-purse_01",
-    "1-plush_02",
     "1-plant_01",
     "1-phones_01",
     "1-camera_01"
+  ],
+  "1-sweater_01": [
+    "1-purse_02",
+    "1-pad_01",
+    "1-guitar_01",
+    "1-umbrella_02",
+    "1-pencil_02",
+    "1-pencil_03",
+    "1-camera_02",
+    "1-car_02",
+    "1-clock_02",
+    "1-phones_03",
+    "1-book_02",
+    "1-hat_03"
   ],
   "1-phones_02": [
     "1-ball_01",
@@ -266,7 +255,6 @@
     "1-pad_06",
     "1-plush_06",
     "1-radio_04",
-    "1-purse_05",
     "1-guitar_05",
     "1-pencil_06",
     "1-hat_06",
@@ -329,7 +317,6 @@
   "1-clock_04": [
     "1-pad_04",
     "1-purse_04",
-    "1-radio_05",
     "1-pencil_05",
     "1-plant_03",
     "1-phones_05",
@@ -337,9 +324,7 @@
   ],
   "1-clock_02": [
     "1-purse_02",
-    "1-pad_01",
     "1-guitar_01",
-    "1-plush_01",
     "1-pencil_02",
     "1-camera_02",
     "1-car_02"
@@ -353,16 +338,14 @@
     "1-pencil_03",
     "1-camera_02"
   ],
-  "1-hat_04": [
-    "1-purse_03",
-    "1-pad_03",
-    "1-guitar_03",
-    "1-phones_04",
-    "1-car_03"
-  ],
   "1-camera_05": [
     "1-car_05",
     "1-phones_05"
+  ],
+  "1-hat_04": [
+    "1-purse_03",
+    "1-guitar_03",
+    "1-phones_04"
   ],
   "1-car_03": [
     "1-purse_03",
@@ -383,18 +366,13 @@
   ],
   "1-hat_05": [
     "1-ball_06",
-    "1-pad_04",
     "1-purse_04",
     "1-plush_06",
-    "1-guitar_05",
     "1-pencil_04",
     "1-car_04"
   ],
   "1-umbrella_01": [
     "1-pad_02",
-    "1-guitar_02",
-    "1-radio_02",
-    "1-plant_03",
     "1-car_01"
   ],
   "1-clock_05": [
@@ -412,15 +390,6 @@
     "1-guitar_05",
     "1-pencil_04"
   ],
-  "1-clock_06": [
-    "1-pad_05",
-    "1-plush_04",
-    "1-guitar_06",
-    "1-radio_06",
-    "1-umbrella_05",
-    "1-camera_06",
-    "1-plant_06"
-  ],
   "1-phones_05": [
     "1-pad_04",
     "1-radio_05",
@@ -430,7 +399,6 @@
   ],
   "1-hat_06": [
     "1-plush_05",
-    "1-ball_04",
     "1-car_06",
     "1-umbrella_06"
   ],
@@ -441,21 +409,19 @@
     "1-guitar_04",
     "1-camera_06"
   ],
+  "1-clock_06": [
+    "1-pad_05",
+    "1-plush_04",
+    "1-umbrella_05",
+    "1-camera_06"
+  ],
   "1-hat_01": [
     "1-purse_01",
-    "1-plush_02",
     "1-plant_01"
   ],
   "1-phones_01": [
     "1-purse_01",
     "1-plant_01"
-  ],
-  "1-camera_06": [
-    "1-pad_05",
-    "1-plush_04",
-    "1-radio_06",
-    "1-umbrella_05",
-    "1-guitar_04"
   ],
   "1-pencil_01": [
     "1-plush_02",
@@ -471,7 +437,6 @@
   ],
   "1-pencil_04": [
     "1-ball_06",
-    "1-purse_04",
     "1-plush_06",
     "1-guitar_05"
   ],
@@ -490,47 +455,44 @@
   ],
   "1-pencil_02": [
     "1-purse_02",
-    "1-guitar_02",
-    "1-radio_02",
     "1-umbrella_02"
   ],
   "1-plant_06": [
-    "1-pad_05",
     "1-purse_06",
-    "1-ball_04",
     "1-guitar_06",
     "1-umbrella_05"
   ],
+  "1-camera_06": [
+    "1-plush_04",
+    "1-radio_06",
+    "1-umbrella_05"
+  ],
   "1-radio_03": [
-    "1-ball_02",
     "1-purse_03",
     "1-pad_03",
     "1-umbrella_03"
   ],
   "1-umbrella_06": [
     "1-plush_05",
-    "1-ball_04",
     "1-car_06"
   ],
   "1-guitar_04": [
     "1-purse_06",
     "1-plush_04",
-    "1-guitar_06",
     "1-car_05"
   ],
   "1-pencil_05": [
     "1-pad_04",
     "1-car_05"
   ],
-  "1-umbrella_05": [
-    "1-pad_05",
-    "1-purse_06",
-    "1-guitar_06",
-    "1-radio_06"
-  ],
   "1-plant_03": [
     "1-pad_04",
     "1-radio_05"
+  ],
+  "1-umbrella_05": [
+    "1-pad_05",
+    "1-purse_06",
+    "1-guitar_06"
   ],
   "1-car_06": [
     "1-plush_05",
@@ -547,11 +509,6 @@
     "1-radio_04",
     "1-purse_05"
   ],
-  "1-purse_05": [
-    "1-pad_06",
-    "1-radio_04",
-    "1-umbrella_04"
-  ],
   "1-clock_01": [
     "1-plush_02",
     "1-radio_01"
@@ -560,7 +517,6 @@
     "1-plush_03"
   ],
   "1-pencil_03": [
-    "1-purse_02",
     "1-pad_01",
     "1-guitar_01"
   ],
@@ -588,48 +544,43 @@
     "1-radio_04",
     "1-ball_03"
   ],
-  "1-plant_01": [
-    "1-purse_01",
-    "1-plush_02"
-  ],
   "1-radio_02": [
     "1-ball_01",
     "1-pad_02",
     "1-guitar_02"
   ],
   "1-guitar_06": [
-    "1-pad_05",
     "1-purse_06",
     "1-plush_05",
     "1-ball_04"
   ],
+  "1-purse_05": [
+    "1-radio_04"
+  ],
   "1-ball_03": [
     "1-radio_04"
+  ],
+  "1-plant_01": [
+    "1-purse_01"
   ],
   "1-plush_02": [
     "1-purse_01"
   ],
-  "1-purse_04": [
-    "1-ball_06",
-    "1-pad_04"
-  ],
   "1-ball_04": [
     "1-plush_05"
-  ],
-  "1-umbrella_03": [
-    "1-ball_02",
-    "1-purse_03",
-    "1-pad_03"
   ],
   "1-pad_01": [
     "1-purse_02"
   ],
-  "1-plush_06": [
-    "1-pad_06",
+  "1-purse_04": [
     "1-ball_06"
   ],
   "1-radio_04": [
     "1-pad_06"
+  ],
+  "1-umbrella_03": [
+    "1-ball_02",
+    "1-purse_03"
   ],
   "1-pad_03": [
     "1-purse_03"
@@ -648,8 +599,6 @@
     "2-clock_05",
     "2-milk_06",
     "2-cream_06",
-    "2-fruit_05",
-    "2-gift_06",
     "2-gift_05",
     "2-fruit_06",
     "2-plate_05",
@@ -657,12 +606,10 @@
   ],
   "2-plant_05": [
     "2-veg_06",
-    "2-milk_05",
     "2-spatula_05",
     "2-clock_06",
     "2-purse_03",
     "2-cream_05",
-    "2-bottle_05",
     "2-gift_04",
     "2-pot_06"
   ],
@@ -688,7 +635,6 @@
   "2-book_03": [
     "2-veg_02",
     "2-jam_04",
-    "2-mitt_04",
     "2-spatula_04",
     "2-milk_04",
     "2-milk_03",
@@ -706,25 +652,14 @@
   ],
   "2-pot_01": [
     "2-cake_01",
-    "2-spatula_01",
     "2-jam_01",
     "2-toaster_01",
     "2-mug_01",
     "2-plant_01",
     "2-bottle_01"
   ],
-  "2-book_01": [
-    "2-kettle_04",
-    "2-mitt_03",
-    "2-purse_01",
-    "2-bottle_05",
-    "2-gift_03",
-    "2-cookie_02",
-    "2-plate_02"
-  ],
   "2-pot_03": [
     "2-veg_03",
-    "2-kettle_03",
     "2-mitt_03",
     "2-toaster_04",
     "2-spatula_03",
@@ -736,7 +671,6 @@
     "2-plate_02"
   ],
   "2-plate_03": [
-    "2-veg_02",
     "2-jam_04",
     "2-cake_03",
     "2-toaster_04",
@@ -744,7 +678,6 @@
     "2-milk_04",
     "2-fruit_04",
     "2-toaster_05",
-    "2-plate_01",
     "2-mug_05",
     "2-cookie_03",
     "2-cream_04",
@@ -758,7 +691,6 @@
     "2-kettle_05",
     "2-purse_02",
     "2-fruit_05",
-    "2-toaster_05",
     "2-gift_06",
     "2-cookie_05",
     "2-plate_05"
@@ -787,6 +719,38 @@
     "2-mug_06",
     "2-bottle_06"
   ],
+  "2-plate_02": [
+    "2-veg_03",
+    "2-mitt_03",
+    "2-cake_03",
+    "2-toaster_04",
+    "2-spatula_03",
+    "2-fruit_03",
+    "2-clock_02",
+    "2-cookie_03",
+    "2-cookie_02",
+    "2-book_02"
+  ],
+  "2-book_01": [
+    "2-kettle_04",
+    "2-mitt_03",
+    "2-purse_01",
+    "2-gift_03",
+    "2-cookie_02"
+  ],
+  "2-book_02": [
+    "2-veg_03",
+    "2-mitt_03",
+    "2-cake_03",
+    "2-toaster_04",
+    "2-spatula_03",
+    "2-milk_04",
+    "2-fruit_03",
+    "2-fruit_04",
+    "2-clock_02",
+    "2-cookie_03",
+    "2-cookie_02"
+  ],
   "2-pot_04": [
     "2-veg_02",
     "2-jam_04",
@@ -803,51 +767,7 @@
     "2-plate_01",
     "2-plate_04",
     "2-plant_04",
-    "2-cookie_01",
-    "2-cream_04",
-    "2-cookie_04"
-  ],
-  "2-plate_05": [
-    "2-spatula_06",
-    "2-jam_05",
-    "2-mitt_04",
-    "2-clock_05",
-    "2-kettle_05",
-    "2-purse_02",
-    "2-fruit_05",
-    "2-toaster_05",
-    "2-gift_06",
-    "2-fruit_06",
-    "2-cookie_05",
-    "2-cookie_04"
-  ],
-  "2-plate_02": [
-    "2-veg_03",
-    "2-kettle_03",
-    "2-mitt_03",
-    "2-cake_03",
-    "2-toaster_04",
-    "2-spatula_03",
-    "2-fruit_03",
-    "2-fruit_04",
-    "2-clock_02",
-    "2-gift_03",
-    "2-cookie_03",
-    "2-cookie_02",
-    "2-book_02"
-  ],
-  "2-book_02": [
-    "2-veg_03",
-    "2-mitt_03",
-    "2-cake_03",
-    "2-toaster_04",
-    "2-spatula_03",
-    "2-milk_04",
-    "2-fruit_03",
-    "2-fruit_04",
-    "2-clock_02",
-    "2-cookie_03",
-    "2-cookie_02"
+    "2-cookie_01"
   ],
   "2-cream_04": [
     "2-jam_04",
@@ -862,7 +782,6 @@
     "2-spatula_03",
     "2-fruit_03",
     "2-clock_02",
-    "2-purse_01",
     "2-gift_03"
   ],
   "2-bottle_01": [
@@ -873,13 +792,24 @@
   ],
   "2-cookie_04": [
     "2-cake_04",
-    "2-jam_04",
     "2-mitt_04",
     "2-milk_03",
     "2-mug_04",
     "2-toaster_05",
     "2-gift_02",
     "2-plate_04"
+  ],
+  "2-plate_05": [
+    "2-spatula_06",
+    "2-jam_05",
+    "2-mitt_04",
+    "2-clock_05",
+    "2-kettle_05",
+    "2-purse_02",
+    "2-fruit_05",
+    "2-toaster_05",
+    "2-gift_06",
+    "2-cookie_05"
   ],
   "2-gift_01": [
     "2-cake_02",
@@ -891,16 +821,6 @@
   "2-cookie_01": [
     "2-kettle_03",
     "2-toaster_04",
-    "2-fruit_02",
-    "2-plate_01"
-  ],
-  "2-mug_05": [
-    "2-jam_04",
-    "2-toaster_04",
-    "2-spatula_03",
-    "2-milk_04",
-    "2-fruit_04",
-    "2-toaster_05",
     "2-plate_01"
   ],
   "2-plant_04": [
@@ -908,7 +828,6 @@
     "2-milk_03",
     "2-clock_03",
     "2-mug_04",
-    "2-fruit_02",
     "2-gift_02",
     "2-cream_03",
     "2-plate_01"
@@ -918,17 +837,6 @@
     "2-jam_02",
     "2-toaster_02",
     "2-mug_02"
-  ],
-  "2-bottle_03": [
-    "2-cake_02",
-    "2-mitt_01",
-    "2-milk_02",
-    "2-mug_02"
-  ],
-  "2-plant_01": [
-    "2-jam_01",
-    "2-toaster_01",
-    "2-mug_01"
   ],
   "2-cream_02": [
     "2-kettle_02",
@@ -944,14 +852,11 @@
   "2-fruit_06": [
     "2-spatula_06",
     "2-veg_04",
-    "2-jam_05",
     "2-purse_05",
     "2-milk_06",
-    "2-fruit_05",
     "2-gift_05"
   ],
   "2-pot_06": [
-    "2-kettle_04",
     "2-veg_06",
     "2-mitt_05",
     "2-spatula_05",
@@ -959,17 +864,8 @@
     "2-purse_03",
     "2-toaster_06",
     "2-cream_05",
-    "2-purse_01",
     "2-bottle_05",
     "2-gift_04"
-  ],
-  "2-pot_02": [
-    "2-kettle_02",
-    "2-jam_03",
-    "2-clock_01",
-    "2-spatula_02",
-    "2-fruit_01",
-    "2-toaster_03"
   ],
   "2-mug_03": [
     "2-kettle_02",
@@ -991,7 +887,6 @@
     "2-jam_04",
     "2-kettle_03",
     "2-toaster_04",
-    "2-milk_04",
     "2-milk_03",
     "2-clock_03",
     "2-fruit_02",
@@ -1002,12 +897,9 @@
     "2-veg_05",
     "2-kettle_05",
     "2-mitt_06",
-    "2-mug_06",
-    "2-purse_06",
-    "2-gift_06"
+    "2-purse_06"
   ],
   "2-gift_06": [
-    "2-spatula_06",
     "2-cake_06",
     "2-jam_05",
     "2-clock_05",
@@ -1024,7 +916,6 @@
     "2-gift_02"
   ],
   "2-gift_03": [
-    "2-veg_03",
     "2-kettle_04",
     "2-mitt_03",
     "2-purse_01",
@@ -1039,10 +930,15 @@
     "2-cream_05",
     "2-bottle_05"
   ],
+  "2-pot_02": [
+    "2-jam_03",
+    "2-clock_01",
+    "2-spatula_02",
+    "2-fruit_01"
+  ],
   "2-bottle_04": [
     "2-clock_01",
     "2-mitt_01",
-    "2-milk_02",
     "2-fruit_01"
   ],
   "2-gift_02": [
@@ -1052,7 +948,6 @@
     "2-milk_03",
     "2-clock_03",
     "2-mug_04",
-    "2-toaster_05",
     "2-fruit_02"
   ],
   "2-mug_02": [
@@ -1063,23 +958,17 @@
   ],
   "2-bottle_05": [
     "2-kettle_04",
-    "2-milk_05",
     "2-clock_06",
     "2-purse_01"
   ],
-  "2-toaster_05": [
-    "2-cake_04",
+  "2-mug_05": [
     "2-jam_04",
-    "2-mitt_04",
-    "2-spatula_04",
-    "2-purse_02",
-    "2-milk_03",
-    "2-mug_04"
+    "2-spatula_03",
+    "2-milk_04",
+    "2-toaster_05"
   ],
   "2-cookie_05": [
     "2-jam_05",
-    "2-mitt_04",
-    "2-kettle_05",
     "2-purse_02",
     "2-fruit_05"
   ],
@@ -1092,7 +981,6 @@
     "2-clock_03"
   ],
   "2-cookie_03": [
-    "2-veg_03",
     "2-cake_03",
     "2-toaster_04",
     "2-spatula_03",
@@ -1112,6 +1000,12 @@
     "2-purse_05",
     "2-milk_06"
   ],
+  "2-toaster_05": [
+    "2-cake_04",
+    "2-jam_04",
+    "2-mitt_04",
+    "2-milk_03"
+  ],
   "2-mug_04": [
     "2-cake_04",
     "2-spatula_04",
@@ -1122,10 +1016,9 @@
     "2-kettle_03",
     "2-milk_03"
   ],
-  "2-toaster_02": [
+  "2-bottle_03": [
     "2-cake_02",
-    "2-kettle_01",
-    "2-jam_02",
+    "2-mitt_01",
     "2-milk_02"
   ],
   "2-fruit_05": [
@@ -1153,7 +1046,6 @@
   ],
   "2-bottle_06": [
     "2-cake_05",
-    "2-purse_04",
     "2-clock_04",
     "2-toaster_06"
   ],
@@ -1161,7 +1053,6 @@
     "2-veg_06",
     "2-spatula_05",
     "2-clock_06",
-    "2-purse_03",
     "2-toaster_06"
   ],
   "2-fruit_04": [
@@ -1180,13 +1071,11 @@
   ],
   "2-fruit_03": [
     "2-veg_03",
-    "2-kettle_03",
     "2-mitt_03",
     "2-toaster_04",
     "2-spatula_03"
   ],
   "2-milk_04": [
-    "2-veg_02",
     "2-cake_03",
     "2-toaster_04",
     "2-spatula_03"
@@ -1214,24 +1103,16 @@
     "2-purse_05"
   ],
   "2-milk_03": [
-    "2-cake_04",
     "2-jam_04",
     "2-spatula_04"
-  ],
-  "2-purse_01": [
-    "2-kettle_04",
-    "2-mitt_03",
-    "2-clock_06"
   ],
   "2-purse_03": [
     "2-veg_06",
     "2-milk_05",
-    "2-spatula_05",
     "2-clock_06"
   ],
   "2-mug_01": [
     "2-cake_01",
-    "2-spatula_01",
     "2-jam_01",
     "2-toaster_01"
   ],
@@ -1243,6 +1124,9 @@
     "2-jam_06",
     "2-cake_05",
     "2-purse_04"
+  ],
+  "2-plant_01": [
+    "2-jam_01"
   ],
   "2-toaster_01": [
     "2-cake_01",
@@ -1259,7 +1143,6 @@
     "2-mitt_05"
   ],
   "2-cream_01": [
-    "2-veg_01",
     "2-spatula_01"
   ],
   "2-milk_01": [
@@ -1292,6 +1175,11 @@
     "2-jam_06",
     "2-veg_05"
   ],
+  "2-toaster_02": [
+    "2-cake_02",
+    "2-kettle_01",
+    "2-jam_02"
+  ],
   "2-clock_06": [
     "2-kettle_04",
     "2-veg_06"
@@ -1304,15 +1192,14 @@
     "2-cake_06",
     "2-jam_05"
   ],
-  "2-mitt_04": [
-    "2-cake_04",
-    "2-jam_05"
-  ],
   "2-jam_02": [
     "2-kettle_01"
   ],
   "2-veg_01": [
     "2-kettle_01"
+  ],
+  "2-purse_01": [
+    "2-kettle_04"
   ],
   "2-spatula_02": [
     "2-kettle_02",
@@ -1340,7 +1227,6 @@
     "2-veg_03"
   ],
   "3-pillow_01": [
-    "3-hat_06",
     "3-clock_01",
     "3-clock_05",
     "3-plant_03",
@@ -1351,12 +1237,10 @@
   "3-pillow_02": [
     "3-gift_03",
     "3-phones_03",
-    "3-plant_05",
     "3-phones_06",
     "3-cream_02",
     "3-mug_01",
     "3-plant_01",
-    "3-plant_02",
     "3-sweater_02",
     "3-umbrella_04",
     "3-pad_04"
@@ -1365,22 +1249,17 @@
     "3-hat_01",
     "3-sock_06",
     "3-pencil_05",
-    "3-camera_03",
     "3-bag_05",
     "3-plush_01",
     "3-mug_03",
-    "3-bottle_04",
     "3-pillow_05",
     "3-sweater_05",
     "3-pad_06"
   ],
   "3-umbrella_03": [
-    "3-pencil_06",
-    "3-sock_01",
     "3-pencil_01",
     "3-shoe_05",
     "3-shoe_04",
-    "3-purse_02",
     "3-camera_06",
     "3-mug_06",
     "3-bag_01",
@@ -1394,7 +1273,6 @@
     "3-camera_03",
     "3-clock_04",
     "3-shoe_06",
-    "3-camera_06",
     "3-cream_03",
     "3-bottle_04",
     "3-pillow_05",
@@ -1403,11 +1281,9 @@
   "3-pad_04": [
     "3-gift_03",
     "3-phones_03",
-    "3-plant_05",
     "3-phones_06",
     "3-mug_01",
     "3-plant_01",
-    "3-plant_02",
     "3-radio_01",
     "3-sweater_02",
     "3-umbrella_04"
@@ -1422,7 +1298,6 @@
     "3-camera_05",
     "3-plush_03",
     "3-plush_05",
-    "3-bag_03",
     "3-book_03",
     "3-cream_01",
     "3-bag_02",
@@ -1467,24 +1342,9 @@
     "3-gift_03",
     "3-phones_03",
     "3-plant_05",
-    "3-phones_06",
-    "3-cream_02",
     "3-mug_01",
     "3-plant_01",
-    "3-plant_02",
     "3-sweater_02"
-  ],
-  "3-sweater_03": [
-    "3-purse_05",
-    "3-clock_01",
-    "3-pencil_04",
-    "3-clock_05",
-    "3-purse_01",
-    "3-book_02",
-    "3-plant_03",
-    "3-book_05",
-    "3-radio_03",
-    "3-radio_04"
   ],
   "3-bottle_01": [
     "3-pencil_03",
@@ -1521,14 +1381,12 @@
   "3-radio_02": [
     "3-hat_03",
     "3-plush_02",
-    "3-book_01",
     "3-book_06",
     "3-plant_04",
     "3-sweater_06"
   ],
   "3-pillow_05": [
     "3-hat_01",
-    "3-hat_04",
     "3-sock_06",
     "3-pencil_05",
     "3-sock_03",
@@ -1541,10 +1399,8 @@
     "3-camera_06",
     "3-plush_01",
     "3-bag_01",
-    "3-cream_04",
     "3-mug_04",
     "3-cream_03",
-    "3-mug_03",
     "3-bottle_03",
     "3-bottle_04"
   ],
@@ -1555,17 +1411,13 @@
     "3-clock_04",
     "3-shoe_06",
     "3-bag_05",
-    "3-plush_01",
-    "3-mug_04",
     "3-bottle_03"
   ],
   "3-umbrella_06": [
-    "3-sock_04",
     "3-purse_03",
     "3-sock_05",
     "3-bag_06",
     "3-camera_02",
-    "3-plant_06",
     "3-mug_02",
     "3-bottle_06",
     "3-bottle_02",
@@ -1574,10 +1426,7 @@
   ],
   "3-pillow_06": [
     "3-hat_06",
-    "3-pencil_02",
     "3-gift_02",
-    "3-hat_05",
-    "3-clock_01",
     "3-book_03",
     "3-bag_02",
     "3-umbrella_05"
@@ -1597,7 +1446,6 @@
     "3-bottle_05"
   ],
   "3-pad_06": [
-    "3-hat_01",
     "3-pencil_05",
     "3-plush_01",
     "3-mug_03"
@@ -1626,7 +1474,6 @@
     "3-cream_02",
     "3-mug_01",
     "3-plant_01",
-    "3-mug_05",
     "3-plant_02"
   ],
   "3-plant_02": [
@@ -1669,36 +1516,15 @@
     "3-camera_02",
     "3-mug_02"
   ],
-  "3-bottle_06": [
-    "3-camera_02",
-    "3-plant_06",
-    "3-phones_04",
-    "3-mug_02"
-  ],
   "3-bottle_03": [
     "3-hat_01",
     "3-sock_06",
     "3-pencil_05",
     "3-camera_03",
-    "3-clock_04",
-    "3-shoe_06",
     "3-purse_06",
     "3-purse_02",
     "3-bag_05",
     "3-plush_01",
-    "3-mug_04"
-  ],
-  "3-cream_03": [
-    "3-hat_04",
-    "3-sock_03",
-    "3-camera_03",
-    "3-clock_04",
-    "3-shoe_06",
-    "3-purse_06",
-    "3-purse_02",
-    "3-camera_06",
-    "3-bag_01",
-    "3-cream_04",
     "3-mug_04"
   ],
   "3-mug_05": [
@@ -1722,8 +1548,22 @@
     "3-plush_03",
     "3-plush_05",
     "3-bag_03",
-    "3-book_03",
     "3-bag_02"
+  ],
+  "3-sweater_03": [
+    "3-purse_05",
+    "3-clock_01",
+    "3-pencil_04",
+    "3-clock_05",
+    "3-purse_01",
+    "3-book_02",
+    "3-plant_03",
+    "3-radio_03"
+  ],
+  "3-bottle_06": [
+    "3-camera_02",
+    "3-plant_06",
+    "3-phones_04"
   ],
   "3-mug_02": [
     "3-sock_04",
@@ -1742,7 +1582,6 @@
     "3-book_05"
   ],
   "3-cream_05": [
-    "3-pencil_03",
     "3-hat_03",
     "3-plush_02",
     "3-book_01",
@@ -1757,7 +1596,6 @@
     "3-gift_02",
     "3-hat_05",
     "3-shoe_02",
-    "3-gift_05",
     "3-camera_04",
     "3-camera_05",
     "3-plush_03",
@@ -1770,7 +1608,6 @@
   ],
   "3-pad_05": [
     "3-hat_04",
-    "3-pencil_06",
     "3-sock_01",
     "3-pencil_01",
     "3-shoe_05",
@@ -1787,7 +1624,6 @@
     "3-pencil_06",
     "3-sock_01",
     "3-shoe_05",
-    "3-shoe_04",
     "3-camera_06",
     "3-mug_06",
     "3-phones_01",
@@ -1796,7 +1632,6 @@
   "3-cream_01": [
     "3-gift_01",
     "3-gift_02",
-    "3-hat_05",
     "3-camera_04",
     "3-camera_05",
     "3-book_03"
@@ -1807,14 +1642,6 @@
     "3-book_01",
     "3-book_06"
   ],
-  "3-bag_04": [
-    "3-pencil_01",
-    "3-sock_05",
-    "3-shoe_04",
-    "3-bag_06",
-    "3-mug_06",
-    "3-phones_01"
-  ],
   "3-cream_04": [
     "3-hat_04",
     "3-pencil_06",
@@ -1822,7 +1649,6 @@
     "3-sock_03",
     "3-shoe_05",
     "3-shoe_04",
-    "3-purse_02",
     "3-camera_06",
     "3-mug_06",
     "3-bag_01",
@@ -1831,7 +1657,6 @@
   "3-radio_03": [
     "3-purse_05",
     "3-clock_01",
-    "3-pencil_04",
     "3-clock_05",
     "3-purse_01",
     "3-book_02",
@@ -1849,15 +1674,23 @@
     "3-plush_05",
     "3-bag_03"
   ],
-  "3-mug_04": [
+  "3-cream_03": [
+    "3-hat_04",
     "3-sock_03",
+    "3-clock_04",
+    "3-shoe_06",
+    "3-purse_06",
+    "3-purse_02",
+    "3-camera_06",
+    "3-bag_01"
+  ],
+  "3-mug_04": [
     "3-purse_06",
     "3-purse_02",
     "3-bag_05",
     "3-bag_01"
   ],
   "3-radio_05": [
-    "3-sock_04",
     "3-purse_03",
     "3-shoe_03",
     "3-bag_06",
@@ -1875,7 +1708,6 @@
   "3-bag_01": [
     "3-hat_04",
     "3-sock_03",
-    "3-shoe_05",
     "3-clock_04",
     "3-shoe_04",
     "3-purse_06",
@@ -1917,7 +1749,6 @@
     "3-plush_06"
   ],
   "3-plush_05": [
-    "3-purse_04",
     "3-sock_02",
     "3-gift_05",
     "3-shoe_01",
@@ -1925,7 +1756,6 @@
     "3-plush_03"
   ],
   "3-phones_06": [
-    "3-gift_04",
     "3-phones_03"
   ],
   "3-plush_03": [
@@ -1969,31 +1799,28 @@
   ],
   "3-clock_02": [
     "3-pencil_03",
-    "3-purse_04",
     "3-plush_02",
     "3-book_01",
     "3-clock_06",
     "3-camera_01"
+  ],
+  "3-bag_04": [
+    "3-pencil_01",
+    "3-sock_05",
+    "3-shoe_04",
+    "3-bag_06"
   ],
   "3-camera_02": [
     "3-sock_05",
     "3-bag_06"
   ],
   "3-cream_06": [
-    "3-purse_03",
     "3-shoe_03",
     "3-bag_06"
   ],
   "3-book_04": [
     "3-shoe_02",
-    "3-sock_02",
     "3-gift_05",
-    "3-shoe_01"
-  ],
-  "3-camera_05": [
-    "3-gift_01",
-    "3-gift_05",
-    "3-camera_04",
     "3-shoe_01"
   ],
   "3-book_05": [
@@ -2024,10 +1851,7 @@
     "3-hat_01",
     "3-sock_06",
     "3-pencil_05",
-    "3-camera_03",
-    "3-clock_04",
-    "3-purse_06",
-    "3-purse_02"
+    "3-purse_06"
   ],
   "3-purse_02": [
     "3-hat_04",
@@ -2062,37 +1886,22 @@
     "3-camera_04"
   ],
   "3-shoe_06": [
-    "3-sock_06",
     "3-sock_03",
     "3-camera_03",
     "3-clock_04"
   ],
   "3-clock_04": [
     "3-hat_04",
-    "3-sock_06",
     "3-sock_03",
     "3-camera_03"
   ],
-  "3-clock_05": [
-    "3-clock_01"
-  ],
-  "3-pencil_04": [
-    "3-purse_05",
-    "3-clock_01"
-  ],
-  "3-shoe_01": [
+  "3-camera_05": [
     "3-gift_01",
-    "3-shoe_02",
-    "3-sock_02",
     "3-gift_05"
   ],
-  "3-camera_04": [
-    "3-hat_06",
-    "3-pencil_02",
-    "3-gift_01",
-    "3-gift_02",
-    "3-hat_05",
+  "3-shoe_01": [
     "3-shoe_02",
+    "3-sock_02",
     "3-gift_05"
   ],
   "3-bag_06": [
@@ -2105,6 +1914,13 @@
     "3-gift_01",
     "3-shoe_02",
     "3-sock_02"
+  ],
+  "3-camera_04": [
+    "3-pencil_02",
+    "3-gift_01",
+    "3-gift_02",
+    "3-hat_05",
+    "3-shoe_02"
   ],
   "3-shoe_04": [
     "3-hat_04",
@@ -2120,9 +1936,6 @@
     "3-pencil_03",
     "3-hat_03"
   ],
-  "3-purse_06": [
-    "3-sock_03"
-  ],
   "3-camera_03": [
     "3-sock_06",
     "3-sock_03"
@@ -2132,7 +1945,6 @@
     "3-purse_03"
   ],
   "3-sock_05": [
-    "3-sock_04",
     "3-purse_03"
   ],
   "3-shoe_05": [
@@ -2144,6 +1956,9 @@
   "3-purse_03": [
     "3-sock_04"
   ],
+  "3-pencil_04": [
+    "3-purse_05"
+  ],
   "3-phones_03": [
     "3-gift_04"
   ],
@@ -2151,27 +1966,18 @@
     "3-gift_03"
   ],
   "3-hat_05": [
-    "3-hat_06",
     "3-pencil_02",
     "3-gift_01",
     "3-gift_02"
   ],
   "3-clock_06": [
-    "3-pencil_03",
     "3-purse_04"
   ],
   "3-sock_02": [
     "3-purse_04"
   ],
-  "3-shoe_02": [
-    "3-gift_01"
-  ],
   "3-pencil_01": [
     "3-sock_01"
-  ],
-  "3-clock_03": [
-    "3-hat_02",
-    "3-gift_06"
   ],
   "3-gift_04": [
     "3-gift_06"
@@ -2183,6 +1989,9 @@
   "3-pencil_05": [
     "3-hat_01",
     "3-sock_06"
+  ],
+  "3-clock_03": [
+    "3-hat_02"
   ],
   "3-gift_06": [
     "3-hat_02"
@@ -2204,9 +2013,7 @@
     "4-umbrella_05",
     "4-bottle_06",
     "4-plant_03",
-    "4-bag_05",
     "4-book_02",
-    "4-ball_05",
     "4-sweater_01",
     "4-pillow_03",
     "4-shoe_05",
@@ -2225,11 +2032,7 @@
     "4-bottle_02",
     "4-camera_05",
     "4-camera_03",
-    "4-veg_03",
     "4-hat_05",
-    "4-jam_02",
-    "4-purse_06",
-    "4-bag_06",
     "4-radio_05",
     "4-gift_04",
     "4-gift_03",
@@ -2242,13 +2045,11 @@
     "4-bag_03",
     "4-ball_05",
     "4-cookie_06",
-    "4-sweater_01",
     "4-pillow_03",
     "4-radio_04",
     "4-sweater_03"
   ],
   "4-sweater_03": [
-    "4-fruit_05",
     "4-bag_05",
     "4-ball_04",
     "4-bag_03",
@@ -2270,7 +2071,6 @@
     "4-shoe_04"
   ],
   "4-radio_02": [
-    "4-bottle_01",
     "4-fruit_06",
     "4-fruit_02",
     "4-umbrella_06",
@@ -2282,10 +2082,8 @@
     "4-purse_05"
   ],
   "4-kettle_03": [
-    "4-mug_02",
     "4-fruit_04",
     "4-mug_06",
-    "4-jam_03",
     "4-cream_02",
     "4-clock_02",
     "4-sweater_05"
@@ -2300,14 +2098,11 @@
     "4-jam_03",
     "4-ball_01",
     "4-purse_03",
-    "4-cream_04",
     "4-cream_05",
     "4-pillow_04"
   ],
   "4-purse_05": [
-    "4-fruit_06",
     "4-mug_02",
-    "4-camera_04",
     "4-veg_03",
     "4-ball_03",
     "4-purse_04",
@@ -2318,9 +2113,7 @@
   ],
   "4-shoe_05": [
     "4-bottle_06",
-    "4-fruit_01",
     "4-bag_05",
-    "4-bag_03",
     "4-ball_05",
     "4-sweater_01",
     "4-pillow_03"
@@ -2362,17 +2155,7 @@
     "4-camera_05",
     "4-jam_06",
     "4-purse_06",
-    "4-purse_01",
     "4-sweater_06",
-    "4-radio_05",
-    "4-gift_04"
-  ],
-  "4-gift_03": [
-    "4-bottle_02",
-    "4-camera_05",
-    "4-camera_03",
-    "4-hat_05",
-    "4-radio_05",
     "4-gift_04"
   ],
   "4-radio_01": [
@@ -2385,7 +2168,6 @@
     "4-veg_02",
     "4-book_01",
     "4-ball_02",
-    "4-gift_05",
     "4-clock_04"
   ],
   "4-shoe_01": [
@@ -2397,18 +2179,22 @@
     "4-cream_01",
     "4-purse_02"
   ],
+  "4-gift_03": [
+    "4-bottle_02",
+    "4-camera_03",
+    "4-hat_05",
+    "4-radio_05"
+  ],
   "4-gift_04": [
     "4-umbrella_01",
     "4-camera_05",
     "4-jam_06",
-    "4-clock_01",
     "4-purse_06",
     "4-sweater_06",
     "4-radio_05"
   ],
   "4-radio_05": [
     "4-camera_05",
-    "4-camera_03",
     "4-jam_06",
     "4-purse_06",
     "4-sweater_06"
@@ -2416,11 +2202,9 @@
   "4-pillow_03": [
     "4-bottle_06",
     "4-fruit_01",
-    "4-plant_03",
     "4-mug_06",
     "4-bag_05",
     "4-ball_04",
-    "4-book_02",
     "4-bag_03",
     "4-ball_05",
     "4-sweater_01"
@@ -2434,13 +2218,11 @@
   ],
   "4-shoe_04": [
     "4-umbrella_02",
-    "4-camera_06",
     "4-book_05",
     "4-bag_02",
     "4-clock_03",
     "4-bag_04",
     "4-jam_01",
-    "4-cookie_03",
     "4-ball_06"
   ],
   "4-cream_03": [
@@ -2449,7 +2231,6 @@
     "4-ball_06"
   ],
   "4-sweater_06": [
-    "4-bottle_05",
     "4-umbrella_01",
     "4-camera_05",
     "4-mug_01",
@@ -2463,19 +2244,10 @@
   ],
   "4-kettle_02": [
     "4-mug_02",
-    "4-mug_05",
     "4-ball_03",
     "4-purse_04",
     "4-clock_01",
     "4-bag_06"
-  ],
-  "4-purse_02": [
-    "4-umbrella_03",
-    "4-mug_05",
-    "4-camera_04",
-    "4-bag_01",
-    "4-clock_02",
-    "4-cream_01"
   ],
   "4-bag_06": [
     "4-bottle_01",
@@ -2487,7 +2259,6 @@
     "4-veg_04",
     "4-veg_03",
     "4-ball_03",
-    "4-bag_01",
     "4-clock_01"
   ],
   "4-purse_06": [
@@ -2516,7 +2287,6 @@
     "4-clock_02"
   ],
   "4-cream_01": [
-    "4-mug_02",
     "4-umbrella_03",
     "4-camera_04",
     "4-cream_02",
@@ -2550,15 +2320,7 @@
     "4-hat_04",
     "4-hat_03",
     "4-mug_04",
-    "4-jam_03",
     "4-clock_06"
-  ],
-  "4-clock_01": [
-    "4-fruit_06",
-    "4-mug_02",
-    "4-veg_03",
-    "4-ball_03",
-    "4-purse_04"
   ],
   "4-pillow_01": [
     "4-camera_02",
@@ -2578,14 +2340,11 @@
   ],
   "4-radio_06": [
     "4-veg_06",
-    "4-hat_06",
     "4-gift_06"
   ],
   "4-sweater_01": [
     "4-bottle_06",
-    "4-fruit_01",
     "4-bag_05",
-    "4-book_02",
     "4-bag_03",
     "4-ball_05"
   ],
@@ -2595,6 +2354,12 @@
     "4-bag_03",
     "4-ball_05"
   ],
+  "4-purse_02": [
+    "4-umbrella_03",
+    "4-mug_05",
+    "4-camera_04",
+    "4-bag_01"
+  ],
   "4-clock_04": [
     "4-veg_02",
     "4-ball_02",
@@ -2603,7 +2368,6 @@
   ],
   "4-cookie_03": [
     "4-bag_02",
-    "4-clock_03",
     "4-bag_04",
     "4-jam_01"
   ],
@@ -2613,19 +2377,13 @@
   "4-ball_05": [
     "4-bottle_06",
     "4-fruit_01",
-    "4-mug_06",
     "4-bag_05",
     "4-ball_04",
     "4-bag_03"
   ],
-  "4-purse_01": [
-    "4-umbrella_01",
-    "4-mug_01",
-    "4-camera_01",
-    "4-cookie_04",
-    "4-book_04",
-    "4-book_01",
-    "4-jam_06"
+  "4-clock_01": [
+    "4-veg_03",
+    "4-ball_03"
   ],
   "4-purse_04": [
     "4-bottle_05",
@@ -2634,10 +2392,7 @@
     "4-ball_03"
   ],
   "4-clock_02": [
-    "4-mug_02",
     "4-umbrella_03",
-    "4-camera_04",
-    "4-book_06",
     "4-jam_03",
     "4-cream_02"
   ],
@@ -2648,18 +2403,24 @@
     "4-hat_02",
     "4-jam_05"
   ],
+  "4-purse_01": [
+    "4-umbrella_01",
+    "4-mug_01",
+    "4-camera_01",
+    "4-cookie_04",
+    "4-book_04",
+    "4-book_01"
+  ],
   "4-ball_02": [
     "4-mug_01",
     "4-veg_02",
     "4-book_01"
   ],
   "4-kettle_06": [
-    "4-bottle_06",
     "4-plant_03",
     "4-book_02"
   ],
   "4-ball_06": [
-    "4-fruit_03",
     "4-umbrella_02",
     "4-camera_06",
     "4-book_05",
@@ -2668,9 +2429,7 @@
     "4-bag_04"
   ],
   "4-jam_01": [
-    "4-book_05",
     "4-bag_02",
-    "4-book_03",
     "4-clock_03",
     "4-bag_04"
   ],
@@ -2695,16 +2454,9 @@
     "4-bag_02"
   ],
   "4-book_03": [
-    "4-plant_06",
     "4-veg_05",
     "4-mug_03",
     "4-jam_04"
-  ],
-  "4-jam_06": [
-    "4-umbrella_01",
-    "4-camera_05",
-    "4-camera_01",
-    "4-book_04"
   ],
   "4-gift_06": [
     "4-veg_06",
@@ -2713,7 +2465,6 @@
   ],
   "4-bag_03": [
     "4-fruit_01",
-    "4-fruit_04",
     "4-mug_06",
     "4-bag_05",
     "4-ball_04"
@@ -2723,14 +2474,8 @@
     "4-book_05"
   ],
   "4-ball_04": [
-    "4-fruit_04",
     "4-mug_06",
     "4-bag_05"
-  ],
-  "4-cream_02": [
-    "4-umbrella_03",
-    "4-fruit_04",
-    "4-jam_03"
   ],
   "4-jam_05": [
     "4-camera_02",
@@ -2742,17 +2487,11 @@
     "4-plant_05",
     "4-umbrella_05",
     "4-bottle_03",
-    "4-hat_04",
     "4-mug_04"
   ],
   "4-book_01": [
     "4-mug_01",
     "4-veg_02",
-    "4-cookie_04"
-  ],
-  "4-book_04": [
-    "4-umbrella_01",
-    "4-camera_01",
     "4-cookie_04"
   ],
   "4-gift_02": [
@@ -2769,7 +2508,6 @@
     "4-veg_03"
   ],
   "4-cream_04": [
-    "4-plant_06",
     "4-book_06",
     "4-cookie_05",
     "4-hat_03"
@@ -2777,17 +2515,12 @@
   "4-jam_03": [
     "4-bottle_04",
     "4-hat_04",
-    "4-book_06",
-    "4-mug_06",
-    "4-hat_03"
+    "4-mug_06"
   ],
   "4-veg_03": [
-    "4-plant_02",
     "4-fruit_06",
     "4-fruit_02",
     "4-umbrella_06",
-    "4-veg_04",
-    "4-hat_01",
     "4-cookie_02"
   ],
   "4-jam_04": [
@@ -2795,21 +2528,18 @@
     "4-mug_03"
   ],
   "4-hat_03": [
-    "4-bottle_03",
     "4-bottle_04",
     "4-hat_04",
     "4-book_06",
     "4-cookie_05"
   ],
   "4-cookie_05": [
-    "4-plant_06",
     "4-bottle_04",
     "4-book_06"
   ],
   "4-cookie_02": [
     "4-plant_02",
     "4-fruit_02",
-    "4-umbrella_06",
     "4-hat_01"
   ],
   "4-hat_06": [
@@ -2822,34 +2552,40 @@
     "4-bottle_03",
     "4-hat_04"
   ],
-  "4-book_06": [
-    "4-bottle_04",
-    "4-hat_04"
-  ],
   "4-cookie_04": [
     "4-mug_01",
     "4-veg_02"
-  ],
-  "4-bag_01": [
-    "4-bottle_01",
-    "4-umbrella_03",
-    "4-mug_05",
-    "4-camera_04",
-    "4-veg_04",
-    "4-veg_05"
   ],
   "4-mug_03": [
     "4-veg_05"
   ],
   "4-hat_02": [
     "4-camera_02",
-    "4-plant_01",
     "4-plant_04",
     "4-veg_01"
+  ],
+  "4-bag_01": [
+    "4-bottle_01",
+    "4-umbrella_03",
+    "4-mug_05",
+    "4-camera_04",
+    "4-veg_04"
   ],
   "4-hat_05": [
     "4-bottle_02",
     "4-camera_03"
+  ],
+  "4-jam_06": [
+    "4-umbrella_01",
+    "4-camera_05",
+    "4-camera_01"
+  ],
+  "4-book_04": [
+    "4-umbrella_01",
+    "4-camera_01"
+  ],
+  "4-book_06": [
+    "4-bottle_04"
   ],
   "4-hat_04": [
     "4-plant_05",
@@ -2861,24 +2597,13 @@
     "4-umbrella_02",
     "4-camera_06"
   ],
-  "4-veg_05": [
-    "4-camera_06"
-  ],
-  "4-mug_06": [
-    "4-fruit_01",
+  "4-ball_03": [
+    "4-bottle_05",
+    "4-mug_02",
     "4-fruit_04"
   ],
   "4-veg_02": [
     "4-mug_01"
-  ],
-  "4-veg_04": [
-    "4-bottle_01",
-    "4-fruit_02",
-    "4-mug_05",
-    "4-camera_04"
-  ],
-  "4-umbrella_04": [
-    "4-veg_06"
   ],
   "4-camera_04": [
     "4-bottle_01",
@@ -2889,8 +2614,7 @@
     "4-camera_02",
     "4-plant_04"
   ],
-  "4-mug_05": [
-    "4-bottle_01",
+  "4-cream_02": [
     "4-umbrella_03"
   ],
   "4-hat_01": [
@@ -2898,7 +2622,7 @@
     "4-fruit_02",
     "4-umbrella_06"
   ],
-  "4-ball_03": [
+  "4-fruit_04": [
     "4-bottle_05",
     "4-mug_02"
   ],
@@ -2910,8 +2634,11 @@
     "4-bottle_06",
     "4-plant_03"
   ],
+  "4-veg_04": [
+    "4-bottle_01",
+    "4-fruit_02"
+  ],
   "4-umbrella_06": [
-    "4-plant_02",
     "4-fruit_06",
     "4-fruit_02"
   ],
@@ -2922,32 +2649,24 @@
     "4-bottle_06",
     "4-fruit_01"
   ],
+  "4-mug_06": [
+    "4-fruit_01"
+  ],
   "4-plant_03": [
-    "4-plant_05",
     "4-umbrella_05",
     "4-bottle_06"
   ],
   "4-fruit_01": [
     "4-bottle_06"
   ],
-  "4-plant_04": [
-    "4-camera_02",
-    "4-plant_01"
-  ],
   "4-camera_01": [
     "4-umbrella_01"
   ],
-  "4-camera_05": [
-    "4-umbrella_01"
-  ],
-  "4-bottle_06": [
-    "4-umbrella_05"
+  "4-plant_04": [
+    "4-camera_02"
   ],
   "4-plant_01": [
     "4-camera_02"
-  ],
-  "4-fruit_04": [
-    "4-bottle_05"
   ],
   "4-mug_02": [
     "4-bottle_05"
@@ -2984,7 +2703,6 @@
     "5-cookie_01",
     "5-sweater_05",
     "5-mug_04",
-    "5-umbrella_01",
     "5-phones_03"
   ],
   "5-umbrella_04": [
@@ -3001,30 +2719,11 @@
     "5-sweater_06"
   ],
   "5-sweater_03": [
-    "5-plush_04",
     "5-ball_06",
     "5-guitar_03",
     "5-sock_03",
-    "5-gift_03",
     "5-pillow_03",
     "5-sweater_01",
-    "5-sweater_06"
-  ],
-  "5-pillow_02": [
-    "5-ball_04",
-    "5-pad_01",
-    "5-pad_04",
-    "5-car_04",
-    "5-pencil_06",
-    "5-pencil_01",
-    "5-guitar_02",
-    "5-shoe_06",
-    "5-guitar_05",
-    "5-gift_03",
-    "5-camera_05",
-    "5-gift_04",
-    "5-clock_02",
-    "5-phones_05",
     "5-sweater_06"
   ],
   "5-phones_03": [
@@ -3034,7 +2733,6 @@
     "5-purse_04",
     "5-book_01",
     "5-cookie_05",
-    "5-mug_01",
     "5-phones_06",
     "5-cookie_01",
     "5-mug_06",
@@ -3067,21 +2765,8 @@
     "5-shoe_01",
     "5-gift_04",
     "5-cookie_04",
-    "5-mug_01",
     "5-clock_02",
     "5-radio_01"
-  ],
-  "5-sweater_02": [
-    "5-ball_03",
-    "5-pad_02",
-    "5-sock_01",
-    "5-shoe_02",
-    "5-hat_05",
-    "5-clock_05",
-    "5-book_06",
-    "5-pillow_06",
-    "5-cookie_03",
-    "5-bag_06"
   ],
   "5-sweater_06": [
     "5-plush_06",
@@ -3101,23 +2786,11 @@
   "5-sweater_04": [
     "5-pencil_04",
     "5-pad_03",
-    "5-gift_06",
     "5-bag_03",
     "5-clock_06",
     "5-pillow_05",
     "5-phones_02",
     "5-pillow_01"
-  ],
-  "5-sweater_01": [
-    "5-ball_04",
-    "5-ball_06",
-    "5-sock_03",
-    "5-shoe_06",
-    "5-gift_03",
-    "5-bottle_01",
-    "5-clock_02",
-    "5-pillow_03",
-    "5-bag_05"
   ],
   "5-umbrella_01": [
     "5-ball_02",
@@ -3137,19 +2810,14 @@
   "5-pillow_01": [
     "5-pencil_04",
     "5-bag_03",
-    "5-clock_06",
     "5-pillow_05",
     "5-phones_02"
   ],
   "5-bag_05": [
     "5-plush_06",
     "5-ball_05",
-    "5-ball_06",
-    "5-sock_03",
-    "5-shoe_04",
     "5-shoe_06",
     "5-gift_01",
-    "5-gift_03",
     "5-purse_05",
     "5-bottle_01",
     "5-clock_04",
@@ -3157,9 +2825,16 @@
     "5-mug_05",
     "5-phones_04"
   ],
+  "5-sweater_01": [
+    "5-ball_06",
+    "5-sock_03",
+    "5-shoe_06",
+    "5-gift_03",
+    "5-clock_02",
+    "5-pillow_03"
+  ],
   "5-radio_01": [
     "5-ball_01",
-    "5-plush_02",
     "5-plush_05",
     "5-pad_04",
     "5-car_04",
@@ -3171,11 +2846,19 @@
     "5-mug_01",
     "5-mug_06"
   ],
+  "5-sweater_02": [
+    "5-ball_03",
+    "5-pad_02",
+    "5-sock_01",
+    "5-shoe_02",
+    "5-hat_05",
+    "5-pillow_06",
+    "5-cookie_03"
+  ],
   "5-phones_04": [
     "5-plush_06",
     "5-ball_04",
     "5-ball_05",
-    "5-sock_02",
     "5-shoe_04",
     "5-shoe_06",
     "5-gift_01",
@@ -3209,7 +2892,6 @@
     "5-purse_01",
     "5-shoe_05",
     "5-purse_04",
-    "5-book_01",
     "5-phones_06"
   ],
   "5-cookie_01": [
@@ -3243,12 +2925,10 @@
     "5-bag_03"
   ],
   "5-radio_03": [
-    "5-car_01",
     "5-sock_06",
     "5-bottle_04",
     "5-book_03",
     "5-book_02",
-    "5-clock_03",
     "5-clock_01"
   ],
   "5-phones_01": [
@@ -3261,6 +2941,19 @@
     "5-guitar_04",
     "5-bag_02",
     "5-clock_03"
+  ],
+  "5-pillow_02": [
+    "5-ball_04",
+    "5-car_04",
+    "5-pencil_06",
+    "5-pencil_01",
+    "5-guitar_02",
+    "5-guitar_05",
+    "5-gift_03",
+    "5-camera_05",
+    "5-gift_04",
+    "5-clock_02",
+    "5-phones_05"
   ],
   "5-phones_05": [
     "5-ball_04",
@@ -3298,7 +2991,6 @@
     "5-sock_01",
     "5-shoe_02",
     "5-hat_05",
-    "5-clock_05",
     "5-pillow_06"
   ],
   "5-clock_01": [
@@ -3306,25 +2998,20 @@
     "5-book_03",
     "5-book_02"
   ],
+  "5-mug_06": [
+    "5-ball_01",
+    "5-plush_02",
+    "5-hat_04",
+    "5-mug_01"
+  ],
   "5-pillow_06": [
     "5-ball_03",
     "5-car_03",
     "5-pad_02",
     "5-sock_01",
     "5-shoe_02",
-    "5-purse_03",
     "5-hat_05",
-    "5-clock_05",
-    "5-book_06"
-  ],
-  "5-mug_06": [
-    "5-ball_01",
-    "5-plush_02",
-    "5-guitar_02",
-    "5-hat_04",
-    "5-bottle_02",
-    "5-cookie_05",
-    "5-mug_01"
+    "5-clock_05"
   ],
   "5-radio_05": [
     "5-camera_04",
@@ -3333,7 +3020,6 @@
   ],
   "5-clock_03": [
     "5-car_01",
-    "5-plush_01",
     "5-gift_02",
     "5-sock_06",
     "5-guitar_04",
@@ -3354,7 +3040,6 @@
     "5-pad_04",
     "5-car_04",
     "5-guitar_06",
-    "5-pencil_06",
     "5-pencil_01",
     "5-guitar_02",
     "5-sock_03",
@@ -3406,10 +3091,8 @@
     "5-guitar_03",
     "5-shoe_03",
     "5-camera_02",
-    "5-bottle_06",
     "5-hat_01",
     "5-bottle_05",
-    "5-mug_03",
     "5-book_05"
   ],
   "5-book_04": [
@@ -3424,9 +3107,7 @@
   "5-cookie_04": [
     "5-plush_05",
     "5-pad_04",
-    "5-car_04",
     "5-guitar_06",
-    "5-guitar_03",
     "5-shoe_01",
     "5-gift_04",
     "5-mug_03"
@@ -3434,10 +3115,7 @@
   "5-book_05": [
     "5-guitar_06",
     "5-guitar_03",
-    "5-shoe_03",
     "5-camera_02",
-    "5-bottle_06",
-    "5-hat_01",
     "5-bottle_05",
     "5-mug_03"
   ],
@@ -3456,7 +3134,6 @@
     "5-cookie_06"
   ],
   "5-book_06": [
-    "5-pad_06",
     "5-car_05",
     "5-gift_05",
     "5-bottle_03",
@@ -3486,7 +3163,6 @@
   "5-camera_06": [
     "5-pad_06",
     "5-car_05",
-    "5-sock_05",
     "5-plush_01",
     "5-gift_05",
     "5-camera_03",
@@ -3513,7 +3189,6 @@
   "5-mug_01": [
     "5-ball_01",
     "5-plush_05",
-    "5-pad_04",
     "5-car_04",
     "5-guitar_06",
     "5-guitar_02",
@@ -3523,7 +3198,6 @@
   "5-hat_01": [
     "5-shoe_03",
     "5-pencil_03",
-    "5-purse_06",
     "5-camera_02",
     "5-bottle_06"
   ],
@@ -3533,11 +3207,8 @@
   "5-hat_06": [
     "5-pad_06",
     "5-car_05",
-    "5-sock_05",
-    "5-pencil_02",
     "5-plush_01",
     "5-gift_05",
-    "5-pad_05",
     "5-camera_03",
     "5-bottle_03",
     "5-hat_02"
@@ -3550,29 +3221,18 @@
     "5-shoe_05"
   ],
   "5-bottle_01": [
-    "5-plush_06",
     "5-shoe_06",
     "5-purse_05"
   ],
   "5-hat_04": [
     "5-ball_01",
-    "5-plush_05",
-    "5-pad_04",
     "5-car_04",
-    "5-guitar_06",
     "5-guitar_02",
     "5-gift_04"
   ],
   "5-book_03": [
     "5-sock_06",
     "5-bottle_04"
-  ],
-  "5-hat_05": [
-    "5-ball_03",
-    "5-car_03",
-    "5-pad_02",
-    "5-shoe_02",
-    "5-purse_03"
   ],
   "5-hat_02": [
     "5-pad_06",
@@ -3588,7 +3248,6 @@
     "5-sock_05",
     "5-sock_04",
     "5-pad_05",
-    "5-gift_02",
     "5-sock_06",
     "5-camera_03"
   ],
@@ -3609,14 +3268,6 @@
     "5-shoe_06",
     "5-gift_03"
   ],
-  "5-mug_03": [
-    "5-pad_04",
-    "5-car_04",
-    "5-guitar_06",
-    "5-guitar_03",
-    "5-shoe_01",
-    "5-gift_03"
-  ],
   "5-camera_05": [
     "5-ball_04",
     "5-pad_01",
@@ -3628,11 +3279,9 @@
   ],
   "5-camera_02": [
     "5-plush_05",
-    "5-shoe_01",
     "5-purse_06"
   ],
   "5-purse_02": [
-    "5-car_01",
     "5-plush_01",
     "5-gift_02",
     "5-camera_04"
@@ -3642,18 +3291,20 @@
     "5-sock_06"
   ],
   "5-purse_05": [
-    "5-plush_06",
-    "5-shoe_06",
-    "5-gift_01"
+    "5-shoe_06"
   ],
   "5-gift_03": [
-    "5-plush_06",
     "5-ball_04",
-    "5-car_04",
     "5-ball_06",
     "5-pencil_01",
     "5-sock_03",
     "5-shoe_06"
+  ],
+  "5-mug_03": [
+    "5-pad_04",
+    "5-guitar_06",
+    "5-guitar_03",
+    "5-shoe_01"
   ],
   "5-gift_04": [
     "5-plush_05",
@@ -3663,8 +3314,13 @@
     "5-guitar_02",
     "5-shoe_01"
   ],
-  "5-purse_03": [
+  "5-hat_05": [
     "5-ball_03",
+    "5-car_03",
+    "5-pad_02",
+    "5-shoe_02"
+  ],
+  "5-purse_03": [
     "5-car_03",
     "5-hat_03",
     "5-shoe_02"
@@ -3692,12 +3348,10 @@
   "5-camera_01": [
     "5-car_06",
     "5-ball_02",
-    "5-pad_03",
     "5-gift_06"
   ],
   "5-gift_01": [
     "5-plush_06",
-    "5-ball_04",
     "5-ball_05",
     "5-guitar_01",
     "5-sock_02",
@@ -3720,14 +3374,6 @@
     "5-pencil_02",
     "5-shoe_03"
   ],
-  "5-shoe_01": [
-    "5-plush_05",
-    "5-pad_04",
-    "5-car_04",
-    "5-guitar_06",
-    "5-guitar_03",
-    "5-guitar_02"
-  ],
   "5-camera_04": [
     "5-plush_01",
     "5-gift_02"
@@ -3742,11 +3388,9 @@
   ],
   "5-camera_03": [
     "5-plush_04",
-    "5-pad_06",
     "5-sock_05",
     "5-sock_04",
     "5-plush_01",
-    "5-gift_05",
     "5-pad_05"
   ],
   "5-bottle_03": [
@@ -3755,23 +3399,12 @@
     "5-plush_01",
     "5-gift_05"
   ],
-  "5-gift_02": [
-    "5-car_01",
-    "5-plush_01"
-  ],
-  "5-pad_05": [
-    "5-plush_04",
-    "5-sock_05",
-    "5-sock_04",
-    "5-plush_01"
-  ],
   "5-gift_05": [
     "5-pad_06",
     "5-car_05",
     "5-plush_01"
   ],
   "5-sock_02": [
-    "5-plush_06",
     "5-ball_05",
     "5-guitar_01"
   ],
@@ -3787,8 +3420,7 @@
   "5-sock_03": [
     "5-ball_06"
   ],
-  "5-guitar_02": [
-    "5-ball_01",
+  "5-shoe_01": [
     "5-plush_05",
     "5-pad_04",
     "5-car_04",
@@ -3797,9 +3429,10 @@
   "5-guitar_03": [
     "5-guitar_06"
   ],
-  "5-purse_01": [
-    "5-ball_02",
-    "5-plush_03"
+  "5-pad_05": [
+    "5-plush_04",
+    "5-sock_05",
+    "5-sock_04"
   ],
   "5-shoe_02": [
     "5-ball_03",
@@ -3815,10 +3448,19 @@
     "5-car_05",
     "5-sock_05"
   ],
+  "5-guitar_02": [
+    "5-ball_01",
+    "5-plush_05",
+    "5-pad_04",
+    "5-car_04"
+  ],
   "5-guitar_06": [
     "5-plush_05",
     "5-pad_04",
     "5-car_04"
+  ],
+  "5-gift_02": [
+    "5-car_01"
   ],
   "5-guitar_01": [
     "5-ball_05"
@@ -3852,6 +3494,9 @@
   "5-car_02": [
     "5-plush_02"
   ],
+  "5-purse_01": [
+    "5-ball_02"
+  ],
   "5-pad_03": [
     "5-car_06"
   ],
@@ -3865,7 +3510,6 @@
     "6-jam_03",
     "6-milk_05",
     "6-cookie_04",
-    "6-jam_01",
     "6-gift_04",
     "6-mug_01",
     "6-mug_05",
@@ -3884,17 +3528,14 @@
     "6-toaster_06",
     "6-mug_03",
     "6-plate_06",
-    "6-purse_02",
     "6-pencil_01"
   ],
   "6-camera_03": [
     "6-mitt_06",
     "6-fruit_02",
     "6-kettle_03",
-    "6-fruit_01",
     "6-kettle_02",
     "6-toaster_04",
-    "6-bottle_05",
     "6-cream_01",
     "6-plant_03",
     "6-plant_05",
@@ -3909,7 +3550,6 @@
     "6-cream_06",
     "6-veg_01",
     "6-plant_04",
-    "6-gift_01",
     "6-plate_03",
     "6-clock_02",
     "6-pot_03",
@@ -3917,7 +3557,6 @@
   ],
   "6-radio_05": [
     "6-mitt_06",
-    "6-fruit_02",
     "6-kettle_03",
     "6-fruit_01",
     "6-kettle_02",
@@ -3930,10 +3569,8 @@
     "6-radio_02"
   ],
   "6-purse_04": [
-    "6-cookie_01",
     "6-milk_05",
     "6-jam_01",
-    "6-gift_04",
     "6-gift_06",
     "6-mug_06",
     "6-veg_03",
@@ -3950,8 +3587,6 @@
     "6-mug_05",
     "6-gift_06",
     "6-mug_06",
-    "6-veg_03",
-    "6-radio_03",
     "6-pot_04",
     "6-bag_03",
     "6-purse_03",
@@ -3969,7 +3604,6 @@
     "6-kettle_03",
     "6-fruit_01",
     "6-kettle_02",
-    "6-toaster_04",
     "6-cream_01",
     "6-camera_05"
   ],
@@ -3985,10 +3619,8 @@
     "6-bottle_03",
     "6-kettle_05",
     "6-fruit_03",
-    "6-toaster_05",
     "6-veg_04",
     "6-plant_02",
-    "6-cream_05",
     "6-clock_04",
     "6-bag_04"
   ],
@@ -4038,7 +3670,6 @@
     "6-purse_02"
   ],
   "6-bag_04": [
-    "6-cake_06",
     "6-mitt_05",
     "6-cookie_06",
     "6-cake_04",
@@ -4062,7 +3693,6 @@
     "6-cake_05",
     "6-mitt_02",
     "6-kettle_06",
-    "6-spatula_01",
     "6-toaster_03",
     "6-cream_02",
     "6-clock_03",
@@ -4108,41 +3738,18 @@
     "6-plate_04",
     "6-book_05"
   ],
-  "6-book_01": [
-    "6-cookie_05",
-    "6-mitt_03",
-    "6-mitt_04",
-    "6-plate_05",
-    "6-pencil_03"
-  ],
-  "6-bag_05": [
-    "6-cake_01",
-    "6-spatula_06",
-    "6-bottle_02",
-    "6-gift_05",
-    "6-pot_01",
-    "6-plant_04",
-    "6-veg_06",
-    "6-gift_01",
-    "6-cream_03",
-    "6-clock_02"
-  ],
   "6-radio_06": [
     "6-milk_01",
-    "6-jam_04",
     "6-toaster_01",
     "6-spatula_02",
     "6-veg_02",
-    "6-toaster_03",
     "6-plate_01"
   ],
   "6-book_03": [
-    "6-kettle_01",
     "6-cake_05",
     "6-mitt_02",
     "6-kettle_06",
     "6-jam_04",
-    "6-spatula_01",
     "6-toaster_03",
     "6-clock_03",
     "6-plate_01"
@@ -4151,15 +3758,8 @@
     "6-milk_05",
     "6-jam_01",
     "6-gift_04",
-    "6-mug_05",
     "6-gift_06",
     "6-mug_06",
-    "6-veg_03",
-    "6-book_06"
-  ],
-  "6-plant_06": [
-    "6-cookie_01",
-    "6-spatula_04",
     "6-book_06"
   ],
   "6-book_05": [
@@ -4172,13 +3772,11 @@
     "6-cookie_03",
     "6-fruit_05",
     "6-spatula_03",
-    "6-toaster_06",
     "6-mug_03",
     "6-clock_06",
     "6-book_04"
   ],
   "6-clock_01": [
-    "6-mitt_06",
     "6-milk_02",
     "6-fruit_02",
     "6-mitt_01",
@@ -4187,7 +3785,6 @@
     "6-book_02",
     "6-veg_05",
     "6-radio_03",
-    "6-plant_03",
     "6-pot_04",
     "6-plant_05"
   ],
@@ -4206,11 +3803,9 @@
   ],
   "6-bag_03": [
     "6-jam_03",
-    "6-milk_02",
     "6-cookie_04",
     "6-mitt_01",
     "6-gift_04",
-    "6-toaster_02",
     "6-mug_01",
     "6-mug_05",
     "6-book_02",
@@ -4226,16 +3821,20 @@
     "6-bottle_01",
     "6-plate_03"
   ],
+  "6-book_01": [
+    "6-cookie_05",
+    "6-mitt_03",
+    "6-mitt_04",
+    "6-plate_05"
+  ],
   "6-pencil_03": [
     "6-cookie_05",
-    "6-cookie_02",
     "6-mitt_03",
     "6-plate_05"
   ],
   "6-camera_05": [
     "6-mitt_06",
     "6-kettle_03",
-    "6-fruit_01",
     "6-kettle_02",
     "6-toaster_04",
     "6-cream_01",
@@ -4248,7 +3847,6 @@
     "6-kettle_02",
     "6-toaster_02",
     "6-bottle_05",
-    "6-book_02",
     "6-plant_03"
   ],
   "6-pot_04": [
@@ -4262,6 +3860,17 @@
     "6-book_02",
     "6-veg_05",
     "6-radio_03"
+  ],
+  "6-bag_05": [
+    "6-cake_01",
+    "6-spatula_06",
+    "6-bottle_02",
+    "6-gift_05",
+    "6-pot_01",
+    "6-plant_04",
+    "6-veg_06",
+    "6-gift_01",
+    "6-cream_03"
   ],
   "6-clock_02": [
     "6-bottle_02",
@@ -4279,9 +3888,7 @@
     "6-gift_01"
   ],
   "6-plate_01": [
-    "6-milk_04",
     "6-milk_01",
-    "6-mitt_02",
     "6-jam_04",
     "6-toaster_01",
     "6-spatula_02",
@@ -4304,13 +3911,11 @@
     "6-milk_02",
     "6-mitt_01",
     "6-toaster_02",
-    "6-mug_01",
     "6-bottle_05",
     "6-book_02",
     "6-veg_05"
   ],
   "6-veg_05": [
-    "6-mitt_06",
     "6-milk_02",
     "6-mitt_01",
     "6-toaster_02",
@@ -4321,7 +3926,6 @@
     "6-cake_01",
     "6-bottle_02",
     "6-gift_05",
-    "6-veg_01",
     "6-pot_01",
     "6-plant_04",
     "6-veg_06"
@@ -4332,41 +3936,12 @@
     "6-cookie_06",
     "6-cake_04",
     "6-jam_02",
-    "6-bottle_03",
     "6-kettle_05",
     "6-fruit_03",
-    "6-toaster_05",
     "6-veg_04",
     "6-plant_02"
   ],
-  "6-radio_04": [
-    "6-cake_03",
-    "6-cake_02",
-    "6-kettle_04",
-    "6-fruit_06",
-    "6-pot_06",
-    "6-pot_02"
-  ],
-  "6-plate_03": [
-    "6-jam_06",
-    "6-milk_06",
-    "6-jam_05",
-    "6-cream_06",
-    "6-veg_01",
-    "6-bottle_01",
-    "6-plant_04"
-  ],
-  "6-book_06": [
-    "6-cookie_01",
-    "6-milk_05",
-    "6-spatula_04",
-    "6-jam_01",
-    "6-gift_06",
-    "6-mug_06",
-    "6-veg_03"
-  ],
   "6-plant_02": [
-    "6-cake_06",
     "6-mitt_05",
     "6-cookie_06",
     "6-cake_04",
@@ -4378,19 +3953,11 @@
     "6-veg_04"
   ],
   "6-clock_03": [
-    "6-milk_04",
     "6-kettle_01",
     "6-cake_05",
     "6-fruit_04",
     "6-bottle_06",
     "6-jam_04",
-    "6-toaster_03"
-  ],
-  "6-cream_02": [
-    "6-cake_05",
-    "6-mitt_02",
-    "6-kettle_06",
-    "6-spatula_01",
     "6-toaster_03"
   ],
   "6-clock_06": [
@@ -4420,16 +3987,20 @@
     "6-pot_01"
   ],
   "6-plant_04": [
-    "6-cake_01",
     "6-bottle_02",
     "6-veg_01",
     "6-pot_01"
   ],
-  "6-veg_03": [
+  "6-book_06": [
+    "6-cookie_01",
     "6-milk_05",
+    "6-spatula_04",
     "6-jam_01",
+    "6-gift_06",
+    "6-mug_06"
+  ],
+  "6-veg_03": [
     "6-gift_04",
-    "6-mug_05",
     "6-gift_06",
     "6-mug_06"
   ],
@@ -4451,13 +4022,18 @@
     "6-gift_02",
     "6-bottle_01"
   ],
+  "6-plate_03": [
+    "6-jam_06",
+    "6-milk_06",
+    "6-cream_06",
+    "6-veg_01",
+    "6-bottle_01"
+  ],
   "6-plate_05": [
     "6-cookie_05",
-    "6-cookie_02",
     "6-mitt_03",
     "6-jam_05",
     "6-mitt_04",
-    "6-gift_02",
     "6-bottle_01"
   ],
   "6-plant_03": [
@@ -4476,23 +4052,21 @@
     "6-toaster_02",
     "6-bottle_05"
   ],
+  "6-radio_04": [
+    "6-cake_03",
+    "6-cake_02",
+    "6-kettle_04",
+    "6-fruit_06",
+    "6-pot_06"
+  ],
   "6-pot_02": [
     "6-kettle_04",
     "6-fruit_06",
     "6-pot_06"
   ],
   "6-bottle_01": [
-    "6-jam_06",
-    "6-cookie_02",
     "6-jam_05",
     "6-gift_02"
-  ],
-  "6-veg_04": [
-    "6-cake_06",
-    "6-mitt_05",
-    "6-kettle_05",
-    "6-fruit_03",
-    "6-toaster_05"
   ],
   "6-gift_06": [
     "6-milk_05",
@@ -4525,30 +4099,20 @@
     "6-bottle_04",
     "6-cream_04"
   ],
-  "6-toaster_03": [
-    "6-milk_04",
-    "6-kettle_01",
-    "6-cake_05",
-    "6-milk_01",
-    "6-fruit_04",
-    "6-mitt_02",
-    "6-bottle_06",
-    "6-jam_04",
-    "6-toaster_01",
-    "6-spatula_02",
-    "6-veg_02"
-  ],
   "6-veg_02": [
     "6-milk_01",
-    "6-jam_04",
     "6-toaster_01",
     "6-spatula_02"
   ],
   "6-pot_01": [
     "6-cake_01",
     "6-spatula_06",
-    "6-bottle_02",
     "6-gift_05"
+  ],
+  "6-veg_04": [
+    "6-cake_06",
+    "6-kettle_05",
+    "6-fruit_03"
   ],
   "6-toaster_05": [
     "6-cake_06",
@@ -4571,26 +4135,30 @@
     "6-kettle_02",
     "6-toaster_04"
   ],
-  "6-spatula_02": [
+  "6-toaster_03": [
+    "6-kettle_01",
     "6-milk_01",
+    "6-fruit_04",
+    "6-mitt_02",
+    "6-bottle_06",
+    "6-jam_04",
     "6-toaster_01"
   ],
   "6-cream_04": [
     "6-bottle_04"
-  ],
-  "6-toaster_02": [
-    "6-mitt_06",
-    "6-milk_02",
-    "6-fruit_02",
-    "6-kettle_02"
   ],
   "6-toaster_04": [
     "6-mitt_06",
     "6-kettle_03",
     "6-kettle_02"
   ],
+  "6-cream_02": [
+    "6-cake_05",
+    "6-mitt_02",
+    "6-kettle_06",
+    "6-spatula_01"
+  ],
   "6-toaster_01": [
-    "6-milk_04",
     "6-milk_01",
     "6-spatula_05",
     "6-jam_04"
@@ -4607,12 +4175,6 @@
     "6-cake_06",
     "6-mitt_05",
     "6-cookie_06",
-    "6-cake_04",
-    "6-jam_02"
-  ],
-  "6-mug_04": [
-    "6-cake_06",
-    "6-mitt_05",
     "6-cake_04",
     "6-jam_02"
   ],
@@ -4637,6 +4199,10 @@
     "6-cake_05",
     "6-mitt_02"
   ],
+  "6-plant_06": [
+    "6-cookie_01",
+    "6-spatula_04"
+  ],
   "6-jam_01": [
     "6-cookie_01",
     "6-milk_05",
@@ -4649,17 +4215,12 @@
   "6-toaster_06": [
     "6-fruit_05"
   ],
-  "6-spatula_03": [
-    "6-cookie_03",
-    "6-fruit_05"
-  ],
   "6-gift_05": [
     "6-cake_01",
     "6-spatula_06"
   ],
   "6-bottle_06": [
     "6-milk_04",
-    "6-cookie_06",
     "6-kettle_01",
     "6-fruit_04"
   ],
@@ -4671,12 +4232,19 @@
   "6-fruit_01": [
     "6-kettle_03"
   ],
+  "6-toaster_02": [
+    "6-mitt_06",
+    "6-milk_02",
+    "6-fruit_02"
+  ],
+  "6-spatula_02": [
+    "6-milk_01"
+  ],
   "6-spatula_05": [
     "6-milk_04",
     "6-milk_01"
   ],
   "6-pot_06": [
-    "6-cake_02",
     "6-kettle_04",
     "6-fruit_06"
   ],
@@ -4697,8 +4265,12 @@
   "6-mitt_02": [
     "6-cake_05"
   ],
-  "6-jam_02": [
+  "6-mug_04": [
     "6-cake_06",
+    "6-mitt_05",
+    "6-cake_04"
+  ],
+  "6-jam_02": [
     "6-mitt_05",
     "6-cookie_06",
     "6-cake_04"
@@ -4750,14 +4322,14 @@
     "6-milk_03",
     "6-cake_03"
   ],
-  "6-milk_01": [
-    "6-milk_04"
-  ],
   "6-kettle_01": [
     "6-milk_04"
   ],
   "6-mitt_05": [
     "6-cake_06"
+  ],
+  "6-spatula_03": [
+    "6-cookie_03"
   ],
   "6-cake_03": [
     "6-milk_03"
@@ -4772,9 +4344,7 @@
     "7-hat_06",
     "7-plush_06",
     "7-gift_01",
-    "7-sweater_01",
     "7-sweater_05",
-    "7-pillow_05",
     "7-sweater_02",
     "7-bag_01"
   ],
@@ -4787,7 +4357,6 @@
     "7-bag_01"
   ],
   "7-sweater_04": [
-    "7-guitar_05",
     "7-clock_03",
     "7-radio_03",
     "7-camera_03",
@@ -4796,7 +4365,6 @@
     "7-plush_01",
     "7-ball_05",
     "7-hat_04",
-    "7-umbrella_03",
     "7-shoe_06",
     "7-bottle_06",
     "7-plant_01",
@@ -4824,12 +4392,10 @@
     "7-gift_03",
     "7-shoe_02",
     "7-sock_05",
-    "7-bag_02",
     "7-car_01",
     "7-fruit_02"
   ],
   "7-sweater_02": [
-    "7-guitar_02",
     "7-phones_06",
     "7-pad_05",
     "7-book_05",
@@ -4848,7 +4414,6 @@
     "7-pad_02",
     "7-ball_04",
     "7-gift_06",
-    "7-sock_06",
     "7-bottle_05",
     "7-fruit_04"
   ],
@@ -4857,7 +4422,6 @@
     "7-clock_03",
     "7-camera_03",
     "7-purse_04",
-    "7-plush_01",
     "7-ball_05",
     "7-ball_01",
     "7-hat_04",
@@ -4888,7 +4452,6 @@
     "7-clock_02",
     "7-clock_05",
     "7-purse_05",
-    "7-book_05",
     "7-mug_05",
     "7-plush_06",
     "7-gift_05",
@@ -4915,15 +4478,11 @@
   "7-bottle_02": [
     "7-camera_04",
     "7-book_02",
-    "7-pencil_06",
     "7-clock_02",
     "7-clock_05",
-    "7-mug_03",
     "7-hat_05",
     "7-plush_06",
     "7-gift_05",
-    "7-ball_06",
-    "7-bottle_01",
     "7-sweater_01"
   ],
   "7-sweater_06": [
@@ -4942,7 +4501,6 @@
   "7-pillow_05": [
     "7-phones_06",
     "7-pad_05",
-    "7-book_05",
     "7-hat_06",
     "7-gift_01",
     "7-umbrella_06",
@@ -4955,7 +4513,6 @@
     "7-phones_05",
     "7-guitar_01",
     "7-hat_03",
-    "7-ball_03",
     "7-shoe_01",
     "7-car_02",
     "7-cookie_01",
@@ -4964,7 +4521,6 @@
   "7-fruit_02": [
     "7-guitar_04",
     "7-pencil_05",
-    "7-pad_03",
     "7-purse_01",
     "7-gift_04",
     "7-cookie_02",
@@ -4977,7 +4533,6 @@
     "7-guitar_03",
     "7-phones_03",
     "7-camera_02",
-    "7-plush_04",
     "7-purse_02",
     "7-ball_04",
     "7-car_03",
@@ -4988,9 +4543,7 @@
     "7-guitar_03",
     "7-phones_03",
     "7-camera_02",
-    "7-mug_06",
     "7-plush_04",
-    "7-umbrella_01",
     "7-purse_02",
     "7-car_03",
     "7-sock_06",
@@ -5020,7 +4573,6 @@
     "7-phones_02",
     "7-pad_06",
     "7-pencil_04",
-    "7-pad_01",
     "7-hat_02",
     "7-book_04",
     "7-shoe_02",
@@ -5028,8 +4580,6 @@
   ],
   "7-sock_04": [
     "7-phones_02",
-    "7-pencil_04",
-    "7-book_03",
     "7-pad_01",
     "7-hat_02",
     "7-ball_02",
@@ -5056,7 +4606,6 @@
     "7-umbrella_05",
     "7-gift_03",
     "7-sock_02",
-    "7-cookie_04",
     "7-sock_03"
   ],
   "7-sock_03": [
@@ -5095,7 +4644,6 @@
     "7-phones_05",
     "7-guitar_01",
     "7-hat_03",
-    "7-ball_03",
     "7-hat_01",
     "7-shoe_01",
     "7-car_02",
@@ -5145,20 +4693,10 @@
   ],
   "7-sweater_01": [
     "7-camera_04",
-    "7-book_02",
     "7-mug_03",
     "7-hat_05",
     "7-plant_02",
     "7-ball_06"
-  ],
-  "7-car_01": [
-    "7-radio_06",
-    "7-radio_04",
-    "7-camera_01",
-    "7-mug_02",
-    "7-pad_03",
-    "7-book_04",
-    "7-shoe_02"
   ],
   "7-sock_05": [
     "7-radio_06",
@@ -5170,11 +4708,9 @@
     "7-shoe_02"
   ],
   "7-sock_02": [
-    "7-radio_06",
     "7-camera_05",
     "7-guitar_04",
     "7-pencil_04",
-    "7-hat_02",
     "7-purse_06",
     "7-umbrella_05",
     "7-gift_03",
@@ -5187,30 +4723,10 @@
     "7-hat_03",
     "7-shoe_01"
   ],
-  "7-car_06": [
-    "7-pad_04",
-    "7-radio_05",
-    "7-book_06",
-    "7-plush_05",
-    "7-clock_01",
-    "7-purse_03",
-    "7-gift_02",
-    "7-plant_06"
-  ],
-  "7-plant_03": [
-    "7-phones_01",
-    "7-radio_01",
-    "7-pad_04",
-    "7-mug_04",
-    "7-book_01",
-    "7-plush_03",
-    "7-plant_06"
-  ],
   "7-shoe_04": [
     "7-guitar_02",
     "7-phones_04",
     "7-book_05",
-    "7-hat_06",
     "7-gift_01",
     "7-umbrella_06"
   ],
@@ -5221,33 +4737,6 @@
     "7-umbrella_02",
     "7-gift_02",
     "7-umbrella_04"
-  ],
-  "7-cookie_05": [
-    "7-radio_03",
-    "7-mug_01",
-    "7-umbrella_03",
-    "7-shoe_06"
-  ],
-  "7-plant_04": [
-    "7-phones_03",
-    "7-phones_02",
-    "7-book_03",
-    "7-pad_01",
-    "7-mug_06",
-    "7-hat_02",
-    "7-pad_02",
-    "7-umbrella_01",
-    "7-ball_02",
-    "7-gift_06"
-  ],
-  "7-bag_02": [
-    "7-guitar_04",
-    "7-pencil_05",
-    "7-clock_04",
-    "7-purse_01",
-    "7-gift_04",
-    "7-cookie_02",
-    "7-gift_03"
   ],
   "7-cookie_04": [
     "7-guitar_04",
@@ -5261,8 +4750,12 @@
     "7-pad_03",
     "7-hat_02",
     "7-book_04",
-    "7-umbrella_05",
     "7-gift_03"
+  ],
+  "7-cookie_05": [
+    "7-radio_03",
+    "7-mug_01",
+    "7-umbrella_03"
   ],
   "7-shoe_06": [
     "7-radio_03",
@@ -5274,12 +4767,19 @@
   "7-gift_03": [
     "7-camera_05",
     "7-guitar_04",
-    "7-pencil_05",
     "7-pad_03",
     "7-purse_01",
-    "7-purse_06",
     "7-cookie_02",
     "7-umbrella_05"
+  ],
+  "7-plant_04": [
+    "7-phones_02",
+    "7-book_03",
+    "7-pad_01",
+    "7-mug_06",
+    "7-hat_02",
+    "7-umbrella_01",
+    "7-ball_02"
   ],
   "7-gift_06": [
     "7-book_03",
@@ -5287,18 +4787,29 @@
     "7-pad_02",
     "7-ball_02"
   ],
+  "7-bag_02": [
+    "7-guitar_04",
+    "7-pencil_05",
+    "7-clock_04",
+    "7-purse_01",
+    "7-gift_04",
+    "7-cookie_02"
+  ],
   "7-bottle_06": [
-    "7-clock_03",
     "7-camera_03",
     "7-purse_04",
     "7-plush_01",
     "7-ball_05",
     "7-hat_04"
   ],
-  "7-cookie_06": [
-    "7-clock_03",
-    "7-ball_01",
-    "7-hat_04"
+  "7-car_06": [
+    "7-pad_04",
+    "7-radio_05",
+    "7-book_06",
+    "7-plush_05",
+    "7-clock_01",
+    "7-purse_03",
+    "7-gift_02"
   ],
   "7-umbrella_04": [
     "7-pad_04",
@@ -5309,7 +4820,6 @@
   ],
   "7-umbrella_06": [
     "7-guitar_02",
-    "7-phones_06",
     "7-book_05",
     "7-hat_06",
     "7-gift_01"
@@ -5319,6 +4829,10 @@
     "7-pencil_06",
     "7-hat_05",
     "7-ball_03"
+  ],
+  "7-cookie_06": [
+    "7-clock_03",
+    "7-ball_01"
   ],
   "7-hat_04": [
     "7-guitar_05",
@@ -5333,7 +4847,6 @@
     "7-clock_06",
     "7-clock_02",
     "7-clock_05",
-    "7-book_05",
     "7-plush_06",
     "7-gift_05"
   ],
@@ -5353,7 +4866,6 @@
   "7-ball_05": [
     "7-camera_03",
     "7-purse_04",
-    "7-mug_01",
     "7-plush_01"
   ],
   "7-gift_02": [
@@ -5390,16 +4902,22 @@
   ],
   "7-ball_06": [
     "7-camera_04",
-    "7-book_02",
     "7-pencil_06",
     "7-mug_03",
     "7-hat_05"
   ],
   "7-ball_03": [
-    "7-camera_04",
     "7-book_02",
     "7-pencil_06",
     "7-hat_05"
+  ],
+  "7-car_01": [
+    "7-radio_06",
+    "7-radio_04",
+    "7-camera_01",
+    "7-mug_02",
+    "7-pad_03",
+    "7-book_04"
   ],
   "7-ball_01": [
     "7-guitar_05",
@@ -5408,16 +4926,21 @@
     "7-purse_04"
   ],
   "7-plush_01": [
-    "7-clock_03",
     "7-camera_03",
     "7-purse_04"
+  ],
+  "7-plant_03": [
+    "7-phones_01",
+    "7-radio_01",
+    "7-pad_04",
+    "7-book_01",
+    "7-plush_03"
   ],
   "7-umbrella_02": [
     "7-plush_03"
   ],
   "7-plush_02": [
     "7-pad_04",
-    "7-purse_03",
     "7-plush_03"
   ],
   "7-shoe_01": [
@@ -5438,25 +4961,9 @@
     "7-radio_01",
     "7-radio_02",
     "7-mug_04",
-    "7-book_06",
     "7-clock_01",
     "7-purse_03",
     "7-book_01"
-  ],
-  "7-book_01": [
-    "7-phones_01",
-    "7-guitar_03",
-    "7-radio_01",
-    "7-radio_02",
-    "7-mug_04",
-    "7-clock_01",
-    "7-purse_03"
-  ],
-  "7-ball_04": [
-    "7-guitar_06",
-    "7-phones_03",
-    "7-camera_02",
-    "7-pad_02"
   ],
   "7-cookie_02": [
     "7-guitar_04",
@@ -5468,20 +4975,12 @@
     "7-pad_05",
     "7-hat_06"
   ],
-  "7-plush_06": [
-    "7-guitar_02",
-    "7-clock_06",
-    "7-clock_02",
-    "7-clock_05",
-    "7-book_05"
-  ],
   "7-mug_05": [
     "7-pencil_01",
     "7-radio_04",
     "7-camera_01",
     "7-clock_06",
     "7-mug_02",
-    "7-clock_05",
     "7-purse_05"
   ],
   "7-hat_06": [
@@ -5489,11 +4988,14 @@
     "7-pad_05"
   ],
   "7-purse_02": [
-    "7-guitar_06",
     "7-guitar_03",
     "7-phones_03",
     "7-camera_02",
     "7-plush_04"
+  ],
+  "7-plush_06": [
+    "7-clock_02",
+    "7-clock_05"
   ],
   "7-book_05": [
     "7-guitar_02",
@@ -5501,13 +5003,12 @@
     "7-pencil_03",
     "7-clock_05"
   ],
-  "7-purse_05": [
-    "7-pencil_01",
-    "7-radio_04",
-    "7-camera_01",
-    "7-clock_06",
-    "7-mug_02",
-    "7-clock_05"
+  "7-book_01": [
+    "7-phones_01",
+    "7-radio_01",
+    "7-radio_02",
+    "7-mug_04",
+    "7-clock_01"
   ],
   "7-purse_03": [
     "7-pad_04",
@@ -5548,9 +5049,7 @@
     "7-clock_04"
   ],
   "7-umbrella_01": [
-    "7-phones_03",
     "7-phones_02",
-    "7-pad_06",
     "7-pad_01",
     "7-mug_06"
   ],
@@ -5561,7 +5060,6 @@
     "7-mug_06"
   ],
   "7-clock_05": [
-    "7-guitar_02",
     "7-clock_06",
     "7-clock_02"
   ],
@@ -5578,25 +5076,17 @@
     "7-pad_01"
   ],
   "7-mug_06": [
-    "7-guitar_06",
     "7-phones_03",
     "7-phones_02",
     "7-book_03",
     "7-pad_01"
   ],
-  "7-pad_01": [
-    "7-phones_02",
-    "7-pad_06",
-    "7-book_03"
-  ],
-  "7-purse_06": [
-    "7-camera_05",
-    "7-guitar_04",
-    "7-pencil_04"
-  ],
-  "7-pad_03": [
-    "7-radio_06",
-    "7-pencil_04"
+  "7-purse_05": [
+    "7-pencil_01",
+    "7-radio_04",
+    "7-camera_01",
+    "7-clock_06",
+    "7-mug_02"
   ],
   "7-mug_02": [
     "7-pencil_01",
@@ -5611,26 +5101,24 @@
   "7-mug_01": [
     "7-radio_03"
   ],
-  "7-pencil_04": [
-    "7-radio_06",
+  "7-pad_01": [
+    "7-phones_02",
     "7-pad_06"
   ],
   "7-book_06": [
-    "7-radio_02",
     "7-radio_05"
   ],
   "7-pad_06": [
     "7-radio_06",
     "7-phones_02"
   ],
-  "7-clock_06": [
-    "7-pencil_01",
-    "7-radio_04",
-    "7-camera_01"
-  ],
   "7-camera_03": [
     "7-guitar_05",
     "7-clock_03"
+  ],
+  "7-clock_06": [
+    "7-pencil_01",
+    "7-radio_04"
   ],
   "7-camera_01": [
     "7-radio_04"
@@ -5646,15 +5134,15 @@
   "7-book_02": [
     "7-camera_04"
   ],
-  "7-clock_04": [
-    "7-phones_04",
-    "7-pencil_05"
-  ],
   "7-plush_03": [
     "7-pad_04"
   ],
   "7-radio_05": [
     "7-pad_04"
+  ],
+  "7-purse_06": [
+    "7-camera_05",
+    "7-guitar_04"
   ],
   "7-pencil_05": [
     "7-guitar_04"
@@ -5673,27 +5161,38 @@
     "7-camera_06",
     "7-pencil_02"
   ],
+  "7-ball_04": [
+    "7-guitar_06",
+    "7-phones_03",
+    "7-camera_02"
+  ],
   "7-pad_05": [
     "7-phones_06"
   ],
   "7-radio_04": [
     "7-pencil_01"
   ],
-  "7-pencil_03": [
-    "7-guitar_02",
+  "7-clock_04": [
     "7-phones_04"
+  ],
+  "7-pencil_03": [
+    "7-phones_04"
+  ],
+  "7-pencil_04": [
+    "7-radio_06",
+    "7-camera_05"
   ],
   "7-guitar_04": [
     "7-camera_05"
+  ],
+  "7-pad_03": [
+    "7-radio_06"
   ],
   "7-phones_02": [
     "7-radio_06"
   ],
   "7-clock_03": [
     "7-guitar_05"
-  ],
-  "7-book_03": [
-    "7-phones_03"
   ],
   "7-camera_02": [
     "7-guitar_06",
@@ -5707,15 +5206,10 @@
     "7-guitar_03"
   ],
   "7-phones_03": [
-    "7-guitar_06",
-    "7-guitar_03"
-  ],
-  "7-guitar_03": [
-    "7-phones_01",
     "7-guitar_06"
   ],
-  "7-pad_04": [
-    "7-phones_01"
+  "7-guitar_03": [
+    "7-guitar_06"
   ],
   "7-radio_01": [
     "7-phones_01"
