@@ -8,6 +8,32 @@ for (const l of levels)
     ).toEqual(l.order.map(() => 6));
     expect(verify(l)).toBe(true);
   });
+it("requires the tray before either starting box can close, with room for a mistake", () => {
+  for (const [index, level] of levels.entries()) {
+    const opening = level.order.slice(0, 2);
+    const byId = new Map(level.items.map((item) => [item.id, item]));
+    for (const key of opening) {
+      // Include objects stacked on other blockers, counting shared ones only once.
+      const required = new Set(
+        level.items.filter((item) => item.categoryId === key),
+      );
+      for (const item of required)
+        for (const id of item.blockedBy) required.add(byId.get(id)!);
+      const waiting = [...required].filter(
+        (item) => !opening.includes(item.categoryId),
+      );
+      expect(waiting.length, level.name).toBeGreaterThanOrEqual(
+        index < 3 ? 2 : 3,
+      );
+    }
+    let b = start(level);
+    while (status(b) === "playing") {
+      b = move(b, solutionStep(b)!.id);
+      expect(b.buffer.length, level.name).toBeLessThan(b.capacity);
+    }
+    expect(status(b)).toBe("won");
+  }
+});
 it("checks room sizes and a path with the extra box", () => {
   expect(levels.map((l) => l.items.length)).toEqual([
     36, 96, 120, 126, 132, 138, 144, 150,

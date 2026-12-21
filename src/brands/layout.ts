@@ -1,7 +1,33 @@
 import type { Item, Level } from "../game/engine";
 // Each entry is category, centre x/y and size in percent, angle and optional wall mounting.
-// Later entries lie on top of earlier entries.
+// Placement order controls the sprite variant, independently of stacking.
 type Placement = [number, number, number, number, number, boolean?];
+// Each set of six gets the same bounded size range, starting at a different variant.
+const sizes = [1.08, 0.85, 1.15, 0.96, 1.04, 0.92];
+// The first three hand-placed rooms use a different box order from their sprite list.
+const queues = [
+  "plush shoe sock book pillow bag",
+  "ball pad purse plush radio guitar umbrella car pencil clock plant camera phones hat book sweater",
+  "veg cake jam kettle spatula mitt milk clock purse toaster fruit mug cream bottle gift cookie plate book plant pot",
+];
+// Fixed seed and span in queue positions. A larger span lets items from
+// later boxes cover earlier targets. Rebuild overlaps after editing these.
+const layers = [
+  [1276, 5],
+  [1485, 6.5],
+  [635, 7.5],
+  [1816, 7],
+  [1509, 6.5],
+  [165, 6.5],
+  [1715, 7.5],
+  [878, 6],
+];
+function generator(seed: number) {
+  return () => {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    return seed / 4294967296;
+  };
+}
 function room(
   name: string,
   file: number,
@@ -10,28 +36,37 @@ function room(
 ): Level {
   const keys = order.split(" "),
     counts = keys.map(() => 0);
-  const items: Item[] = places.map(
-    ([n, x, y, size, rotation, hanging], zIndex) => {
-      const categoryId = keys[n],
-        spriteId = categoryId + "_0" + ++counts[n];
-      return {
-        id: file + "-" + spriteId,
-        categoryId,
-        spriteId,
-        x: x / 100,
-        y: y / 100,
-        scale: size / 100,
-        rotation,
-        zIndex,
-        hanging,
-        blockedBy: [],
-      };
-    },
-  );
+  const queue = queues[file]?.split(" ") ?? keys;
+  const [seed, span] = layers[file];
+  const random = generator(seed);
+  const items: Item[] = places.map(([n, x, y, size, rotation, hanging]) => {
+    const categoryId = keys[n],
+      variant = counts[n]++,
+      spriteId = categoryId + "_0" + (variant + 1);
+    const factor = sizes[(file + n + variant) % sizes.length];
+    const width = Math.min(20, Math.max(7.5, size * factor));
+    const inset = width * 0.53;
+    const inside = (p: number) => Math.max(inset, Math.min(100 - inset, p));
+    return {
+      id: file + "-" + spriteId,
+      categoryId,
+      spriteId,
+      x: inside(x) / 100,
+      y: inside(y) / 100,
+      scale: width / 100,
+      rotation,
+      zIndex: queue.indexOf(categoryId) + random() * span,
+      hanging,
+      blockedBy: [],
+    };
+  });
+  // Later categories tend to sit below earlier ones. Render back to front.
+  items.sort((a, b) => b.zIndex - a.zIndex);
+  items.forEach((item, index) => (item.zIndex = index));
   return {
     name,
     room: "/default/panorama" + file + ".webp",
-    order: keys,
+    order: queue,
     items,
   };
 }
@@ -44,11 +79,7 @@ function furnishedRoom(
   surfaces: Surface[],
 ) {
   // Fixed seed keeps the saved silhouette intersections valid across retries.
-  let seed = 937 * file;
-  function random() {
-    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
-    return seed / 4294967296;
-  }
+  const random = generator(937 * file);
   const keys = order.split(" ");
   const spots = surfaces
     .flatMap(([x, y, u, v, count]) =>
@@ -64,12 +95,12 @@ function furnishedRoom(
     )
     .sort((a, b) => a.rank - b.rank);
   if (spots.length !== keys.length * 6) throw Error(name);
-  // Interleave nearby categories in depth so players need the tray to uncover some targets.
+  // Keep the assignment of variants to furniture independent of the stacking seed.
   const pieces = keys
     .flatMap((key, n) =>
-      Array.from({ length: 6 }, () => ({ key, n, depth: n + random() * 5 })),
+      Array.from({ length: 6 }, () => ({ key, n, rank: n + random() * 5 })),
     )
-    .sort((a, b) => b.depth - a.depth);
+    .sort((a, b) => b.rank - a.rank);
   return room(
     name,
     file,
@@ -83,14 +114,12 @@ function furnishedRoom(
         key,
       );
       const size = (large ? 12 : small ? 8 : 10) + random() * 2.2 + y * 0.016;
-      const edge = size * 0.54;
-      const clamp = (a: number) => Math.max(edge, Math.min(100 - edge, a));
       const tilt = ["plant", "clock", "milk", "jam", "cake"].includes(key)
         ? 16
         : large
           ? 76
           : 49;
-      return [n, clamp(x), clamp(y), size, (random() - 0.5) * tilt];
+      return [n, x, y, size, (random() - 0.5) * tilt];
     }),
   );
 }
