@@ -209,9 +209,13 @@ function Tray({
   );
 }
 export function Hud({
+  home,
+  restart,
   panel,
   set,
 }: {
+  home: () => void;
+  restart: () => void;
   panel: Upgrade | number | null;
   set: (v: Upgrade | number | null) => void;
 }) {
@@ -233,16 +237,47 @@ export function Hud({
         className={c.hud}
         data-practice={b.practice || undefined}
         data-lesson={g.tutorial ? g.found + 1 : undefined}
-        data-dim={g.status !== "playing" ? true : undefined}
       >
         <header>
           <span aria-label={t.coins}>
             <Coin />
             {coins}
           </span>
+          <button
+            aria-label={t.home}
+            disabled={g.busy || g.status !== "playing"}
+            onClick={home}
+          >
+            <svg
+              viewBox="0 0 32 32"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.6"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M3 15 16 4l13 11M6 13v15h7v-9h6v9h7V13" />
+            </svg>
+          </button>
           <strong>
             {t.level} {g.level + 1}
           </strong>
+          <button
+            aria-label={t.restart}
+            disabled={g.busy || g.status !== "playing"}
+            onClick={restart}
+          >
+            <svg
+              viewBox="0 0 32 32"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M5 5v9h9M5 14a11 11 0 1 1 2 10" />
+            </svg>
+          </button>
           <button
             aria-label={t.settings}
             disabled={g.busy || g.status !== "playing"}
@@ -272,7 +307,9 @@ export function Hud({
                     key={box?.key ?? "locked"}
                     box={box}
                     boxSize={b.boxSize}
-                    disabled={g.busy || g.tutorial}
+                    disabled={
+                      g.busy || g.status !== "playing" || (g.tutorial && locked)
+                    }
                     onOpen={() => show(locked ? "box" : k)}
                   />
                 ) : (

@@ -9,6 +9,8 @@ body {
   touch-action: manipulation;
 }
 main {
+  --hud-top: 12px;
+  --header-button: min(11vw, 7.15dvh, 55px);
   --paper: linear-gradient(#fff9e9, #ffedcd);
   --line: #875335;
   --edge: max(1px, 0.42cqw) solid var(--line);
@@ -59,6 +61,7 @@ main {
 }
 .menu[data-map] {
   width: min(100%, 500px, 56cqh);
+  height: 100%;
 }
 h1 {
   position: absolute;
@@ -75,7 +78,7 @@ label,
   justify-content: space-between;
 }
 nav {
-  padding: 12px;
+  padding: var(--hud-top) 12px 12px;
 }
 button {
   color: inherit;

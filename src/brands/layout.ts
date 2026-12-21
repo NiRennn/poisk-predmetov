@@ -29,6 +29,12 @@ const layers = [
   [165, 6.5],
   [1715, 7.5],
   [878, 6],
+  [3, 6],
+  [239, 6],
+  [66, 6],
+  [154, 6],
+  [361, 6],
+  [447, 6],
 ];
 function generator(seed: number) {
   return () => {
@@ -44,9 +50,17 @@ function room(
 ): Level {
   const keys = order.split(" "),
     counts = keys.map(() => 0);
-  const queue = queues[file]?.split(" ") ?? keys;
+  const queue =
+    file === 12
+      ? ["shades", "boat", "radio", "shell", "hat", "mug", ...keys.slice(6)]
+      : (queues[file]?.split(" ") ?? keys);
   const [seed, span] = layers[file];
   const random = generator(seed);
+  // Keep the coast stacking independent of the order of the furniture surfaces.
+  const ranks = new Map<string, number>();
+  if (file >= 8)
+    for (const key of [...keys].sort())
+      for (let n = 1; n <= 6; n++) ranks.set(key + "_0" + n, random());
   const items: Item[] = places.map(([n, x, y, size, rotation, hanging]) => {
     const categoryId = keys[n],
       variant = counts[n]++,
@@ -65,7 +79,8 @@ function room(
       y: inside(y + dy) / 100,
       scale: width / 100,
       rotation,
-      zIndex: queue.indexOf(categoryId) + random() * span,
+      zIndex:
+        queue.indexOf(categoryId) + (ranks.get(spriteId) ?? random()) * span,
       hanging,
       blockedBy: [],
     };
@@ -130,7 +145,7 @@ function furnishedRoom(
         : large
           ? 76
           : 49;
-      return [n, x, y, size, (random() - 0.5) * tilt];
+      return [n, x, y, file >= 8 ? size * 0.82 : size, (random() - 0.5) * tilt];
     }),
   );
 }
@@ -531,6 +546,103 @@ export const layouts = [
       [52, 70, 81, 61, 17],
       [22, 86, 56, 90, 15],
       [63, 81, 90, 72, 15],
+    ],
+  ),
+  furnishedRoom(
+    "Солнечный пляж",
+    8,
+    "shell shades ball boat cone umbrella bottle bag shoe hat camera cream fruit book sock plush radio phones purse gift cookie pillow mug car guitar pencil",
+    [
+      [12, 21, 24, 24, 9],
+      [25, 34, 52, 29, 17],
+      [12, 44, 74, 45, 24],
+      [29, 54, 90, 54, 28],
+      [10, 65, 58, 66, 21],
+      [14, 79, 52, 76, 16],
+      [59, 66, 88, 78, 18],
+      [23, 91, 78, 88, 23],
+    ],
+  ),
+  furnishedRoom(
+    "Причал",
+    9,
+    "boat bag shades shell camera bottle cone radio shoe car mug guitar book fruit hat ball clock pencil gift plush cream umbrella purse sock pad sweater phones",
+    [
+      [40, 25, 66, 25, 13],
+      [76, 19, 90, 11, 7],
+      [20, 38, 77, 39, 22],
+      [10, 55, 37, 48, 17],
+      [40, 53, 85, 57, 23],
+      [16, 70, 62, 65, 22],
+      [71, 66, 88, 84, 12],
+      [12, 84, 57, 87, 21],
+      [31, 76, 76, 83, 25],
+    ],
+  ),
+  furnishedRoom(
+    "Джелатерия",
+    10,
+    "cone fruit milk cookie shell cake mug jam shades plate boat kettle bottle gift purse bag pencil plant cream plush clock camera mitt book hat spatula radio umbrella",
+    [
+      [17, 18, 42, 18, 12],
+      [6, 33, 16, 30, 6],
+      [24, 36, 82, 30, 23],
+      [15, 49, 46, 48, 18],
+      [53, 44, 87, 53, 18],
+      [11, 69, 55, 60, 24],
+      [59, 64, 88, 77, 17],
+      [22, 76, 64, 78, 25],
+      [28, 91, 82, 89, 25],
+    ],
+  ),
+  furnishedRoom(
+    "Арт-студия",
+    11,
+    "pencil shell book boat cone mug camera shades bag gift plant pillow clock guitar sweater ball shoe purse bottle hat plush pad radio cookie fruit phones umbrella cream car",
+    [
+      [17, 16, 57, 11, 14],
+      [70, 22, 78, 22, 5],
+      [9, 36, 63, 29, 25],
+      [26, 47, 83, 43, 25],
+      [11, 50, 21, 77, 14],
+      [37, 62, 86, 56, 22],
+      [27, 74, 72, 69, 23],
+      [66, 79, 89, 89, 14],
+      [16, 89, 62, 88, 32],
+    ],
+  ),
+  furnishedRoom(
+    "Парусник",
+    12,
+    "radio boat shell hat mug shades clock bottle camera guitar cone pencil bag sweater book gift car plush shoe sock purse fruit cookie phones ball pad umbrella cream pillow plate",
+    [
+      [6, 26, 16, 24, 7],
+      [32, 29, 49, 24, 10],
+      [55, 34, 83, 32, 14],
+      [15, 44, 53, 42, 20],
+      [57, 46, 90, 55, 20],
+      [10, 58, 52, 61, 24],
+      [32, 72, 81, 69, 27],
+      [12, 87, 53, 82, 24],
+      [61, 83, 89, 88, 19],
+      [15, 76, 21, 81, 15],
+    ],
+  ),
+  furnishedRoom(
+    "Маяк",
+    13,
+    "camera clock shades shell boat book radio gift cone pencil mug plant umbrella bag pillow hat bottle sweater fruit shoe sock ball plush phones guitar cookie cream purse jam car pad",
+    [
+      [7, 27, 17, 25, 6],
+      [29, 20, 55, 20, 9],
+      [68, 23, 76, 24, 5],
+      [10, 45, 45, 37, 20],
+      [47, 38, 83, 42, 21],
+      [20, 53, 68, 54, 25],
+      [9, 69, 46, 63, 20],
+      [53, 68, 89, 61, 21],
+      [14, 81, 68, 79, 29],
+      [30, 92, 86, 87, 30],
     ],
   ),
 ];

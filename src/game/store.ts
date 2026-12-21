@@ -6,7 +6,6 @@ import {
   status,
   upgrade,
   stars,
-  wipe,
   type Upgrade,
   type Board,
 } from "./engine";
@@ -235,14 +234,6 @@ export function finishTutorial() {
   });
   checkpoint();
 }
-export function cleanItem(id: string) {
-  const g = gameStore.getState();
-  if (g.busy || g.status !== "playing") return;
-  const board = wipe(g.board, id);
-  if (board === g.board) return;
-  gameStore.setState({ board, notice: "" });
-  checkpoint();
-}
 export function pause() {
   const g = gameStore.getState();
   if (g.busy) return;
@@ -255,7 +246,7 @@ export function pause() {
   if (g.status === "paused")
     gameStore.setState({ status: "playing", since: performance.now() });
 }
-export function commit(board: Board) {
+export function commit(board: Board, busy = false) {
   const g = gameStore.getState(),
     found = g.found + 1,
     actions = g.actions + 1;
@@ -284,7 +275,7 @@ export function commit(board: Board) {
     since: performance.now(),
 
     status: status(board),
-    busy: false,
+    busy,
 
     notice: "",
   });

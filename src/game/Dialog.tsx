@@ -30,13 +30,9 @@ export function Dialog({
 }
 export function Settings({
   close,
-  home,
-  restart,
   tutorial,
 }: {
   close: () => void;
-  home?: () => void;
-  restart?: () => void;
   tutorial?: () => void;
 }) {
   const s = settingsStore(),
@@ -61,10 +57,7 @@ export function Settings({
   return (
     <Dialog title={t.settings} close={close}>
       <div className={c.options}>
-        {(home
-          ? (["sound", "vibration"] as const)
-          : (["sound", "music", "vibration"] as const)
-        ).map((k) => (
+        {(["sound", "music", "vibration"] as const).map((k) => (
           <label key={k}>
             <svg
               viewBox="0 0 32 32"
@@ -101,16 +94,6 @@ export function Settings({
           </button>
         )}
       </div>
-      {home && (
-        <div className={c.actions}>
-          <button className={c.secondary} onClick={home}>
-            {t.home}
-          </button>
-          <button className={c.green} onClick={restart}>
-            {t.restart}
-          </button>
-        </div>
-      )}
     </Dialog>
   );
 }

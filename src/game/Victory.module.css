@@ -206,7 +206,7 @@
     transform: translateX(var(--x)) rotateY(360deg);
   }
   100% {
-    top: clamp(8px, calc(10cqh - 8cqw), 12cqw);
+    top: var(--hud-top);
     transform: translate(-41cqw, 2cqw) rotateY(720deg);
     opacity: 0;
   }

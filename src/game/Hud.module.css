@@ -11,7 +11,7 @@
 }
 .hud {
   position: absolute;
-  top: clamp(8px, calc(10cqh - 8cqw), 12cqw);
+  top: var(--hud-top);
   left: 5%;
   width: 90%;
   font:
@@ -40,41 +40,59 @@
   background: #fff3bb;
   border-color: #b97632;
 }
+@media (prefers-reduced-motion: no-preference) {
+  .hud[data-lesson="1"] .box > i {
+    animation: showInfo 1.5s ease-in-out 2;
+  }
+}
+@keyframes showInfo {
+  50% {
+    scale: 1.22;
+    background: #ffe599;
+  }
+}
 .hud header {
-  height: 10cqw;
+  --control-size: 9cqw;
+  height: var(--control-size);
+  display: grid;
+  grid-template-columns: minmax(19cqw, max-content) var(
+      --control-size
+    ) 1fr repeat(2, var(--control-size));
+  gap: 2cqw;
+  margin-bottom: clamp(10px, 4cqw, 20px);
   padding: 0;
   position: relative;
 }
 .hud header strong {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
+  text-align: center;
   white-space: nowrap;
   color: white;
   text-transform: uppercase;
-  font-size: 4.5cqw;
+  font-size: 4.15cqw;
   -webkit-text-stroke: 0.72cqw #4e282e;
   paint-order: stroke fill;
   text-shadow: 0 0.45cqw #552e32;
 }
 .hud header span {
-  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6cqw;
+  height: var(--control-size);
   background: var(--paper);
   border: var(--edge);
-  border-radius: 3cqw;
-  padding: 0.55cqw 2cqw 0.55cqw 7cqw;
+  border-radius: var(--control-size);
+  padding: 0 1.4cqw 0 0.65cqw;
   box-shadow: var(--lift);
 }
 .hud header span > svg {
-  position: absolute;
-  left: -0.6cqw;
-  top: -1.3cqw;
-  width: 7cqw;
+  width: 6.8cqw;
+  height: 6.8cqw;
 }
 
 .hud header button {
-  width: 9cqw;
-  height: 9cqw;
+  width: var(--control-size);
+  height: var(--control-size);
   background: var(--paper);
   border: var(--edge);
   box-shadow: var(--lift);
@@ -370,15 +388,6 @@
   100% {
     transform: translateY(-23%) scale(0.58);
     opacity: 0;
-  }
-}
-.hud:has(+ [role="presentation"]) header span,
-.hud[data-dim] header span {
-  z-index: 9;
-}
-@media (max-height: 660px) {
-  .hud {
-    top: 1cqw;
   }
 }
 

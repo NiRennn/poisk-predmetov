@@ -123,7 +123,7 @@ it("requires the tray before either starting box can close, with room for a mist
 });
 it("checks room sizes and a path with the extra box", () => {
   expect(levels.map((l) => l.items.length)).toEqual([
-    9, 36, 96, 120, 126, 132, 138, 144, 150,
+    9, 36, 96, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186,
   ]);
   for (const level of rooms) {
     let b = upgrade(start(level), "box");
@@ -134,7 +134,7 @@ it("checks room sizes and a path with the extra box", () => {
 it("catalog", () =>
   expect(
     new Set(levels.flatMap((l) => l.items.map((i) => i.spriteId))).size,
-  ).toBe(216));
+  ).toBe(240));
 it("blocking, overflow and automatic transfer", () => {
   let b = start(rooms[0]);
   const locked = b.items.find((i) => i.blockedBy.length)!;

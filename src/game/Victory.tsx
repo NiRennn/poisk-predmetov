@@ -49,7 +49,7 @@ export function Victory({ home }: { home: () => void }) {
       <div className={c.win}>
         <div className={c.title}>
           <strong>{t.won}</strong>
-          {t.level} {level + 1}
+          {level === 8 ? t.coastOpen : t.level + " " + (level + 1)}
         </div>
         <div className={c.photo}>
           <div className={c.crop}>

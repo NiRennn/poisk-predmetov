@@ -1,3 +1,4 @@
+import { HeaderButton } from "./game/HeaderButton";
 import { createRoot } from "react-dom/client";
 import { useEffect, useState } from "react";
 import "@fontsource/nunito/latin-600.css";
@@ -31,43 +32,6 @@ telegram();
 document.title = brand.name;
 for (const [k, v] of Object.entries({ ...brand.palette, font: brand.font }))
   document.documentElement.style.setProperty("--" + k, v);
-const paths = {
-  settings:
-    "M10 2h4l.7 2.4 2.5 1.4 2.4-.5 2 3.4-1.6 1.9v2.8l1.6 1.9-2 3.4-2.4-.5-2.5 1.4L14 22h-4l-.7-2.4-2.5-1.4-2.4.5-2-3.4L4 13.4v-2.8L2.4 8.7l2-3.4 2.4.5 2.5-1.4ZM15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0",
-  scores: "M7 4h10v5a5 5 0 0 1-10 0ZM7 6H3q0 6 5 6m9-6h4q0 6-5 6m-4 2v6m-4 0h8",
-};
-function Icon({
-  name,
-  onClick,
-  disabled = false,
-}: {
-  name: keyof typeof paths;
-  onClick: () => void;
-  disabled?: boolean;
-}) {
-  return (
-    <button
-      className={d.icon}
-      aria-label={t[name]}
-      title={t[name]}
-      disabled={disabled}
-      onClick={onClick}
-    >
-      <svg
-        width="24"
-        height="24"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        strokeWidth="2.2"
-      >
-        <path d={paths[name]} />
-      </svg>
-    </button>
-  );
-}
 function Scores() {
   const { best, total } = progressStore();
   const en = settingsStore((s) => s.language === "en");
@@ -112,6 +76,7 @@ function Scores() {
   );
 }
 function Board({ home }: { home: () => void }) {
+  const [confirmRestart, confirm] = useState(false);
   const [panel, set] = useState<Upgrade | number | null>(null);
   const g = game(),
     l = brand.levels[g.level];
@@ -143,16 +108,53 @@ function Board({ home }: { home: () => void }) {
           </Suspense>
           {g.notice && <span className={c.notice}>{g.notice}</span>}
         </div>
-        <Hud panel={panel} set={set} />
+        <Hud
+          panel={panel}
+          set={set}
+          home={() => {
+            pause();
+            home();
+          }}
+          restart={() => {
+            pause();
+            confirm(true);
+          }}
+        />
         {won && <Victory home={home} />}
       </div>
-      {g.status === "paused" && panel === null && (
-        <Settings
-          close={pause}
-          restart={() => begin(g.level, false, true)}
-          home={home}
-        />
-      )}
+      {g.status === "paused" &&
+        panel === null &&
+        (confirmRestart ? (
+          <Dialog
+            title={t.again}
+            close={() => {
+              confirm(false);
+              pause();
+            }}
+          >
+            <span>{t.resetInfo}</span>
+            <button
+              className={d.green}
+              onClick={() => {
+                confirm(false);
+                begin(g.level, g.tutorial, true);
+              }}
+            >
+              {t.restart}
+            </button>
+            <button
+              className={d.secondary}
+              onClick={() => {
+                confirm(false);
+                pause();
+              }}
+            >
+              {t.resume}
+            </button>
+          </Dialog>
+        ) : (
+          <Settings close={pause} />
+        ))}
       {lost && (
         <Dialog title={t.lost} close={home}>
           <button
@@ -203,8 +205,8 @@ function App() {
         >
           <h1>{brand.name}</h1>
           <nav inert={page !== "home"} aria-hidden={page !== "home"}>
-            <Icon name="scores" onClick={() => set("scores")} />
-            <Icon name="settings" onClick={() => set("settings")} />
+            <HeaderButton name="scores" onClick={() => set("scores")} />
+            <HeaderButton name="settings" onClick={() => set("settings")} />
           </nav>
           <div
             className={c.actions}

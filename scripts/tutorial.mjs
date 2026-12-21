@@ -30,6 +30,11 @@ try {
   await p.goto(server.resolvedUrls.local[0]);
   await click("Играть");
   await check(1);
+  await p.locator('[data-box="1"] button > i').click();
+  await p.getByRole("dialog").waitFor();
+  assert.equal(await p.getByRole("dialog").locator("img").count(), 3);
+  await click("Закрыть");
+  await check(1);
   await p.touchscreen.tap(70, 430);
   assert.equal(await lesson.getAttribute("data-tutorial"), "1");
   for (let step = 1; step <= 3; step++) {

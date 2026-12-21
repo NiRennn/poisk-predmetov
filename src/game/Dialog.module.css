@@ -100,8 +100,9 @@
 }
 .icon,
 .panel .cross {
-  width: 11cqw;
-  height: 11cqw;
+  width: var(--header-button);
+  height: var(--header-button);
+  flex-shrink: 0;
   border-radius: 50%;
 }
 .icon svg {

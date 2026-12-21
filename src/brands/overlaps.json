@@ -5213,5 +5213,5143 @@
   ],
   "7-radio_01": [
     "7-phones_01"
+  ],
+  "8-car_02": [
+    "8-shades_01",
+    "8-umbrella_03",
+    "8-bag_05",
+    "8-camera_01",
+    "8-bottle_04",
+    "8-camera_06",
+    "8-hat_01",
+    "8-fruit_05",
+    "8-book_01",
+    "8-book_02",
+    "8-book_06",
+    "8-cookie_05",
+    "8-guitar_01"
+  ],
+  "8-guitar_04": [
+    "8-ball_02",
+    "8-shell_06",
+    "8-shell_01",
+    "8-cone_06",
+    "8-shoe_05",
+    "8-plush_01",
+    "8-pencil_02",
+    "8-guitar_02",
+    "8-guitar_05"
+  ],
+  "8-guitar_05": [
+    "8-ball_02",
+    "8-shell_01",
+    "8-shoe_05",
+    "8-plush_01",
+    "8-guitar_02"
+  ],
+  "8-pencil_03": [
+    "8-umbrella_01",
+    "8-hat_06",
+    "8-fruit_03",
+    "8-radio_06",
+    "8-mug_01",
+    "8-guitar_03"
+  ],
+  "8-guitar_06": [
+    "8-boat_04",
+    "8-bag_04",
+    "8-shoe_01",
+    "8-cookie_01",
+    "8-radio_04",
+    "8-car_05"
+  ],
+  "8-car_06": [
+    "8-shades_03",
+    "8-shades_04",
+    "8-bottle_01",
+    "8-camera_05",
+    "8-phones_04",
+    "8-phones_02",
+    "8-pillow_06"
+  ],
+  "8-guitar_02": [
+    "8-ball_02",
+    "8-shell_06",
+    "8-shell_01",
+    "8-shoe_05",
+    "8-pencil_02"
+  ],
+  "8-mug_04": [
+    "8-boat_01",
+    "8-bag_01",
+    "8-sock_01",
+    "8-gift_04",
+    "8-cookie_06"
+  ],
+  "8-mug_06": [
+    "8-cream_05",
+    "8-mug_02"
+  ],
+  "8-pillow_02": [
+    "8-umbrella_02",
+    "8-cream_02",
+    "8-purse_06",
+    "8-purse_05",
+    "8-gift_06",
+    "8-cookie_04"
+  ],
+  "8-guitar_01": [
+    "8-shades_01",
+    "8-boat_03",
+    "8-umbrella_03",
+    "8-camera_01",
+    "8-bottle_03",
+    "8-bottle_04",
+    "8-fruit_05",
+    "8-book_01",
+    "8-book_06",
+    "8-sock_05",
+    "8-plush_02",
+    "8-cookie_05",
+    "8-cookie_02",
+    "8-car_01"
+  ],
+  "8-cookie_03": [
+    "8-shell_03",
+    "8-cone_01",
+    "8-bag_02",
+    "8-book_04",
+    "8-plush_04",
+    "8-sock_05",
+    "8-plush_02",
+    "8-car_01"
+  ],
+  "8-pillow_01": [
+    "8-ball_05",
+    "8-cone_04",
+    "8-fruit_06",
+    "8-sock_06",
+    "8-plush_05",
+    "8-gift_05"
+  ],
+  "8-guitar_03": [
+    "8-cone_05",
+    "8-umbrella_01",
+    "8-umbrella_05",
+    "8-hat_06",
+    "8-bag_06",
+    "8-fruit_03",
+    "8-radio_06",
+    "8-radio_03",
+    "8-mug_01"
+  ],
+  "8-pillow_05": [
+    "8-cream_03",
+    "8-pillow_04",
+    "8-car_04"
+  ],
+  "8-gift_05": [
+    "8-ball_05",
+    "8-cone_04",
+    "8-sock_06",
+    "8-pillow_04",
+    "8-car_04"
+  ],
+  "8-pencil_06": [
+    "8-ball_05",
+    "8-cone_04",
+    "8-boat_02",
+    "8-umbrella_06",
+    "8-fruit_06",
+    "8-book_05",
+    "8-book_03",
+    "8-pillow_04"
+  ],
+  "8-car_04": [
+    "8-cream_03",
+    "8-pillow_04"
+  ],
+  "8-mug_05": [
+    "8-shades_05",
+    "8-hat_02",
+    "8-hat_04",
+    "8-sock_02",
+    "8-gift_04",
+    "8-gift_01",
+    "8-purse_02"
+  ],
+  "8-pillow_06": [
+    "8-boat_03",
+    "8-bottle_03",
+    "8-shoe_03",
+    "8-fruit_05",
+    "8-book_06",
+    "8-phones_03",
+    "8-purse_03",
+    "8-phones_04",
+    "8-phones_02"
+  ],
+  "8-cookie_02": [
+    "8-boat_03",
+    "8-bottle_04",
+    "8-book_04",
+    "8-fruit_05",
+    "8-book_06",
+    "8-sock_05",
+    "8-phones_02"
+  ],
+  "8-car_03": [
+    "8-shell_05",
+    "8-hat_03",
+    "8-plush_06",
+    "8-radio_01",
+    "8-gift_03"
+  ],
+  "8-pillow_03": [
+    "8-cone_02",
+    "8-hat_02",
+    "8-bag_03",
+    "8-plush_03",
+    "8-gift_04",
+    "8-gift_01"
+  ],
+  "8-cookie_04": [
+    "8-cream_02",
+    "8-gift_06"
+  ],
+  "8-car_05": [
+    "8-boat_04",
+    "8-bag_04",
+    "8-shoe_01",
+    "8-cookie_01",
+    "8-radio_04"
+  ],
+  "8-radio_04": [
+    "8-boat_04",
+    "8-bag_04",
+    "8-bottle_06",
+    "8-shoe_01",
+    "8-cookie_01"
+  ],
+  "8-gift_06": [
+    "8-umbrella_02",
+    "8-sock_04",
+    "8-cream_02",
+    "8-purse_06",
+    "8-purse_05",
+    "8-phones_05"
+  ],
+  "8-gift_02": [
+    "8-ball_04",
+    "8-cream_01",
+    "8-hat_05",
+    "8-sock_04",
+    "8-purse_06",
+    "8-purse_05"
+  ],
+  "8-pencil_04": [
+    "8-shades_04",
+    "8-boat_06",
+    "8-shell_02",
+    "8-camera_03",
+    "8-fruit_02",
+    "8-plush_05",
+    "8-radio_02"
+  ],
+  "8-cookie_06": [
+    "8-boat_01",
+    "8-sock_01",
+    "8-gift_04"
+  ],
+  "8-gift_01": [
+    "8-hat_02",
+    "8-bag_03",
+    "8-plush_03",
+    "8-gift_04"
+  ],
+  "8-phones_02": [
+    "8-bottle_01",
+    "8-camera_05",
+    "8-fruit_05",
+    "8-phones_03",
+    "8-phones_04"
+  ],
+  "8-mug_01": [
+    "8-umbrella_01",
+    "8-hat_06",
+    "8-bag_06",
+    "8-fruit_03",
+    "8-radio_06",
+    "8-radio_03"
+  ],
+  "8-phones_01": [
+    "8-ball_05",
+    "8-boat_06",
+    "8-cone_05",
+    "8-shell_02",
+    "8-camera_03",
+    "8-fruit_02",
+    "8-radio_03"
+  ],
+  "8-mug_03": [
+    "8-umbrella_04",
+    "8-hat_03",
+    "8-cream_05",
+    "8-plush_06",
+    "8-radio_01"
+  ],
+  "8-gift_03": [
+    "8-shell_05",
+    "8-ball_01",
+    "8-shoe_02",
+    "8-radio_05",
+    "8-radio_01"
+  ],
+  "8-purse_01": [
+    "8-bottle_02",
+    "8-cream_06",
+    "8-sock_03",
+    "8-phones_06"
+  ],
+  "8-phones_04": [
+    "8-shades_04",
+    "8-shell_02",
+    "8-bottle_01",
+    "8-phones_03",
+    "8-purse_03"
+  ],
+  "8-radio_01": [
+    "8-shell_05",
+    "8-ball_01",
+    "8-umbrella_04",
+    "8-cone_02",
+    "8-hat_03",
+    "8-plush_06"
+  ],
+  "8-gift_04": [
+    "8-boat_01",
+    "8-hat_02",
+    "8-sock_01",
+    "8-plush_03"
+  ],
+  "8-radio_02": [
+    "8-shades_03",
+    "8-shades_04",
+    "8-shell_05",
+    "8-boat_06",
+    "8-camera_03",
+    "8-plush_05"
+  ],
+  "8-car_01": [
+    "8-bag_02",
+    "8-shoe_06",
+    "8-book_04",
+    "8-sock_05",
+    "8-plush_02"
+  ],
+  "8-purse_05": [
+    "8-sock_04",
+    "8-purse_06"
+  ],
+  "8-purse_03": [
+    "8-bottle_01",
+    "8-hat_06",
+    "8-phones_03"
+  ],
+  "8-purse_02": [
+    "8-ball_06",
+    "8-hat_04",
+    "8-sock_02"
+  ],
+  "8-phones_06": [
+    "8-bag_05",
+    "8-bottle_02",
+    "8-cream_06",
+    "8-sock_03"
+  ],
+  "8-plush_06": [
+    "8-umbrella_04",
+    "8-hat_03",
+    "8-cream_05"
+  ],
+  "8-radio_03": [
+    "8-cone_05",
+    "8-umbrella_05",
+    "8-hat_06",
+    "8-bag_06",
+    "8-book_05",
+    "8-book_03"
+  ],
+  "8-phones_05": [
+    "8-shades_02",
+    "8-umbrella_02",
+    "8-cone_03",
+    "8-fruit_01",
+    "8-cream_02"
+  ],
+  "8-cookie_05": [
+    "8-shades_01",
+    "8-umbrella_03",
+    "8-shoe_03",
+    "8-hat_01",
+    "8-book_02",
+    "8-book_06"
+  ],
+  "8-phones_03": [
+    "8-bottle_03",
+    "8-book_06"
+  ],
+  "8-sock_05": [
+    "8-boat_03",
+    "8-camera_01",
+    "8-bottle_04",
+    "8-book_04",
+    "8-fruit_05",
+    "8-book_06"
+  ],
+  "8-book_03": [
+    "8-ball_05",
+    "8-cone_05",
+    "8-boat_02",
+    "8-umbrella_05",
+    "8-umbrella_06",
+    "8-cream_04",
+    "8-bag_06",
+    "8-fruit_06",
+    "8-book_05"
+  ],
+  "8-pencil_01": [
+    "8-cone_01",
+    "8-shades_06",
+    "8-shoe_04",
+    "8-book_04",
+    "8-plush_04"
+  ],
+  "8-purse_06": [
+    "8-sock_04"
+  ],
+  "8-plush_02": [
+    "8-ball_03",
+    "8-bag_02",
+    "8-shoe_06",
+    "8-camera_01",
+    "8-camera_06",
+    "8-book_01"
+  ],
+  "8-book_06": [
+    "8-shades_01",
+    "8-boat_03",
+    "8-umbrella_03",
+    "8-camera_01",
+    "8-bottle_03",
+    "8-bottle_04",
+    "8-shoe_03",
+    "8-hat_01",
+    "8-fruit_05"
+  ],
+  "8-book_02": [
+    "8-shoe_03",
+    "8-hat_01"
+  ],
+  "8-plush_04": [
+    "8-shell_03",
+    "8-cone_01",
+    "8-shades_06",
+    "8-shoe_04",
+    "8-book_04"
+  ],
+  "8-sock_04": [
+    "8-hat_05"
+  ],
+  "8-cookie_01": [
+    "8-boat_04",
+    "8-bag_04",
+    "8-shoe_01"
+  ],
+  "8-fruit_04": [
+    "8-bag_04",
+    "8-bottle_06",
+    "8-shoe_01"
+  ],
+  "8-sock_03": [
+    "8-bottle_02",
+    "8-cream_06"
+  ],
+  "8-hat_05": [
+    "8-ball_04",
+    "8-shades_05",
+    "8-cream_01"
+  ],
+  "8-sock_02": [
+    "8-ball_04",
+    "8-shades_05",
+    "8-hat_02",
+    "8-hat_04"
+  ],
+  "8-purse_04": [
+    "8-boat_05",
+    "8-camera_04",
+    "8-bag_03",
+    "8-camera_02"
+  ],
+  "8-pillow_04": [
+    "8-cone_04",
+    "8-boat_02",
+    "8-cream_03"
+  ],
+  "8-radio_06": [
+    "8-umbrella_01",
+    "8-hat_06",
+    "8-fruit_03"
+  ],
+  "8-book_01": [
+    "8-shades_01",
+    "8-bag_05",
+    "8-camera_01",
+    "8-bottle_04",
+    "8-camera_06"
+  ],
+  "8-plush_03": [
+    "8-cone_02",
+    "8-bag_03"
+  ],
+  "8-camera_02": [
+    "8-boat_05",
+    "8-camera_04",
+    "8-bottle_05",
+    "8-bag_03"
+  ],
+  "8-book_05": [
+    "8-cone_05",
+    "8-boat_02",
+    "8-umbrella_05",
+    "8-cream_04",
+    "8-bag_06"
+  ],
+  "8-bag_06": [
+    "8-cone_05",
+    "8-boat_02",
+    "8-umbrella_05",
+    "8-cream_04"
+  ],
+  "8-hat_01": [
+    "8-shoe_03"
+  ],
+  "8-shoe_01": [
+    "8-boat_04",
+    "8-bag_04",
+    "8-bottle_06"
+  ],
+  "8-bottle_06": [
+    "8-boat_04",
+    "8-bag_04"
+  ],
+  "8-plush_05": [
+    "8-shades_03",
+    "8-boat_06",
+    "8-camera_03"
+  ],
+  "8-fruit_02": [
+    "8-shades_04",
+    "8-boat_06",
+    "8-shell_02",
+    "8-camera_03"
+  ],
+  "8-fruit_05": [
+    "8-shades_01",
+    "8-boat_03",
+    "8-umbrella_03",
+    "8-camera_01",
+    "8-bottle_03",
+    "8-bottle_04"
+  ],
+  "8-bag_03": [
+    "8-boat_05",
+    "8-camera_04",
+    "8-bottle_05",
+    "8-hat_02"
+  ],
+  "8-radio_05": [
+    "8-shell_05",
+    "8-ball_01",
+    "8-shades_06",
+    "8-shoe_02",
+    "8-bottle_05"
+  ],
+  "8-bottle_05": [
+    "8-boat_05",
+    "8-ball_01",
+    "8-shades_06",
+    "8-shoe_02",
+    "8-camera_04"
+  ],
+  "8-fruit_03": [
+    "8-umbrella_01",
+    "8-hat_06"
+  ],
+  "8-shoe_03": [
+    "8-umbrella_03",
+    "8-bottle_03"
+  ],
+  "8-bottle_04": [
+    "8-shades_01",
+    "8-boat_03",
+    "8-umbrella_03",
+    "8-camera_01",
+    "8-bottle_03"
+  ],
+  "8-camera_06": [
+    "8-bag_05",
+    "8-camera_01"
+  ],
+  "8-pencil_02": [
+    "8-ball_03",
+    "8-ball_02",
+    "8-shell_06",
+    "8-bag_02"
+  ],
+  "8-shoe_06": [
+    "8-shell_03",
+    "8-ball_03",
+    "8-shell_06",
+    "8-bag_02"
+  ],
+  "8-cream_04": [
+    "8-boat_02",
+    "8-umbrella_06"
+  ],
+  "8-plush_01": [
+    "8-shell_01",
+    "8-cone_06",
+    "8-shoe_05"
+  ],
+  "8-book_04": [
+    "8-shell_03",
+    "8-cone_01",
+    "8-shoe_04"
+  ],
+  "8-cream_06": [
+    "8-bottle_02"
+  ],
+  "8-fruit_01": [
+    "8-shades_02",
+    "8-umbrella_02",
+    "8-cone_03"
+  ],
+  "8-cream_02": [
+    "8-umbrella_02"
+  ],
+  "8-camera_01": [
+    "8-shades_01",
+    "8-boat_03",
+    "8-umbrella_03",
+    "8-bag_05"
+  ],
+  "8-bottle_03": [
+    "8-shades_01",
+    "8-boat_03",
+    "8-umbrella_03"
+  ],
+  "8-hat_06": [
+    "8-umbrella_01"
+  ],
+  "8-bag_04": [
+    "8-boat_04"
+  ],
+  "8-sock_01": [
+    "8-boat_01",
+    "8-bag_01"
+  ],
+  "8-camera_05": [
+    "8-shades_03",
+    "8-shades_04",
+    "8-bottle_01"
+  ],
+  "8-shoe_05": [
+    "8-ball_02",
+    "8-shell_01",
+    "8-cone_06"
+  ],
+  "8-fruit_06": [
+    "8-ball_05",
+    "8-cone_04",
+    "8-boat_02"
+  ],
+  "8-umbrella_06": [
+    "8-boat_02"
+  ],
+  "8-umbrella_03": [
+    "8-shades_01",
+    "8-boat_03"
+  ],
+  "8-hat_04": [
+    "8-shades_05",
+    "8-ball_06"
+  ],
+  "8-cream_01": [
+    "8-ball_04",
+    "8-shades_05"
+  ],
+  "8-hat_03": [
+    "8-umbrella_04"
+  ],
+  "8-shades_05": [
+    "8-ball_04"
+  ],
+  "8-shoe_02": [
+    "8-shell_05",
+    "8-ball_01",
+    "8-shades_06"
+  ],
+  "8-camera_03": [
+    "8-shades_03",
+    "8-shades_04",
+    "8-ball_05",
+    "8-boat_06",
+    "8-shell_02"
+  ],
+  "8-cone_02": [
+    "8-shell_05",
+    "8-ball_01"
+  ],
+  "8-shades_06": [
+    "8-boat_05",
+    "8-ball_01"
+  ],
+  "8-umbrella_05": [
+    "8-cone_05"
+  ],
+  "8-shoe_04": [
+    "8-cone_01"
+  ],
+  "8-cone_06": [
+    "8-shell_01"
+  ],
+  "8-cone_03": [
+    "8-shades_02",
+    "8-shell_04"
+  ],
+  "8-bag_02": [
+    "8-shell_03",
+    "8-ball_03",
+    "8-shell_06"
+  ],
+  "8-shell_02": [
+    "8-boat_06"
+  ],
+  "8-sock_06": [
+    "8-ball_05",
+    "8-cone_04"
+  ],
+  "8-boat_02": [
+    "8-ball_05",
+    "8-cone_04"
+  ],
+  "8-shell_01": [
+    "8-ball_02"
+  ],
+  "8-shell_06": [
+    "8-ball_03",
+    "8-ball_02"
+  ],
+  "8-ball_01": [
+    "8-shell_05"
+  ],
+  "8-camera_04": [
+    "8-boat_05"
+  ],
+  "8-boat_03": [
+    "8-shades_01"
+  ],
+  "8-cone_04": [
+    "8-ball_05"
+  ],
+  "8-pencil_05": [
+    "8-ball_03"
+  ],
+  "8-shell_04": [
+    "8-shades_02"
+  ],
+  "8-bottle_01": [
+    "8-shades_04"
+  ],
+  "8-boat_06": [
+    "8-shades_03",
+    "8-shades_04"
+  ],
+  "8-shades_04": [
+    "8-shades_03"
+  ],
+  "9-phones_02": [
+    "9-camera_02",
+    "9-shades_02",
+    "9-bag_02",
+    "9-radio_04",
+    "9-camera_05",
+    "9-shoe_02",
+    "9-car_05",
+    "9-radio_02",
+    "9-book_04",
+    "9-pencil_02",
+    "9-pencil_06",
+    "9-clock_06",
+    "9-phones_04"
+  ],
+  "9-sweater_05": [
+    "9-camera_02",
+    "9-shades_06",
+    "9-bag_02",
+    "9-shell_02",
+    "9-cone_04",
+    "9-car_05",
+    "9-radio_02",
+    "9-guitar_05",
+    "9-guitar_03",
+    "9-ball_01",
+    "9-plush_06",
+    "9-cream_05",
+    "9-clock_06",
+    "9-cream_03",
+    "9-gift_04",
+    "9-pad_02",
+    "9-sweater_03",
+    "9-phones_04"
+  ],
+  "9-sweater_01": [
+    "9-shades_04",
+    "9-bottle_03",
+    "9-camera_03",
+    "9-cone_01",
+    "9-shoe_01",
+    "9-mug_05",
+    "9-mug_02",
+    "9-book_01",
+    "9-sweater_06",
+    "9-phones_06"
+  ],
+  "9-phones_06": [
+    "9-camera_03",
+    "9-cone_01",
+    "9-shoe_01",
+    "9-mug_05",
+    "9-mug_02",
+    "9-purse_06",
+    "9-sweater_06"
+  ],
+  "9-phones_04": [
+    "9-camera_02",
+    "9-shades_06",
+    "9-bag_02",
+    "9-shell_02",
+    "9-car_05",
+    "9-radio_02",
+    "9-ball_01",
+    "9-plush_06",
+    "9-cream_05",
+    "9-clock_06",
+    "9-cream_03",
+    "9-gift_04",
+    "9-pad_02",
+    "9-sweater_03"
+  ],
+  "9-phones_01": [
+    "9-bag_05",
+    "9-bottle_04",
+    "9-mug_03",
+    "9-umbrella_02",
+    "9-sock_03"
+  ],
+  "9-phones_05": [
+    "9-shoe_03",
+    "9-hat_03",
+    "9-clock_01",
+    "9-gift_02",
+    "9-pad_05",
+    "9-purse_03"
+  ],
+  "9-sweater_03": [
+    "9-camera_02",
+    "9-camera_06",
+    "9-shades_06",
+    "9-shell_03",
+    "9-bag_02",
+    "9-car_05",
+    "9-radio_02",
+    "9-guitar_03",
+    "9-gift_05",
+    "9-hat_06",
+    "9-pad_01"
+  ],
+  "9-phones_03": [
+    "9-boat_05",
+    "9-bottle_01",
+    "9-clock_04",
+    "9-pad_06",
+    "9-purse_01"
+  ],
+  "9-sweater_06": [
+    "9-cone_01",
+    "9-shoe_01",
+    "9-mug_05",
+    "9-hat_05",
+    "9-purse_06"
+  ],
+  "9-pad_03": [
+    "9-pencil_03",
+    "9-gift_01",
+    "9-purse_04"
+  ],
+  "9-purse_03": [
+    "9-hat_03",
+    "9-clock_01",
+    "9-gift_02",
+    "9-pad_05"
+  ],
+  "9-purse_02": [
+    "9-shades_04",
+    "9-fruit_02",
+    "9-fruit_06",
+    "9-pencil_04",
+    "9-fruit_01",
+    "9-hat_01",
+    "9-umbrella_05"
+  ],
+  "9-sock_03": [
+    "9-mug_03",
+    "9-ball_02",
+    "9-umbrella_02",
+    "9-cream_02"
+  ],
+  "9-purse_04": [
+    "9-bag_06",
+    "9-pencil_03",
+    "9-umbrella_01",
+    "9-gift_01",
+    "9-sock_05"
+  ],
+  "9-sock_06": [
+    "9-boat_01",
+    "9-camera_04",
+    "9-shell_06",
+    "9-camera_05",
+    "9-car_02",
+    "9-ball_03",
+    "9-book_03",
+    "9-pencil_02",
+    "9-plush_03",
+    "9-plush_05"
+  ],
+  "9-pad_04": [
+    "9-bag_03",
+    "9-shell_01",
+    "9-guitar_04",
+    "9-radio_01",
+    "9-plush_01",
+    "9-plush_04",
+    "9-cream_06"
+  ],
+  "9-sock_04": [
+    "9-shoe_04",
+    "9-hat_05",
+    "9-cream_06"
+  ],
+  "9-purse_06": [
+    "9-bag_05",
+    "9-cone_01",
+    "9-shoe_01",
+    "9-mug_05",
+    "9-hat_05",
+    "9-cream_06"
+  ],
+  "9-sock_05": [
+    "9-bag_06",
+    "9-pencil_03",
+    "9-clock_03",
+    "9-umbrella_01"
+  ],
+  "9-gift_06": [
+    "9-radio_03",
+    "9-mug_06",
+    "9-fruit_03",
+    "9-plush_02",
+    "9-umbrella_03"
+  ],
+  "9-purse_01": [
+    "9-boat_05",
+    "9-bottle_01",
+    "9-cone_03",
+    "9-car_01",
+    "9-clock_04"
+  ],
+  "9-pad_06": [
+    "9-boat_05",
+    "9-clock_04"
+  ],
+  "9-umbrella_06": [
+    "9-shades_03",
+    "9-camera_01",
+    "9-hat_03",
+    "9-gift_02"
+  ],
+  "9-plush_04": [
+    "9-bag_03",
+    "9-shell_01",
+    "9-guitar_04",
+    "9-radio_01",
+    "9-mug_04",
+    "9-plush_01"
+  ],
+  "9-pad_02": [
+    "9-shades_06",
+    "9-bag_02",
+    "9-ball_01",
+    "9-plush_06",
+    "9-cream_05",
+    "9-clock_06",
+    "9-gift_04"
+  ],
+  "9-purse_05": [
+    "9-bag_05",
+    "9-shell_02",
+    "9-cone_04",
+    "9-bottle_02",
+    "9-ball_01",
+    "9-plush_06",
+    "9-cream_03",
+    "9-gift_04"
+  ],
+  "9-gift_04": [
+    "9-boat_01",
+    "9-bag_05",
+    "9-shell_02",
+    "9-camera_05",
+    "9-car_02",
+    "9-ball_01",
+    "9-plush_06",
+    "9-cream_05",
+    "9-clock_06",
+    "9-cream_03"
+  ],
+  "9-cream_03": [
+    "9-bag_05",
+    "9-shell_02",
+    "9-cone_04",
+    "9-bottle_02",
+    "9-ball_01",
+    "9-plush_06",
+    "9-cream_05"
+  ],
+  "9-clock_06": [
+    "9-boat_01",
+    "9-camera_02",
+    "9-shades_02",
+    "9-bag_02",
+    "9-radio_04",
+    "9-camera_05",
+    "9-shoe_02",
+    "9-book_04",
+    "9-car_02",
+    "9-pencil_02",
+    "9-pencil_06",
+    "9-cream_05"
+  ],
+  "9-sock_02": [
+    "9-bag_01",
+    "9-boat_04",
+    "9-shoe_03",
+    "9-car_03",
+    "9-guitar_01",
+    "9-hat_04",
+    "9-ball_06",
+    "9-gift_03",
+    "9-pencil_01"
+  ],
+  "9-umbrella_03": [
+    "9-radio_03",
+    "9-mug_06",
+    "9-fruit_03",
+    "9-plush_02"
+  ],
+  "9-cream_05": [
+    "9-bag_02",
+    "9-shell_02",
+    "9-ball_01",
+    "9-plush_06"
+  ],
+  "9-plush_05": [
+    "9-boat_01",
+    "9-camera_04",
+    "9-shades_02",
+    "9-shell_06",
+    "9-radio_04",
+    "9-bottle_06",
+    "9-camera_05",
+    "9-shoe_02",
+    "9-car_02",
+    "9-ball_03",
+    "9-book_03",
+    "9-pencil_02",
+    "9-plush_03"
+  ],
+  "9-plush_03": [
+    "9-boat_01",
+    "9-camera_04",
+    "9-shell_06",
+    "9-bottle_06",
+    "9-car_02",
+    "9-ball_03",
+    "9-book_03",
+    "9-pencil_02"
+  ],
+  "9-pencil_06": [
+    "9-boat_01",
+    "9-camera_02",
+    "9-shades_02",
+    "9-radio_04",
+    "9-camera_05",
+    "9-shoe_02",
+    "9-book_04",
+    "9-car_02",
+    "9-ball_03",
+    "9-pencil_02"
+  ],
+  "9-sweater_02": [
+    "9-shades_01",
+    "9-cone_02",
+    "9-ball_05",
+    "9-hat_02"
+  ],
+  "9-umbrella_05": [
+    "9-shades_04",
+    "9-bottle_03",
+    "9-camera_03",
+    "9-mug_02",
+    "9-fruit_02",
+    "9-book_01",
+    "9-hat_01"
+  ],
+  "9-cream_02": [
+    "9-mug_03",
+    "9-ball_02"
+  ],
+  "9-sock_01": [
+    "9-boat_02",
+    "9-bag_06",
+    "9-fruit_05",
+    "9-clock_03"
+  ],
+  "9-pencil_01": [
+    "9-bag_01",
+    "9-boat_04",
+    "9-shell_04",
+    "9-car_03",
+    "9-guitar_01",
+    "9-hat_04",
+    "9-fruit_04",
+    "9-ball_06",
+    "9-gift_03"
+  ],
+  "9-pad_01": [
+    "9-camera_06",
+    "9-shell_03",
+    "9-car_06",
+    "9-gift_05",
+    "9-hat_06"
+  ],
+  "9-hat_06": [
+    "9-camera_06",
+    "9-shell_03",
+    "9-car_06",
+    "9-guitar_03",
+    "9-gift_05"
+  ],
+  "9-pad_05": [
+    "9-clock_01"
+  ],
+  "9-gift_02": [
+    "9-bag_01",
+    "9-boat_04",
+    "9-shoe_03",
+    "9-car_04",
+    "9-hat_03",
+    "9-hat_04",
+    "9-clock_01"
+  ],
+  "9-clock_05": [
+    "9-boat_03",
+    "9-bottle_01",
+    "9-cone_03",
+    "9-car_01",
+    "9-mug_01",
+    "9-fruit_01"
+  ],
+  "9-gift_03": [
+    "9-bag_01",
+    "9-bag_04",
+    "9-shell_04",
+    "9-guitar_01",
+    "9-book_06",
+    "9-fruit_04",
+    "9-ball_06"
+  ],
+  "9-cream_01": [
+    "9-pencil_04"
+  ],
+  "9-plush_06": [
+    "9-shades_06",
+    "9-bag_02",
+    "9-shell_02",
+    "9-cone_04",
+    "9-bottle_02",
+    "9-guitar_05",
+    "9-guitar_03",
+    "9-ball_01"
+  ],
+  "9-gift_01": [
+    "9-pencil_03"
+  ],
+  "9-umbrella_01": [
+    "9-bag_06",
+    "9-pencil_03"
+  ],
+  "9-cream_06": [
+    "9-hat_05"
+  ],
+  "9-umbrella_04": [
+    "9-radio_05",
+    "9-radio_06",
+    "9-ball_04"
+  ],
+  "9-pencil_04": [
+    "9-fruit_06"
+  ],
+  "9-hat_01": [
+    "9-shades_04",
+    "9-bottle_03",
+    "9-camera_03",
+    "9-mug_02",
+    "9-fruit_02",
+    "9-book_01"
+  ],
+  "9-cream_04": [
+    "9-cone_02",
+    "9-shoe_05",
+    "9-ball_05"
+  ],
+  "9-hat_02": [
+    "9-shades_01",
+    "9-cone_02",
+    "9-ball_05"
+  ],
+  "9-ball_06": [
+    "9-bag_01",
+    "9-boat_04",
+    "9-shell_04",
+    "9-car_03",
+    "9-guitar_01",
+    "9-hat_04"
+  ],
+  "9-gift_05": [
+    "9-camera_06",
+    "9-shell_03",
+    "9-guitar_03"
+  ],
+  "9-umbrella_02": [
+    "9-bag_05",
+    "9-mug_03"
+  ],
+  "9-ball_02": [
+    "9-mug_03"
+  ],
+  "9-pencil_02": [
+    "9-boat_01",
+    "9-shades_02",
+    "9-radio_04",
+    "9-camera_05",
+    "9-shoe_02",
+    "9-car_02",
+    "9-ball_03"
+  ],
+  "9-book_03": [
+    "9-camera_04",
+    "9-shell_06",
+    "9-bottle_06",
+    "9-fruit_03",
+    "9-ball_03"
+  ],
+  "9-sweater_04": [
+    "9-book_05"
+  ],
+  "9-fruit_06": [
+    "9-fruit_02"
+  ],
+  "9-fruit_04": [
+    "9-bag_04",
+    "9-shell_04",
+    "9-book_06"
+  ],
+  "9-hat_04": [
+    "9-bag_01",
+    "9-boat_04",
+    "9-shoe_03",
+    "9-car_04",
+    "9-car_03",
+    "9-hat_03",
+    "9-guitar_01"
+  ],
+  "9-clock_01": [
+    "9-hat_03"
+  ],
+  "9-book_06": [
+    "9-bag_03",
+    "9-shell_05",
+    "9-bag_04",
+    "9-shell_01",
+    "9-boat_06",
+    "9-mug_04"
+  ],
+  "9-book_01": [
+    "9-shades_04",
+    "9-bottle_03",
+    "9-camera_03",
+    "9-mug_02"
+  ],
+  "9-plush_02": [
+    "9-radio_03",
+    "9-mug_06",
+    "9-fruit_03"
+  ],
+  "9-book_02": [
+    "9-guitar_02",
+    "9-car_06"
+  ],
+  "9-guitar_01": [
+    "9-bag_01",
+    "9-boat_04",
+    "9-shell_04",
+    "9-car_03"
+  ],
+  "9-car_06": [
+    "9-shell_03",
+    "9-guitar_02"
+  ],
+  "9-ball_03": [
+    "9-boat_01",
+    "9-camera_04",
+    "9-shades_02",
+    "9-shell_06",
+    "9-radio_04",
+    "9-bottle_06",
+    "9-camera_05",
+    "9-shoe_02",
+    "9-book_04",
+    "9-car_02"
+  ],
+  "9-plush_01": [
+    "9-guitar_04",
+    "9-radio_01"
+  ],
+  "9-car_03": [
+    "9-bag_01",
+    "9-boat_04",
+    "9-car_04"
+  ],
+  "9-radio_01": [
+    "9-guitar_04"
+  ],
+  "9-ball_05": [
+    "9-cone_02",
+    "9-shoe_05"
+  ],
+  "9-clock_02": [
+    "9-shades_05",
+    "9-cone_06",
+    "9-shoe_06",
+    "9-guitar_05"
+  ],
+  "9-ball_01": [
+    "9-bag_05",
+    "9-shades_06",
+    "9-shell_02",
+    "9-cone_04",
+    "9-bottle_02",
+    "9-guitar_05"
+  ],
+  "9-guitar_03": [
+    "9-camera_06",
+    "9-shades_06",
+    "9-shell_03",
+    "9-car_05",
+    "9-radio_02",
+    "9-guitar_05"
+  ],
+  "9-fruit_05": [
+    "9-boat_02",
+    "9-bottle_05",
+    "9-cone_05"
+  ],
+  "9-fruit_01": [
+    "9-boat_03",
+    "9-mug_01"
+  ],
+  "9-ball_04": [
+    "9-radio_05",
+    "9-radio_06"
+  ],
+  "9-mug_01": [
+    "9-boat_03",
+    "9-cone_03",
+    "9-car_01"
+  ],
+  "9-fruit_03": [
+    "9-shell_06",
+    "9-radio_03",
+    "9-bottle_06",
+    "9-mug_06"
+  ],
+  "9-radio_02": [
+    "9-camera_02",
+    "9-camera_06",
+    "9-shades_02",
+    "9-bag_02",
+    "9-car_05"
+  ],
+  "9-car_02": [
+    "9-boat_01",
+    "9-radio_04",
+    "9-camera_05",
+    "9-shoe_02"
+  ],
+  "9-book_04": [
+    "9-camera_02",
+    "9-shades_02",
+    "9-bag_02",
+    "9-radio_04",
+    "9-camera_05",
+    "9-shoe_02"
+  ],
+  "9-guitar_05": [
+    "9-shades_06",
+    "9-cone_06",
+    "9-cone_04"
+  ],
+  "9-bottle_02": [
+    "9-bag_05",
+    "9-shell_02",
+    "9-cone_04"
+  ],
+  "9-shoe_02": [
+    "9-boat_01",
+    "9-camera_02",
+    "9-shades_02",
+    "9-radio_04",
+    "9-camera_05"
+  ],
+  "9-radio_06": [
+    "9-radio_05"
+  ],
+  "9-mug_05": [
+    "9-cone_01",
+    "9-shoe_01"
+  ],
+  "9-shoe_01": [
+    "9-cone_01"
+  ],
+  "9-camera_01": [
+    "9-shades_05",
+    "9-shades_03",
+    "9-shoe_06"
+  ],
+  "9-hat_03": [
+    "9-shoe_03"
+  ],
+  "9-car_04": [
+    "9-bag_01",
+    "9-boat_04",
+    "9-shoe_03"
+  ],
+  "9-mug_06": [
+    "9-radio_03"
+  ],
+  "9-camera_05": [
+    "9-boat_01",
+    "9-shades_02",
+    "9-radio_04"
+  ],
+  "9-hat_05": [
+    "9-shoe_04"
+  ],
+  "9-bottle_06": [
+    "9-camera_04",
+    "9-shell_06"
+  ],
+  "9-mug_02": [
+    "9-shades_04",
+    "9-bottle_03",
+    "9-camera_03"
+  ],
+  "9-shoe_06": [
+    "9-shades_05",
+    "9-cone_06"
+  ],
+  "9-cone_04": [
+    "9-shell_02"
+  ],
+  "9-shoe_05": [
+    "9-cone_02"
+  ],
+  "9-car_05": [
+    "9-camera_02",
+    "9-camera_06",
+    "9-shades_02",
+    "9-bag_02"
+  ],
+  "9-cone_06": [
+    "9-shades_05"
+  ],
+  "9-shades_03": [
+    "9-shades_05"
+  ],
+  "9-car_01": [
+    "9-boat_03",
+    "9-bottle_01",
+    "9-cone_03"
+  ],
+  "9-radio_04": [
+    "9-boat_01",
+    "9-camera_02",
+    "9-shades_02"
+  ],
+  "9-bag_02": [
+    "9-camera_02",
+    "9-shades_06",
+    "9-shades_02"
+  ],
+  "9-camera_03": [
+    "9-shades_04",
+    "9-bottle_03"
+  ],
+  "9-cone_02": [
+    "9-shades_01"
+  ],
+  "9-shell_06": [
+    "9-camera_04"
+  ],
+  "9-mug_04": [
+    "9-bag_03",
+    "9-shell_05",
+    "9-shell_01",
+    "9-bottle_05",
+    "9-boat_06"
+  ],
+  "9-shoe_03": [
+    "9-bag_01",
+    "9-boat_04"
+  ],
+  "9-clock_04": [
+    "9-boat_05",
+    "9-bottle_01"
+  ],
+  "9-cone_03": [
+    "9-boat_03",
+    "9-bottle_01"
+  ],
+  "9-bottle_03": [
+    "9-shades_04"
+  ],
+  "9-cone_05": [
+    "9-boat_02",
+    "9-bottle_05"
+  ],
+  "9-boat_06": [
+    "9-bag_03",
+    "9-shell_05",
+    "9-shell_01",
+    "9-bottle_05"
+  ],
+  "9-bottle_04": [
+    "9-bag_05"
+  ],
+  "9-shell_02": [
+    "9-bag_05"
+  ],
+  "9-shell_03": [
+    "9-camera_06"
+  ],
+  "9-shades_02": [
+    "9-camera_02"
+  ],
+  "9-pencil_05": [
+    "9-bag_04"
+  ],
+  "9-bottle_05": [
+    "9-bag_03",
+    "9-shell_05"
+  ],
+  "9-shell_01": [
+    "9-bag_03",
+    "9-shell_05"
+  ],
+  "9-shell_05": [
+    "9-bag_03"
+  ],
+  "9-boat_04": [
+    "9-bag_01"
+  ],
+  "9-clock_03": [
+    "9-boat_02",
+    "9-bag_06"
+  ],
+  "9-pencil_03": [
+    "9-bag_06"
+  ],
+  "9-bag_06": [
+    "9-boat_02"
+  ],
+  "9-bottle_01": [
+    "9-boat_05"
+  ],
+  "10-radio_03": [
+    "10-shades_06",
+    "10-purse_06",
+    "10-purse_05",
+    "10-radio_04",
+    "10-umbrella_01"
+  ],
+  "10-radio_06": [
+    "10-cake_02",
+    "10-plate_01",
+    "10-pencil_03",
+    "10-hat_05"
+  ],
+  "10-radio_05": [
+    "10-milk_04",
+    "10-cone_02",
+    "10-shades_04",
+    "10-mitt_05",
+    "10-spatula_01"
+  ],
+  "10-hat_03": [
+    "10-shell_05",
+    "10-shades_01",
+    "10-kettle_06",
+    "10-kettle_04",
+    "10-kettle_01",
+    "10-gift_02",
+    "10-plush_02",
+    "10-clock_06",
+    "10-mitt_04",
+    "10-umbrella_02"
+  ],
+  "10-spatula_02": [
+    "10-milk_03",
+    "10-cake_06",
+    "10-plate_04",
+    "10-purse_02",
+    "10-pencil_05",
+    "10-clock_03",
+    "10-mitt_06"
+  ],
+  "10-spatula_04": [
+    "10-cone_04",
+    "10-shell_02",
+    "10-mug_03",
+    "10-bag_02",
+    "10-plant_02",
+    "10-umbrella_05",
+    "10-book_02",
+    "10-umbrella_06"
+  ],
+  "10-umbrella_06": [
+    "10-cone_04",
+    "10-bag_02",
+    "10-plant_02",
+    "10-umbrella_05",
+    "10-book_02"
+  ],
+  "10-mitt_02": [
+    "10-jam_01",
+    "10-camera_01",
+    "10-radio_01"
+  ],
+  "10-book_02": [
+    "10-kettle_03",
+    "10-bag_02",
+    "10-umbrella_05"
+  ],
+  "10-umbrella_01": [
+    "10-shades_06",
+    "10-purse_06",
+    "10-purse_05",
+    "10-radio_04"
+  ],
+  "10-radio_02": [
+    "10-milk_06",
+    "10-fruit_02",
+    "10-shell_03",
+    "10-shades_05",
+    "10-cream_05",
+    "10-clock_04",
+    "10-hat_02"
+  ],
+  "10-spatula_03": [
+    "10-cone_04",
+    "10-shell_01",
+    "10-cone_03",
+    "10-cake_04",
+    "10-mug_03",
+    "10-bottle_06",
+    "10-mitt_03"
+  ],
+  "10-umbrella_04": [
+    "10-bottle_01",
+    "10-bottle_05",
+    "10-purse_01",
+    "10-plush_01",
+    "10-pencil_01",
+    "10-book_04",
+    "10-book_06"
+  ],
+  "10-mitt_04": [
+    "10-fruit_03",
+    "10-shell_05",
+    "10-cake_03",
+    "10-cookie_01",
+    "10-gift_02",
+    "10-clock_02",
+    "10-clock_05",
+    "10-clock_06"
+  ],
+  "10-book_06": [
+    "10-mug_06",
+    "10-cake_05",
+    "10-shades_03",
+    "10-bottle_01",
+    "10-bottle_05",
+    "10-plush_01",
+    "10-pencil_01",
+    "10-mitt_01",
+    "10-book_04"
+  ],
+  "10-book_05": [
+    "10-bag_04",
+    "10-gift_06",
+    "10-bag_06",
+    "10-plush_05",
+    "10-plush_03"
+  ],
+  "10-umbrella_02": [
+    "10-shell_05",
+    "10-shades_01",
+    "10-kettle_06",
+    "10-kettle_04",
+    "10-kettle_01",
+    "10-gift_02",
+    "10-plush_02"
+  ],
+  "10-hat_04": [
+    "10-shell_06",
+    "10-jam_03",
+    "10-kettle_06",
+    "10-kettle_04",
+    "10-kettle_02",
+    "10-plush_02"
+  ],
+  "10-hat_06": [
+    "10-cone_05",
+    "10-milk_01",
+    "10-cookie_02",
+    "10-cookie_04",
+    "10-gift_05",
+    "10-bag_01",
+    "10-book_01"
+  ],
+  "10-camera_06": [
+    "10-cookie_06",
+    "10-cone_03",
+    "10-purse_03",
+    "10-cream_01",
+    "10-plant_04",
+    "10-book_03"
+  ],
+  "10-clock_06": [
+    "10-fruit_03",
+    "10-cake_03",
+    "10-cookie_01",
+    "10-gift_02",
+    "10-clock_02",
+    "10-clock_05"
+  ],
+  "10-camera_04": [
+    "10-shell_04",
+    "10-jam_06",
+    "10-plant_03",
+    "10-camera_02"
+  ],
+  "10-plush_04": [
+    "10-mug_01",
+    "10-jam_05",
+    "10-boat_04",
+    "10-jam_06",
+    "10-bottle_04",
+    "10-cream_03",
+    "10-plant_03",
+    "10-camera_02"
+  ],
+  "10-camera_03": [
+    "10-fruit_06",
+    "10-mug_02",
+    "10-cake_01",
+    "10-plant_05",
+    "10-clock_01",
+    "10-camera_05",
+    "10-clock_02"
+  ],
+  "10-clock_05": [
+    "10-fruit_03",
+    "10-milk_05",
+    "10-cake_03",
+    "10-cookie_01",
+    "10-gift_02",
+    "10-clock_02"
+  ],
+  "10-book_04": [
+    "10-cake_02",
+    "10-plate_01",
+    "10-bottle_01",
+    "10-mitt_01"
+  ],
+  "10-radio_01": [
+    "10-jam_01",
+    "10-kettle_05",
+    "10-shades_02",
+    "10-camera_01",
+    "10-plush_06"
+  ],
+  "10-spatula_05": [
+    "10-mug_04",
+    "10-shell_02",
+    "10-mug_03",
+    "10-plant_02",
+    "10-plush_06"
+  ],
+  "10-mitt_03": [
+    "10-shell_01",
+    "10-cone_03",
+    "10-cake_04",
+    "10-mug_03",
+    "10-kettle_05",
+    "10-bottle_06",
+    "10-plush_06"
+  ],
+  "10-mitt_06": [
+    "10-milk_03",
+    "10-plate_04",
+    "10-plate_06",
+    "10-bag_05",
+    "10-pencil_05",
+    "10-clock_03"
+  ],
+  "10-book_03": [
+    "10-cookie_06",
+    "10-cone_03",
+    "10-purse_03",
+    "10-cream_01",
+    "10-plant_04"
+  ],
+  "10-clock_02": [
+    "10-cake_03",
+    "10-cookie_01",
+    "10-cake_01",
+    "10-gift_02",
+    "10-clock_01"
+  ],
+  "10-camera_05": [
+    "10-fruit_06",
+    "10-mug_02",
+    "10-cake_01",
+    "10-clock_01"
+  ],
+  "10-plush_05": [
+    "10-bag_04",
+    "10-gift_06",
+    "10-bag_06"
+  ],
+  "10-pencil_01": [
+    "10-bottle_01",
+    "10-bottle_05",
+    "10-purse_01",
+    "10-plush_01"
+  ],
+  "10-plant_04": [
+    "10-purse_03",
+    "10-cream_01"
+  ],
+  "10-hat_05": [
+    "10-milk_06",
+    "10-cream_05"
+  ],
+  "10-clock_04": [
+    "10-milk_06",
+    "10-fruit_02",
+    "10-shell_03",
+    "10-shades_05",
+    "10-purse_01",
+    "10-cream_05"
+  ],
+  "10-umbrella_03": [
+    "10-shades_01",
+    "10-pencil_04",
+    "10-plant_05"
+  ],
+  "10-cream_04": [
+    "10-cone_02",
+    "10-shades_01",
+    "10-mug_02",
+    "10-boat_06",
+    "10-plant_05"
+  ],
+  "10-clock_01": [
+    "10-fruit_06",
+    "10-cake_03",
+    "10-mug_02",
+    "10-cake_01",
+    "10-plant_05"
+  ],
+  "10-camera_02": [
+    "10-shell_04",
+    "10-mug_01",
+    "10-jam_06",
+    "10-cream_03",
+    "10-plant_03"
+  ],
+  "10-plant_03": [
+    "10-mug_01",
+    "10-jam_06",
+    "10-cream_03"
+  ],
+  "10-plush_02": [
+    "10-milk_05",
+    "10-shell_05",
+    "10-kettle_06",
+    "10-kettle_04",
+    "10-kettle_01",
+    "10-gift_02"
+  ],
+  "10-clock_03": [
+    "10-milk_03",
+    "10-plate_04",
+    "10-purse_02",
+    "10-pencil_05"
+  ],
+  "10-plant_01": [
+    "10-kettle_03",
+    "10-plate_05",
+    "10-plate_03",
+    "10-cream_06"
+  ],
+  "10-plush_03": [
+    "10-bottle_03",
+    "10-bag_04",
+    "10-gift_06"
+  ],
+  "10-bag_06": [
+    "10-cookie_03",
+    "10-gift_06"
+  ],
+  "10-cream_02": [
+    "10-milk_05",
+    "10-cookie_05",
+    "10-shell_01",
+    "10-fruit_05",
+    "10-cake_04",
+    "10-plate_02",
+    "10-bottle_06"
+  ],
+  "10-radio_04": [
+    "10-purse_06",
+    "10-purse_05"
+  ],
+  "10-hat_01": [
+    "10-milk_02",
+    "10-mug_05",
+    "10-boat_03",
+    "10-boat_05",
+    "10-pencil_02"
+  ],
+  "10-plant_06": [
+    "10-fruit_04",
+    "10-fruit_01",
+    "10-jam_02",
+    "10-jam_04",
+    "10-bottle_02",
+    "10-plate_06",
+    "10-bag_05"
+  ],
+  "10-plush_01": [
+    "10-mug_06",
+    "10-shades_05",
+    "10-shades_03",
+    "10-bottle_01",
+    "10-bottle_05",
+    "10-purse_01"
+  ],
+  "10-cream_01": [
+    "10-cone_03",
+    "10-purse_03"
+  ],
+  "10-purse_05": [
+    "10-shades_06",
+    "10-purse_06"
+  ],
+  "10-umbrella_05": [
+    "10-bag_02"
+  ],
+  "10-plant_02": [
+    "10-cone_04",
+    "10-shell_02",
+    "10-mug_03",
+    "10-bag_02"
+  ],
+  "10-book_01": [
+    "10-milk_01",
+    "10-cookie_02",
+    "10-cookie_04",
+    "10-gift_05",
+    "10-bag_01"
+  ],
+  "10-cream_03": [
+    "10-mug_01",
+    "10-jam_05",
+    "10-boat_04",
+    "10-jam_06",
+    "10-bottle_04"
+  ],
+  "10-purse_01": [
+    "10-fruit_02",
+    "10-shell_03",
+    "10-shades_05",
+    "10-bottle_01",
+    "10-bottle_05"
+  ],
+  "10-gift_06": [
+    "10-cookie_03",
+    "10-bag_04"
+  ],
+  "10-spatula_01": [
+    "10-milk_04",
+    "10-cone_02",
+    "10-shades_04",
+    "10-boat_06"
+  ],
+  "10-pencil_04": [
+    "10-kettle_01"
+  ],
+  "10-bag_01": [
+    "10-cone_05",
+    "10-cookie_02",
+    "10-cookie_04",
+    "10-gift_04"
+  ],
+  "10-pencil_05": [
+    "10-milk_03",
+    "10-plate_04",
+    "10-purse_02"
+  ],
+  "10-mitt_01": [
+    "10-cake_05",
+    "10-purse_04",
+    "10-boat_01"
+  ],
+  "10-pencil_06": [
+    "10-mug_05",
+    "10-boat_05",
+    "10-boat_01"
+  ],
+  "10-boat_01": [
+    "10-milk_02",
+    "10-purse_04"
+  ],
+  "10-bag_05": [
+    "10-fruit_01",
+    "10-jam_04",
+    "10-plate_04",
+    "10-plate_06"
+  ],
+  "10-gift_05": [
+    "10-milk_01",
+    "10-cookie_02",
+    "10-gift_01"
+  ],
+  "10-gift_03": [
+    "10-cone_01",
+    "10-gift_01"
+  ],
+  "10-pencil_02": [
+    "10-mug_05",
+    "10-boat_03",
+    "10-bottle_03",
+    "10-boat_05"
+  ],
+  "10-bottle_06": [
+    "10-cone_04",
+    "10-shell_01",
+    "10-cone_03",
+    "10-cake_04",
+    "10-plate_02"
+  ],
+  "10-plush_06": [
+    "10-cake_04",
+    "10-mug_04",
+    "10-boat_02",
+    "10-mug_03",
+    "10-kettle_05",
+    "10-shades_02"
+  ],
+  "10-cream_06": [
+    "10-kettle_03",
+    "10-plate_05",
+    "10-plate_03"
+  ],
+  "10-bag_03": [
+    "10-plate_03"
+  ],
+  "10-plate_03": [
+    "10-plate_05"
+  ],
+  "10-bag_02": [
+    "10-cone_04",
+    "10-shell_02",
+    "10-kettle_03"
+  ],
+  "10-plate_05": [
+    "10-cake_03",
+    "10-kettle_03"
+  ],
+  "10-bag_04": [
+    "10-bottle_03"
+  ],
+  "10-bottle_05": [
+    "10-mug_06",
+    "10-shades_05",
+    "10-shades_03",
+    "10-kettle_06",
+    "10-bottle_01"
+  ],
+  "10-plate_06": [
+    "10-fruit_01",
+    "10-jam_04",
+    "10-plate_04"
+  ],
+  "10-kettle_01": [
+    "10-shell_05",
+    "10-shades_01",
+    "10-kettle_06",
+    "10-kettle_04"
+  ],
+  "10-shades_02": [
+    "10-mug_04",
+    "10-boat_02",
+    "10-mug_03",
+    "10-kettle_05"
+  ],
+  "10-kettle_04": [
+    "10-shell_05",
+    "10-kettle_06"
+  ],
+  "10-purse_03": [
+    "10-cookie_06",
+    "10-cone_03",
+    "10-boat_04"
+  ],
+  "10-bottle_01": [
+    "10-mug_06",
+    "10-shades_03"
+  ],
+  "10-bottle_04": [
+    "10-mug_01",
+    "10-jam_05"
+  ],
+  "10-boat_04": [
+    "10-cookie_06",
+    "10-mug_01",
+    "10-jam_05"
+  ],
+  "10-bottle_02": [
+    "10-cone_06",
+    "10-fruit_04",
+    "10-fruit_01",
+    "10-jam_02",
+    "10-jam_04"
+  ],
+  "10-plate_04": [
+    "10-jam_04"
+  ],
+  "10-mug_03": [
+    "10-cone_04",
+    "10-cake_04",
+    "10-mug_04",
+    "10-shell_02",
+    "10-boat_02"
+  ],
+  "10-bottle_03": [
+    "10-boat_03"
+  ],
+  "10-shades_03": [
+    "10-mug_06",
+    "10-cake_05"
+  ],
+  "10-jam_04": [
+    "10-fruit_04",
+    "10-fruit_01",
+    "10-jam_02"
+  ],
+  "10-kettle_02": [
+    "10-shell_06",
+    "10-jam_03",
+    "10-cake_06"
+  ],
+  "10-purse_02": [
+    "10-milk_03",
+    "10-cake_06"
+  ],
+  "10-jam_05": [
+    "10-cookie_06",
+    "10-mug_01"
+  ],
+  "10-pencil_03": [
+    "10-cake_02",
+    "10-plate_01"
+  ],
+  "10-camera_01": [
+    "10-jam_01"
+  ],
+  "10-shades_05": [
+    "10-milk_06",
+    "10-fruit_02",
+    "10-shell_03"
+  ],
+  "10-purse_06": [
+    "10-shades_06"
+  ],
+  "10-gift_02": [
+    "10-fruit_03",
+    "10-milk_05",
+    "10-shell_05",
+    "10-cake_03",
+    "10-cookie_01"
+  ],
+  "10-gift_04": [
+    "10-cone_05",
+    "10-cookie_04"
+  ],
+  "10-cookie_04": [
+    "10-cone_05",
+    "10-cookie_02"
+  ],
+  "10-boat_06": [
+    "10-milk_04",
+    "10-shades_04"
+  ],
+  "10-cake_01": [
+    "10-fruit_06",
+    "10-cake_03"
+  ],
+  "10-cookie_01": [
+    "10-fruit_03",
+    "10-cake_03"
+  ],
+  "10-plant_05": [
+    "10-fruit_06",
+    "10-shades_01"
+  ],
+  "10-cake_06": [
+    "10-milk_03",
+    "10-shell_06",
+    "10-jam_03"
+  ],
+  "10-boat_05": [
+    "10-mug_05"
+  ],
+  "10-boat_03": [
+    "10-mug_05"
+  ],
+  "10-plate_01": [
+    "10-cake_02"
+  ],
+  "10-kettle_06": [
+    "10-shell_05"
+  ],
+  "10-shades_01": [
+    "10-shell_05"
+  ],
+  "10-cake_05": [
+    "10-mug_06"
+  ],
+  "10-kettle_05": [
+    "10-mug_04"
+  ],
+  "10-boat_02": [
+    "10-mug_04"
+  ],
+  "10-plate_02": [
+    "10-fruit_03",
+    "10-milk_05",
+    "10-cookie_05",
+    "10-shell_01",
+    "10-fruit_05"
+  ],
+  "10-cake_04": [
+    "10-cone_04",
+    "10-shell_01",
+    "10-cone_03"
+  ],
+  "10-jam_06": [
+    "10-shell_04"
+  ],
+  "10-fruit_05": [
+    "10-cone_04",
+    "10-milk_05",
+    "10-cookie_05",
+    "10-shell_01"
+  ],
+  "10-cone_03": [
+    "10-shell_01"
+  ],
+  "10-cream_05": [
+    "10-milk_06",
+    "10-fruit_02"
+  ],
+  "10-shell_03": [
+    "10-milk_06",
+    "10-fruit_02"
+  ],
+  "10-mug_02": [
+    "10-cone_02",
+    "10-fruit_06"
+  ],
+  "10-fruit_01": [
+    "10-fruit_04"
+  ],
+  "10-fruit_02": [
+    "10-milk_06"
+  ],
+  "10-jam_03": [
+    "10-shell_06"
+  ],
+  "10-shell_01": [
+    "10-cone_04",
+    "10-milk_05",
+    "10-cookie_05"
+  ],
+  "10-cookie_05": [
+    "10-milk_05"
+  ],
+  "10-shades_04": [
+    "10-milk_04",
+    "10-cone_02"
+  ],
+  "10-mug_01": [
+    "10-cookie_06"
+  ],
+  "10-gift_01": [
+    "10-milk_01",
+    "10-cone_01"
+  ],
+  "10-cookie_02": [
+    "10-milk_01"
+  ],
+  "10-cone_02": [
+    "10-milk_04"
+  ],
+  "10-jam_02": [
+    "10-cone_06"
+  ],
+  "10-milk_05": [
+    "10-fruit_03"
+  ],
+  "11-cream_06": [
+    "11-ball_06",
+    "11-ball_05",
+    "11-plush_04",
+    "11-phones_01",
+    "11-car_04",
+    "11-cream_05"
+  ],
+  "11-cream_05": [
+    "11-ball_06",
+    "11-clock_01",
+    "11-ball_05",
+    "11-plush_04",
+    "11-phones_01",
+    "11-car_04"
+  ],
+  "11-umbrella_05": [
+    "11-boat_03",
+    "11-cone_05",
+    "11-gift_02",
+    "11-clock_06",
+    "11-plush_02",
+    "11-cookie_06",
+    "11-car_06"
+  ],
+  "11-car_06": [
+    "11-boat_03",
+    "11-boat_02",
+    "11-mug_01",
+    "11-gift_02",
+    "11-purse_06",
+    "11-cookie_06"
+  ],
+  "11-car_03": [
+    "11-guitar_06",
+    "11-purse_01",
+    "11-ball_02",
+    "11-phones_03",
+    "11-radio_06"
+  ],
+  "11-car_04": [
+    "11-ball_06",
+    "11-clock_01",
+    "11-ball_05",
+    "11-plush_04",
+    "11-phones_01"
+  ],
+  "11-cream_03": [
+    "11-shell_06",
+    "11-book_03",
+    "11-pillow_03",
+    "11-plush_03",
+    "11-umbrella_01"
+  ],
+  "11-radio_06": [
+    "11-pencil_02",
+    "11-cone_03",
+    "11-bag_03",
+    "11-guitar_06",
+    "11-plant_04",
+    "11-ball_01",
+    "11-phones_03"
+  ],
+  "11-fruit_03": [
+    "11-camera_02",
+    "11-pillow_01",
+    "11-shoe_06",
+    "11-pad_06",
+    "11-phones_06"
+  ],
+  "11-phones_04": [
+    "11-pencil_03",
+    "11-camera_05",
+    "11-camera_01",
+    "11-gift_06",
+    "11-bottle_05",
+    "11-pad_03",
+    "11-fruit_06"
+  ],
+  "11-fruit_04": [
+    "11-book_02",
+    "11-mug_03",
+    "11-bag_02",
+    "11-hat_03",
+    "11-phones_02"
+  ],
+  "11-phones_02": [
+    "11-mug_03",
+    "11-hat_03",
+    "11-pad_05",
+    "11-fruit_02"
+  ],
+  "11-umbrella_01": [
+    "11-book_03",
+    "11-sweater_06",
+    "11-pillow_03",
+    "11-cookie_05",
+    "11-plush_03"
+  ],
+  "11-cookie_04": [
+    "11-shell_02",
+    "11-boat_06",
+    "11-book_03",
+    "11-mug_02",
+    "11-pillow_06",
+    "11-cookie_05",
+    "11-pad_01"
+  ],
+  "11-plush_03": [
+    "11-shell_06",
+    "11-book_03",
+    "11-pillow_03",
+    "11-cookie_05",
+    "11-pad_01"
+  ],
+  "11-phones_01": [
+    "11-cone_02",
+    "11-ball_06",
+    "11-clock_01",
+    "11-bottle_01",
+    "11-ball_05",
+    "11-plush_04",
+    "11-pad_02"
+  ],
+  "11-fruit_02": [
+    "11-cone_01",
+    "11-hat_03",
+    "11-pad_05"
+  ],
+  "11-radio_02": [
+    "11-boat_04",
+    "11-shell_03",
+    "11-shell_05",
+    "11-plant_01",
+    "11-sweater_02",
+    "11-clock_02",
+    "11-guitar_02",
+    "11-purse_05",
+    "11-shoe_03",
+    "11-hat_05",
+    "11-cookie_01"
+  ],
+  "11-cream_01": [
+    "11-shades_04",
+    "11-camera_03",
+    "11-plant_02",
+    "11-shoe_06",
+    "11-cookie_03",
+    "11-pad_06"
+  ],
+  "11-phones_06": [
+    "11-shades_04",
+    "11-plant_02",
+    "11-camera_02",
+    "11-pillow_01",
+    "11-pillow_03",
+    "11-shoe_06",
+    "11-pad_06"
+  ],
+  "11-pad_01": [
+    "11-boat_02",
+    "11-shell_02",
+    "11-boat_06",
+    "11-book_03",
+    "11-mug_02",
+    "11-pillow_06",
+    "11-cookie_05"
+  ],
+  "11-fruit_05": [
+    "11-hat_06"
+  ],
+  "11-radio_01": [
+    "11-camera_06",
+    "11-gift_03",
+    "11-guitar_04",
+    "11-hat_06"
+  ],
+  "11-cream_02": [
+    "11-pencil_04",
+    "11-mug_04",
+    "11-gift_05",
+    "11-guitar_03",
+    "11-clock_06",
+    "11-guitar_05",
+    "11-plush_02",
+    "11-pad_04"
+  ],
+  "11-pad_02": [
+    "11-cone_02",
+    "11-clock_01",
+    "11-bottle_01",
+    "11-bottle_04",
+    "11-plush_04"
+  ],
+  "11-plush_05": [
+    "11-cone_02",
+    "11-bottle_04"
+  ],
+  "11-plush_04": [
+    "11-cone_02",
+    "11-ball_06",
+    "11-clock_01",
+    "11-bottle_01",
+    "11-bottle_04"
+  ],
+  "11-hat_05": [
+    "11-shell_03",
+    "11-sweater_02",
+    "11-purse_05",
+    "11-shoe_03",
+    "11-shoe_05"
+  ],
+  "11-car_01": [
+    "11-book_02",
+    "11-bag_02",
+    "11-clock_04",
+    "11-plush_01"
+  ],
+  "11-phones_05": [
+    "11-boat_01",
+    "11-book_05",
+    "11-cone_06",
+    "11-shades_01",
+    "11-gift_01",
+    "11-pillow_05",
+    "11-shoe_02"
+  ],
+  "11-cookie_03": [
+    "11-shades_04",
+    "11-camera_03",
+    "11-plant_02",
+    "11-purse_02",
+    "11-purse_04"
+  ],
+  "11-shoe_05": [
+    "11-purse_05",
+    "11-shoe_03"
+  ],
+  "11-umbrella_04": [
+    "11-pencil_03",
+    "11-camera_05",
+    "11-camera_01",
+    "11-bottle_05",
+    "11-pad_03"
+  ],
+  "11-fruit_06": [
+    "11-camera_01",
+    "11-gift_06",
+    "11-sweater_05",
+    "11-pad_03"
+  ],
+  "11-cookie_06": [
+    "11-boat_03",
+    "11-boat_02",
+    "11-cone_05",
+    "11-mug_01",
+    "11-gift_02",
+    "11-clock_06",
+    "11-purse_06",
+    "11-plush_02"
+  ],
+  "11-pad_04": [
+    "11-pencil_04",
+    "11-mug_04",
+    "11-gift_05",
+    "11-guitar_03",
+    "11-clock_06",
+    "11-guitar_05",
+    "11-plush_02"
+  ],
+  "11-radio_04": [
+    "11-pencil_04",
+    "11-book_04",
+    "11-boat_03",
+    "11-pencil_05",
+    "11-gift_02",
+    "11-pillow_04",
+    "11-clock_06",
+    "11-plush_02"
+  ],
+  "11-car_05": [
+    "11-boat_01",
+    "11-pencil_01",
+    "11-shades_01",
+    "11-gift_01",
+    "11-guitar_01",
+    "11-purse_03"
+  ],
+  "11-pad_05": [
+    "11-shell_04",
+    "11-shell_01",
+    "11-cone_01",
+    "11-mug_03",
+    "11-shades_06",
+    "11-hat_03"
+  ],
+  "11-cream_04": [
+    "11-shades_03",
+    "11-clock_03",
+    "11-ball_03"
+  ],
+  "11-plush_06": [
+    "11-shades_05",
+    "11-shoe_04"
+  ],
+  "11-ball_03": [
+    "11-shades_03",
+    "11-clock_03",
+    "11-sweater_04"
+  ],
+  "11-umbrella_02": [
+    "11-book_02",
+    "11-bag_02",
+    "11-clock_04",
+    "11-pillow_02",
+    "11-hat_01"
+  ],
+  "11-cookie_02": [
+    "11-bag_05",
+    "11-bag_01",
+    "11-plant_01",
+    "11-sweater_06",
+    "11-bottle_06"
+  ],
+  "11-radio_03": [
+    "11-bag_05",
+    "11-bag_01",
+    "11-camera_02",
+    "11-sweater_06",
+    "11-pillow_01",
+    "11-bottle_06"
+  ],
+  "11-pad_03": [
+    "11-pencil_03",
+    "11-camera_05",
+    "11-camera_01",
+    "11-gift_06",
+    "11-bottle_05"
+  ],
+  "11-shoe_03": [
+    "11-boat_04",
+    "11-shell_03",
+    "11-sweater_02",
+    "11-purse_05"
+  ],
+  "11-bottle_04": [
+    "11-cone_02",
+    "11-clock_01",
+    "11-bottle_01"
+  ],
+  "11-pad_06": [
+    "11-shades_04",
+    "11-plant_02",
+    "11-camera_02",
+    "11-pillow_01",
+    "11-shoe_06"
+  ],
+  "11-shoe_06": [
+    "11-shades_04",
+    "11-plant_02",
+    "11-camera_02",
+    "11-pillow_01",
+    "11-pillow_03",
+    "11-sweater_01"
+  ],
+  "11-umbrella_03": [
+    "11-sweater_05"
+  ],
+  "11-purse_04": [
+    "11-camera_03",
+    "11-purse_02"
+  ],
+  "11-car_02": [
+    "11-mug_04",
+    "11-shell_05",
+    "11-bag_04",
+    "11-gift_05",
+    "11-clock_05",
+    "11-guitar_03",
+    "11-sweater_02",
+    "11-clock_02",
+    "11-guitar_02",
+    "11-sweater_03",
+    "11-guitar_05"
+  ],
+  "11-plush_02": [
+    "11-pencil_04",
+    "11-book_04",
+    "11-boat_03",
+    "11-pencil_05",
+    "11-cone_05",
+    "11-camera_04",
+    "11-bag_06",
+    "11-gift_02",
+    "11-clock_06",
+    "11-guitar_05"
+  ],
+  "11-radio_05": [
+    "11-book_04",
+    "11-pencil_05",
+    "11-bag_06",
+    "11-pillow_04",
+    "11-ball_04"
+  ],
+  "11-ball_02": [
+    "11-purse_01"
+  ],
+  "11-hat_06": [
+    "11-guitar_04"
+  ],
+  "11-cookie_05": [
+    "11-boat_02",
+    "11-shell_02",
+    "11-boat_06",
+    "11-book_03",
+    "11-mug_02",
+    "11-pillow_06"
+  ],
+  "11-hat_02": [
+    "11-plant_05",
+    "11-shoe_01"
+  ],
+  "11-bottle_03": [
+    "11-plant_06",
+    "11-shoe_01"
+  ],
+  "11-bottle_01": [
+    "11-cone_02",
+    "11-clock_01"
+  ],
+  "11-ball_05": [
+    "11-camera_04",
+    "11-ball_06"
+  ],
+  "11-guitar_05": [
+    "11-pencil_04",
+    "11-boat_03",
+    "11-mug_04",
+    "11-cone_05",
+    "11-bag_04",
+    "11-gift_05",
+    "11-guitar_03",
+    "11-sweater_03",
+    "11-clock_06"
+  ],
+  "11-shoe_02": [
+    "11-book_05",
+    "11-cone_06",
+    "11-pillow_05"
+  ],
+  "11-cookie_01": [
+    "11-boat_05",
+    "11-shell_03",
+    "11-shell_05",
+    "11-plant_01",
+    "11-clock_02",
+    "11-sweater_06",
+    "11-guitar_02"
+  ],
+  "11-sweater_03": [
+    "11-mug_04",
+    "11-shell_05",
+    "11-bag_04",
+    "11-gift_05",
+    "11-clock_05",
+    "11-guitar_03",
+    "11-sweater_02",
+    "11-clock_02",
+    "11-guitar_02"
+  ],
+  "11-hat_01": [
+    "11-clock_04",
+    "11-pillow_02"
+  ],
+  "11-ball_04": [
+    "11-book_04",
+    "11-bag_06",
+    "11-pillow_04"
+  ],
+  "11-phones_03": [
+    "11-cone_03",
+    "11-guitar_06",
+    "11-plant_04"
+  ],
+  "11-ball_01": [
+    "11-pencil_02",
+    "11-mug_05",
+    "11-cone_03",
+    "11-bag_03",
+    "11-plant_04"
+  ],
+  "11-bottle_06": [
+    "11-bag_05",
+    "11-bag_01",
+    "11-sweater_06",
+    "11-pillow_01"
+  ],
+  "11-pillow_01": [
+    "11-bag_05",
+    "11-camera_02",
+    "11-sweater_06"
+  ],
+  "11-guitar_02": [
+    "11-shell_05",
+    "11-bag_04",
+    "11-gift_05",
+    "11-sweater_02",
+    "11-clock_02"
+  ],
+  "11-sweater_05": [
+    "11-mug_06",
+    "11-gift_06"
+  ],
+  "11-plant_04": [
+    "11-pencil_02",
+    "11-cone_03",
+    "11-bag_03",
+    "11-guitar_06"
+  ],
+  "11-umbrella_06": [
+    "11-clock_05",
+    "11-sweater_02"
+  ],
+  "11-clock_02": [
+    "11-boat_05",
+    "11-shell_05",
+    "11-bag_04",
+    "11-plant_01",
+    "11-sweater_02"
+  ],
+  "11-sweater_02": [
+    "11-shell_03",
+    "11-shell_05",
+    "11-bag_04",
+    "11-gift_05",
+    "11-clock_05",
+    "11-guitar_03"
+  ],
+  "11-purse_03": [
+    "11-pencil_06",
+    "11-mug_06",
+    "11-guitar_01"
+  ],
+  "11-clock_06": [
+    "11-pencil_04",
+    "11-boat_03",
+    "11-cone_05",
+    "11-gift_02"
+  ],
+  "11-shoe_01": [
+    "11-plant_06",
+    "11-plant_05"
+  ],
+  "11-hat_04": [
+    "11-book_01",
+    "11-plant_06"
+  ],
+  "11-sweater_06": [
+    "11-boat_05",
+    "11-book_03",
+    "11-bag_05",
+    "11-bag_01",
+    "11-plant_01"
+  ],
+  "11-pillow_04": [
+    "11-book_04",
+    "11-pencil_05",
+    "11-bag_06"
+  ],
+  "11-guitar_03": [
+    "11-mug_04",
+    "11-bag_04",
+    "11-gift_05"
+  ],
+  "11-sweater_04": [
+    "11-shades_03",
+    "11-clock_03"
+  ],
+  "11-guitar_01": [
+    "11-boat_01",
+    "11-pencil_01",
+    "11-shades_01",
+    "11-gift_01"
+  ],
+  "11-pillow_02": [
+    "11-book_06",
+    "11-bag_02",
+    "11-plant_03",
+    "11-clock_04"
+  ],
+  "11-fruit_01": [
+    "11-book_06",
+    "11-mug_05",
+    "11-gift_04",
+    "11-plant_03",
+    "11-shades_02"
+  ],
+  "11-shades_02": [
+    "11-book_06",
+    "11-gift_04",
+    "11-plant_03"
+  ],
+  "11-bottle_05": [
+    "11-pencil_03",
+    "11-camera_05",
+    "11-camera_01"
+  ],
+  "11-gift_06": [
+    "11-camera_01"
+  ],
+  "11-bottle_02": [
+    "11-camera_06",
+    "11-gift_03"
+  ],
+  "11-pillow_05": [
+    "11-book_05",
+    "11-cone_06",
+    "11-shades_01"
+  ],
+  "11-gift_01": [
+    "11-boat_01",
+    "11-pencil_01",
+    "11-shades_01"
+  ],
+  "11-ball_06": [
+    "11-camera_04"
+  ],
+  "11-bag_06": [
+    "11-book_04",
+    "11-pencil_05",
+    "11-camera_04"
+  ],
+  "11-guitar_04": [
+    "11-camera_06"
+  ],
+  "11-gift_03": [
+    "11-camera_06"
+  ],
+  "11-purse_02": [
+    "11-camera_03"
+  ],
+  "11-plant_02": [
+    "11-shades_04",
+    "11-camera_03"
+  ],
+  "11-clock_05": [
+    "11-bag_04"
+  ],
+  "11-gift_05": [
+    "11-mug_04",
+    "11-bag_04"
+  ],
+  "11-sweater_01": [
+    "11-cone_01",
+    "11-cone_04",
+    "11-bag_05",
+    "11-bag_01"
+  ],
+  "11-plant_03": [
+    "11-book_06",
+    "11-mug_05",
+    "11-gift_04"
+  ],
+  "11-hat_03": [
+    "11-book_02",
+    "11-shades_05",
+    "11-mug_03",
+    "11-bag_02"
+  ],
+  "11-clock_04": [
+    "11-book_02",
+    "11-bag_02"
+  ],
+  "11-purse_06": [
+    "11-boat_02",
+    "11-cone_05",
+    "11-mug_01",
+    "11-mug_02"
+  ],
+  "11-pillow_06": [
+    "11-boat_02",
+    "11-shell_02",
+    "11-boat_06",
+    "11-book_03",
+    "11-mug_01",
+    "11-mug_02"
+  ],
+  "11-mug_02": [
+    "11-boat_02",
+    "11-shell_02",
+    "11-boat_06",
+    "11-book_03",
+    "11-mug_01"
+  ],
+  "11-clock_03": [
+    "11-shades_03"
+  ],
+  "11-shades_06": [
+    "11-shell_04",
+    "11-shell_01",
+    "11-mug_03"
+  ],
+  "11-bag_02": [
+    "11-book_02",
+    "11-mug_03"
+  ],
+  "11-bag_03": [
+    "11-pencil_02",
+    "11-mug_05",
+    "11-cone_03"
+  ],
+  "11-shoe_04": [
+    "11-shades_05"
+  ],
+  "11-camera_02": [
+    "11-bag_05"
+  ],
+  "11-bag_01": [
+    "11-bag_05"
+  ],
+  "11-gift_02": [
+    "11-boat_03",
+    "11-cone_05"
+  ],
+  "11-mug_01": [
+    "11-boat_02",
+    "11-cone_05"
+  ],
+  "11-pillow_03": [
+    "11-shell_06",
+    "11-book_03"
+  ],
+  "11-camera_03": [
+    "11-shades_04"
+  ],
+  "11-camera_01": [
+    "11-pencil_03",
+    "11-camera_05"
+  ],
+  "11-book_03": [
+    "11-boat_06"
+  ],
+  "11-boat_06": [
+    "11-boat_02",
+    "11-shell_02"
+  ],
+  "11-plant_01": [
+    "11-boat_05",
+    "11-shell_05"
+  ],
+  "11-bag_04": [
+    "11-mug_04",
+    "11-shell_05"
+  ],
+  "11-gift_04": [
+    "11-book_06",
+    "11-mug_05"
+  ],
+  "11-shell_02": [
+    "11-boat_02"
+  ],
+  "11-shades_01": [
+    "11-boat_01",
+    "11-pencil_01",
+    "11-book_05"
+  ],
+  "11-cone_06": [
+    "11-book_05"
+  ],
+  "11-purse_05": [
+    "11-shell_01",
+    "11-boat_04",
+    "11-shell_03"
+  ],
+  "11-shell_05": [
+    "11-boat_05",
+    "11-shell_03"
+  ],
+  "11-cone_04": [
+    "11-cone_01"
+  ],
+  "11-shell_03": [
+    "11-boat_04"
+  ],
+  "11-mug_06": [
+    "11-pencil_06"
+  ],
+  "11-clock_01": [
+    "11-cone_02"
+  ],
+  "11-plant_06": [
+    "11-book_01"
+  ],
+  "11-cone_05": [
+    "11-pencil_04",
+    "11-boat_03"
+  ],
+  "11-pencil_05": [
+    "11-book_04",
+    "11-boat_03"
+  ],
+  "11-mug_05": [
+    "11-pencil_02",
+    "11-book_06"
+  ],
+  "11-pencil_01": [
+    "11-boat_01"
+  ],
+  "11-plush_01": [
+    "11-book_02"
+  ],
+  "11-boat_04": [
+    "11-shell_01"
+  ],
+  "11-mug_03": [
+    "11-shell_04"
+  ],
+  "11-shell_01": [
+    "11-shell_04"
+  ],
+  "11-camera_05": [
+    "11-pencil_03"
+  ],
+  "11-boat_03": [
+    "11-pencil_04"
+  ],
+  "11-cone_03": [
+    "11-pencil_02"
+  ],
+  "12-pad_02": [
+    "12-shades_01",
+    "12-hat_06",
+    "12-cone_03",
+    "12-gift_03",
+    "12-bag_03",
+    "12-shoe_05",
+    "12-fruit_05",
+    "12-umbrella_03"
+  ],
+  "12-pillow_05": [
+    "12-shell_06",
+    "12-shades_03",
+    "12-camera_03",
+    "12-car_06",
+    "12-sweater_04",
+    "12-sock_03",
+    "12-sock_01",
+    "12-fruit_01",
+    "12-phones_05",
+    "12-pad_04",
+    "12-umbrella_05"
+  ],
+  "12-pillow_03": [
+    "12-hat_05",
+    "12-shades_05",
+    "12-clock_02",
+    "12-cone_05",
+    "12-sweater_03",
+    "12-bag_05",
+    "12-sweater_02",
+    "12-ball_03",
+    "12-pad_03",
+    "12-ball_06"
+  ],
+  "12-cream_06": [
+    "12-hat_05",
+    "12-hat_03",
+    "12-clock_02",
+    "12-bag_02",
+    "12-bag_01",
+    "12-bag_05",
+    "12-sweater_02",
+    "12-phones_03",
+    "12-ball_06"
+  ],
+  "12-plate_02": [
+    "12-camera_02",
+    "12-mug_03",
+    "12-mug_02",
+    "12-mug_04",
+    "12-cookie_02",
+    "12-phones_04",
+    "12-ball_01"
+  ],
+  "12-plate_01": [
+    "12-shades_04",
+    "12-hat_04",
+    "12-guitar_06",
+    "12-guitar_02",
+    "12-book_01",
+    "12-book_02",
+    "12-fruit_06",
+    "12-ball_04",
+    "12-pad_06",
+    "12-pillow_04"
+  ],
+  "12-umbrella_05": [
+    "12-shades_03",
+    "12-sweater_04",
+    "12-sock_01",
+    "12-fruit_01",
+    "12-pad_04"
+  ],
+  "12-plate_05": [
+    "12-bottle_03",
+    "12-mug_06",
+    "12-bottle_04",
+    "12-sweater_06",
+    "12-shoe_02",
+    "12-fruit_04",
+    "12-pillow_06"
+  ],
+  "12-cream_01": [
+    "12-shell_04",
+    "12-gift_06",
+    "12-book_04",
+    "12-cookie_06",
+    "12-pad_01",
+    "12-pillow_01"
+  ],
+  "12-pillow_02": [
+    "12-shades_06",
+    "12-shell_04",
+    "12-gift_06",
+    "12-book_04",
+    "12-phones_02",
+    "12-pillow_01"
+  ],
+  "12-pillow_01": [
+    "12-shades_06",
+    "12-shell_04",
+    "12-gift_06",
+    "12-book_04",
+    "12-pad_01",
+    "12-phones_02"
+  ],
+  "12-pillow_04": [
+    "12-shades_04",
+    "12-radio_06",
+    "12-pencil_04",
+    "12-book_01",
+    "12-fruit_06",
+    "12-ball_04",
+    "12-pad_06"
+  ],
+  "12-umbrella_04": [
+    "12-boat_06",
+    "12-mug_01",
+    "12-purse_02",
+    "12-pad_05"
+  ],
+  "12-umbrella_01": [
+    "12-boat_02",
+    "12-bottle_01",
+    "12-cone_04",
+    "12-pencil_05",
+    "12-plush_04",
+    "12-purse_03",
+    "12-sock_04",
+    "12-ball_05"
+  ],
+  "12-plate_04": [
+    "12-clock_06",
+    "12-mug_05",
+    "12-camera_01",
+    "12-book_06",
+    "12-guitar_03",
+    "12-fruit_02",
+    "12-purse_06",
+    "12-umbrella_02"
+  ],
+  "12-phones_03": [
+    "12-hat_03",
+    "12-clock_02",
+    "12-bag_01",
+    "12-gift_02",
+    "12-shoe_04",
+    "12-cookie_03"
+  ],
+  "12-umbrella_06": [
+    "12-radio_06",
+    "12-hat_04",
+    "12-guitar_04",
+    "12-phones_01"
+  ],
+  "12-pad_06": [
+    "12-shades_04",
+    "12-hat_04",
+    "12-guitar_06",
+    "12-guitar_02",
+    "12-pencil_04",
+    "12-book_01",
+    "12-book_02",
+    "12-fruit_06",
+    "12-ball_04"
+  ],
+  "12-umbrella_02": [
+    "12-mug_05",
+    "12-guitar_03",
+    "12-fruit_02",
+    "12-purse_06"
+  ],
+  "12-ball_06": [
+    "12-hat_05",
+    "12-shades_05",
+    "12-clock_02",
+    "12-cone_05",
+    "12-bag_02",
+    "12-bag_05",
+    "12-sweater_02",
+    "12-ball_03"
+  ],
+  "12-pad_03": [
+    "12-shell_05",
+    "12-cone_05",
+    "12-camera_05",
+    "12-sweater_03",
+    "12-sweater_02",
+    "12-purse_01",
+    "12-ball_03"
+  ],
+  "12-ball_05": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-bottle_01",
+    "12-cone_02",
+    "12-cone_04",
+    "12-guitar_01",
+    "12-pencil_05",
+    "12-book_03",
+    "12-plush_04",
+    "12-car_05",
+    "12-purse_03",
+    "12-shoe_03",
+    "12-sock_05",
+    "12-cookie_04",
+    "12-fruit_03",
+    "12-sock_04"
+  ],
+  "12-plate_03": [
+    "12-clock_04",
+    "12-pencil_01",
+    "12-sweater_04",
+    "12-plush_01",
+    "12-sock_01",
+    "12-fruit_01"
+  ],
+  "12-cream_03": [
+    "12-radio_01",
+    "12-bottle_02",
+    "12-bag_06",
+    "12-purse_01",
+    "12-purse_05"
+  ],
+  "12-ball_02": [
+    "12-radio_01",
+    "12-bag_06",
+    "12-gift_02",
+    "12-purse_05"
+  ],
+  "12-cream_05": [
+    "12-clock_01",
+    "12-bottle_02",
+    "12-bottle_06",
+    "12-sweater_01",
+    "12-plush_06",
+    "12-purse_01"
+  ],
+  "12-ball_03": [
+    "12-shades_05",
+    "12-shell_05",
+    "12-cone_05",
+    "12-sweater_03",
+    "12-bag_05",
+    "12-sweater_02",
+    "12-purse_01"
+  ],
+  "12-purse_05": [
+    "12-radio_01",
+    "12-bottle_02",
+    "12-bag_06",
+    "12-gift_02",
+    "12-purse_01"
+  ],
+  "12-pad_01": [
+    "12-gift_06",
+    "12-cookie_06"
+  ],
+  "12-phones_01": [
+    "12-radio_06",
+    "12-shell_05",
+    "12-guitar_04",
+    "12-camera_05",
+    "12-purse_04"
+  ],
+  "12-fruit_01": [
+    "12-clock_04",
+    "12-sweater_04",
+    "12-plush_01",
+    "12-sock_01"
+  ],
+  "12-cream_02": [
+    "12-boat_03",
+    "12-clock_05",
+    "12-plush_02",
+    "12-phones_06"
+  ],
+  "12-sock_04": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-bottle_01",
+    "12-cone_04",
+    "12-pencil_05",
+    "12-plush_04",
+    "12-purse_03",
+    "12-shoe_03",
+    "12-fruit_03"
+  ],
+  "12-fruit_03": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-bottle_01",
+    "12-cone_02",
+    "12-pencil_05",
+    "12-book_03",
+    "12-plush_04",
+    "12-purse_03",
+    "12-shoe_03",
+    "12-cookie_04"
+  ],
+  "12-pad_04": [
+    "12-boat_06",
+    "12-mug_01",
+    "12-hat_01",
+    "12-car_06",
+    "12-purse_02"
+  ],
+  "12-pad_05": [
+    "12-boat_06",
+    "12-mug_01",
+    "12-purse_02"
+  ],
+  "12-ball_01": [
+    "12-bottle_03",
+    "12-mug_02",
+    "12-mug_04",
+    "12-bottle_04",
+    "12-cookie_02",
+    "12-fruit_04",
+    "12-phones_04"
+  ],
+  "12-pillow_06": [
+    "12-mug_06",
+    "12-cone_06",
+    "12-gift_04",
+    "12-sweater_06",
+    "12-shoe_02",
+    "12-fruit_04"
+  ],
+  "12-cream_04": [
+    "12-camera_04",
+    "12-bag_04",
+    "12-sweater_05",
+    "12-sweater_01",
+    "12-plush_03",
+    "12-plush_06"
+  ],
+  "12-purse_01": [
+    "12-clock_01",
+    "12-camera_04",
+    "12-bottle_02",
+    "12-bottle_06",
+    "12-sweater_01",
+    "12-sweater_02",
+    "12-plush_06"
+  ],
+  "12-phones_05": [
+    "12-camera_03",
+    "12-guitar_02",
+    "12-car_03",
+    "12-book_02",
+    "12-sock_03"
+  ],
+  "12-phones_04": [
+    "12-camera_02",
+    "12-bottle_03",
+    "12-mug_02",
+    "12-mug_04",
+    "12-bottle_04",
+    "12-cookie_02"
+  ],
+  "12-purse_06": [
+    "12-radio_05",
+    "12-mug_05",
+    "12-guitar_03",
+    "12-shoe_01"
+  ],
+  "12-purse_02": [
+    "12-boat_06",
+    "12-mug_01",
+    "12-hat_01",
+    "12-bag_04",
+    "12-sweater_05",
+    "12-car_06",
+    "12-gift_01",
+    "12-car_02"
+  ],
+  "12-cookie_04": [
+    "12-cone_02",
+    "12-pencil_05",
+    "12-book_03",
+    "12-plush_04",
+    "12-purse_03",
+    "12-shoe_03"
+  ],
+  "12-sock_05": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-cone_04",
+    "12-guitar_01",
+    "12-book_03",
+    "12-plush_04",
+    "12-car_05",
+    "12-car_01",
+    "12-shoe_03"
+  ],
+  "12-sock_06": [
+    "12-clock_06",
+    "12-mug_05",
+    "12-camera_01",
+    "12-book_06",
+    "12-plush_05"
+  ],
+  "12-shoe_03": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-cone_02",
+    "12-cone_04",
+    "12-guitar_01",
+    "12-book_03",
+    "12-plush_04",
+    "12-car_05",
+    "12-purse_03",
+    "12-car_01"
+  ],
+  "12-fruit_06": [
+    "12-shades_04",
+    "12-radio_03",
+    "12-hat_02",
+    "12-guitar_06",
+    "12-book_03",
+    "12-pencil_04",
+    "12-book_01",
+    "12-car_04",
+    "12-shoe_06"
+  ],
+  "12-sock_02": [
+    "12-shell_03",
+    "12-shell_02",
+    "12-shades_02",
+    "12-pencil_02",
+    "12-cone_01",
+    "12-gift_05"
+  ],
+  "12-car_01": [
+    "12-radio_03",
+    "12-boat_02",
+    "12-hat_02",
+    "12-cone_04",
+    "12-guitar_01",
+    "12-car_05"
+  ],
+  "12-shoe_06": [
+    "12-radio_03",
+    "12-hat_02",
+    "12-guitar_06",
+    "12-pencil_04",
+    "12-car_04",
+    "12-car_05"
+  ],
+  "12-purse_03": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-bottle_01",
+    "12-cone_02",
+    "12-cone_04",
+    "12-pencil_05",
+    "12-book_03",
+    "12-plush_04"
+  ],
+  "12-car_05": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-hat_02",
+    "12-cone_04",
+    "12-guitar_01",
+    "12-car_04",
+    "12-plush_04"
+  ],
+  "12-fruit_05": [
+    "12-clock_03",
+    "12-boat_05",
+    "12-camera_06",
+    "12-gift_03",
+    "12-bag_03",
+    "12-shoe_05"
+  ],
+  "12-sock_03": [
+    "12-boat_06",
+    "12-hat_01",
+    "12-camera_03",
+    "12-guitar_02",
+    "12-car_06",
+    "12-car_03",
+    "12-gift_01",
+    "12-book_02"
+  ],
+  "12-cookie_01": [
+    "12-boat_03",
+    "12-hat_06",
+    "12-plush_02"
+  ],
+  "12-plush_01": [
+    "12-boat_03",
+    "12-shell_06",
+    "12-clock_04",
+    "12-pencil_01",
+    "12-sweater_04",
+    "12-plush_02"
+  ],
+  "12-cookie_03": [
+    "12-shell_01",
+    "12-hat_03",
+    "12-bag_02",
+    "12-bag_01",
+    "12-shoe_04"
+  ],
+  "12-sock_01": [
+    "12-clock_04",
+    "12-sweater_04"
+  ],
+  "12-car_02": [
+    "12-boat_06",
+    "12-hat_01",
+    "12-camera_03",
+    "12-bag_04",
+    "12-sweater_05",
+    "12-car_06",
+    "12-car_03",
+    "12-gift_01"
+  ],
+  "12-plush_03": [
+    "12-shell_05",
+    "12-guitar_04",
+    "12-camera_04",
+    "12-bag_04",
+    "12-sweater_05",
+    "12-gift_01"
+  ],
+  "12-umbrella_03": [
+    "12-cone_03",
+    "12-gift_03",
+    "12-bag_03"
+  ],
+  "12-shoe_05": [
+    "12-clock_03",
+    "12-boat_05",
+    "12-camera_06",
+    "12-gift_03",
+    "12-bag_03"
+  ],
+  "12-book_02": [
+    "12-hat_04",
+    "12-camera_03",
+    "12-guitar_02",
+    "12-book_01",
+    "12-car_03"
+  ],
+  "12-gift_01": [
+    "12-boat_06",
+    "12-hat_04",
+    "12-hat_01",
+    "12-camera_03",
+    "12-bag_04",
+    "12-sweater_05",
+    "12-car_06",
+    "12-car_03"
+  ],
+  "12-sweater_02": [
+    "12-hat_05",
+    "12-shades_05",
+    "12-clock_02",
+    "12-cone_05",
+    "12-sweater_03",
+    "12-bag_05"
+  ],
+  "12-plush_06": [
+    "12-clock_01",
+    "12-camera_04",
+    "12-bottle_02",
+    "12-bottle_06",
+    "12-sweater_01"
+  ],
+  "12-fruit_04": [
+    "12-bottle_03",
+    "12-mug_06",
+    "12-bottle_04",
+    "12-sweater_06"
+  ],
+  "12-shoe_02": [
+    "12-mug_06",
+    "12-cone_06",
+    "12-gift_04",
+    "12-sweater_06"
+  ],
+  "12-car_03": [
+    "12-boat_06",
+    "12-hat_04",
+    "12-hat_01",
+    "12-camera_03",
+    "12-guitar_02",
+    "12-car_06"
+  ],
+  "12-bag_05": [
+    "12-hat_05",
+    "12-shades_05",
+    "12-clock_02",
+    "12-cone_05",
+    "12-bag_02",
+    "12-sweater_03"
+  ],
+  "12-plate_06": [
+    "12-radio_02",
+    "12-cone_06",
+    "12-book_05",
+    "12-gift_04"
+  ],
+  "12-sweater_06": [
+    "12-mug_06",
+    "12-bottle_04",
+    "12-gift_04"
+  ],
+  "12-gift_04": [
+    "12-mug_06",
+    "12-cone_06",
+    "12-book_05"
+  ],
+  "12-bag_03": [
+    "12-shades_01",
+    "12-hat_06",
+    "12-cone_03",
+    "12-gift_03"
+  ],
+  "12-gift_02": [
+    "12-radio_01",
+    "12-bag_06"
+  ],
+  "12-cookie_05": [
+    "12-radio_02",
+    "12-radio_04",
+    "12-boat_04",
+    "12-bottle_05",
+    "12-pencil_06",
+    "12-pencil_03"
+  ],
+  "12-cookie_06": [
+    "12-gift_06"
+  ],
+  "12-book_04": [
+    "12-shades_06",
+    "12-shell_04",
+    "12-gift_06"
+  ],
+  "12-ball_04": [
+    "12-shades_04",
+    "12-radio_06",
+    "12-book_01"
+  ],
+  "12-car_04": [
+    "12-radio_03",
+    "12-hat_02",
+    "12-guitar_06",
+    "12-pencil_04"
+  ],
+  "12-book_01": [
+    "12-shades_04",
+    "12-hat_04",
+    "12-guitar_06",
+    "12-guitar_02",
+    "12-pencil_04"
+  ],
+  "12-gift_05": [
+    "12-shell_03",
+    "12-shell_02",
+    "12-shades_02",
+    "12-pencil_02",
+    "12-cone_01"
+  ],
+  "12-fruit_02": [
+    "12-clock_06",
+    "12-mug_05",
+    "12-camera_01",
+    "12-book_06"
+  ],
+  "12-sweater_01": [
+    "12-clock_01",
+    "12-camera_04",
+    "12-bottle_02",
+    "12-bag_04",
+    "12-bottle_06",
+    "12-sweater_05"
+  ],
+  "12-shoe_04": [
+    "12-shell_01",
+    "12-hat_03",
+    "12-bag_02",
+    "12-bag_01"
+  ],
+  "12-plush_04": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-bottle_01",
+    "12-cone_02",
+    "12-cone_04",
+    "12-guitar_01",
+    "12-pencil_05",
+    "12-book_03"
+  ],
+  "12-shoe_01": [
+    "12-radio_05",
+    "12-guitar_05"
+  ],
+  "12-book_05": [
+    "12-radio_02",
+    "12-cone_06"
+  ],
+  "12-pencil_03": [
+    "12-radio_02",
+    "12-radio_04",
+    "12-boat_04",
+    "12-bottle_05",
+    "12-pencil_06"
+  ],
+  "12-book_03": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-cone_02",
+    "12-guitar_01"
+  ],
+  "12-gift_03": [
+    "12-hat_06",
+    "12-cone_03"
+  ],
+  "12-guitar_01": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02",
+    "12-cone_04"
+  ],
+  "12-cone_01": [
+    "12-shell_02",
+    "12-shades_02",
+    "12-pencil_02"
+  ],
+  "12-sweater_05": [
+    "12-boat_06",
+    "12-hat_01",
+    "12-camera_04",
+    "12-bag_04"
+  ],
+  "12-bag_01": [
+    "12-shell_01",
+    "12-hat_03",
+    "12-bag_02"
+  ],
+  "12-pencil_04": [
+    "12-shades_04",
+    "12-hat_02",
+    "12-guitar_06"
+  ],
+  "12-pencil_06": [
+    "12-radio_02",
+    "12-boat_04",
+    "12-bottle_05"
+  ],
+  "12-bottle_06": [
+    "12-clock_01",
+    "12-camera_04",
+    "12-bottle_02"
+  ],
+  "12-plush_02": [
+    "12-boat_03",
+    "12-hat_06",
+    "12-clock_04"
+  ],
+  "12-sweater_04": [
+    "12-shell_06",
+    "12-shades_03",
+    "12-clock_04"
+  ],
+  "12-pencil_01": [
+    "12-clock_04"
+  ],
+  "12-plush_05": [
+    "12-camera_01"
+  ],
+  "12-book_06": [
+    "12-clock_06",
+    "12-mug_05",
+    "12-camera_01"
+  ],
+  "12-purse_04": [
+    "12-shell_05",
+    "12-guitar_04",
+    "12-camera_05"
+  ],
+  "12-sweater_03": [
+    "12-shades_05",
+    "12-shell_05",
+    "12-cone_05"
+  ],
+  "12-bag_02": [
+    "12-hat_05",
+    "12-hat_03",
+    "12-clock_02"
+  ],
+  "12-guitar_03": [
+    "12-radio_05",
+    "12-mug_05"
+  ],
+  "12-camera_01": [
+    "12-clock_06",
+    "12-mug_05"
+  ],
+  "12-cookie_02": [
+    "12-camera_02",
+    "12-mug_03",
+    "12-mug_02",
+    "12-mug_04"
+  ],
+  "12-bottle_04": [
+    "12-bottle_03",
+    "12-mug_06",
+    "12-mug_04"
+  ],
+  "12-mug_04": [
+    "12-camera_02",
+    "12-bottle_03",
+    "12-mug_02"
+  ],
+  "12-bag_04": [
+    "12-boat_06",
+    "12-hat_01",
+    "12-camera_04"
+  ],
+  "12-bottle_02": [
+    "12-clock_01",
+    "12-camera_04"
+  ],
+  "12-camera_04": [
+    "12-clock_01"
+  ],
+  "12-mug_02": [
+    "12-camera_02",
+    "12-bottle_03",
+    "12-mug_03"
+  ],
+  "12-pencil_05": [
+    "12-boat_02",
+    "12-bottle_01"
+  ],
+  "12-camera_05": [
+    "12-shell_05",
+    "12-guitar_04"
+  ],
+  "12-car_06": [
+    "12-boat_06",
+    "12-hat_01",
+    "12-camera_03"
+  ],
+  "12-guitar_02": [
+    "12-hat_04",
+    "12-camera_03"
+  ],
+  "12-phones_06": [
+    "12-clock_05"
+  ],
+  "12-camera_03": [
+    "12-boat_06",
+    "12-hat_04",
+    "12-hat_01"
+  ],
+  "12-mug_03": [
+    "12-camera_02"
+  ],
+  "12-cone_03": [
+    "12-hat_06"
+  ],
+  "12-mug_05": [
+    "12-clock_06"
+  ],
+  "12-phones_02": [
+    "12-shades_06",
+    "12-shell_04"
+  ],
+  "12-gift_06": [
+    "12-shades_06",
+    "12-shell_04"
+  ],
+  "12-camera_06": [
+    "12-radio_04",
+    "12-clock_03",
+    "12-boat_05"
+  ],
+  "12-boat_05": [
+    "12-radio_04",
+    "12-clock_03"
+  ],
+  "12-guitar_06": [
+    "12-shades_04",
+    "12-radio_03",
+    "12-hat_02"
+  ],
+  "12-guitar_04": [
+    "12-radio_06",
+    "12-shell_05"
+  ],
+  "12-pencil_02": [
+    "12-shell_03",
+    "12-shell_02",
+    "12-shades_02"
+  ],
+  "12-cone_05": [
+    "12-shades_05"
+  ],
+  "12-clock_02": [
+    "12-hat_05",
+    "12-shades_05"
+  ],
+  "12-shades_02": [
+    "12-shell_03",
+    "12-shell_02"
+  ],
+  "12-hat_01": [
+    "12-boat_06"
+  ],
+  "12-mug_01": [
+    "12-boat_06"
+  ],
+  "12-shades_05": [
+    "12-hat_05"
+  ],
+  "12-bag_06": [
+    "12-radio_01"
+  ],
+  "12-guitar_05": [
+    "12-radio_05"
+  ],
+  "12-bottle_05": [
+    "12-radio_04"
+  ],
+  "12-clock_03": [
+    "12-radio_04"
+  ],
+  "12-boat_04": [
+    "12-radio_02",
+    "12-radio_04"
+  ],
+  "12-hat_03": [
+    "12-shell_01"
+  ],
+  "12-clock_04": [
+    "12-boat_03",
+    "12-shell_06"
+  ],
+  "12-shell_02": [
+    "12-shell_03"
+  ],
+  "12-shell_04": [
+    "12-shades_06"
+  ],
+  "12-cone_04": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02"
+  ],
+  "12-cone_02": [
+    "12-boat_01",
+    "12-radio_03",
+    "12-boat_02"
+  ],
+  "12-bottle_01": [
+    "12-boat_02"
+  ],
+  "12-hat_06": [
+    "12-shades_01",
+    "12-boat_03"
+  ],
+  "12-radio_04": [
+    "12-radio_02"
+  ],
+  "12-hat_02": [
+    "12-radio_03"
+  ],
+  "12-boat_02": [
+    "12-boat_01",
+    "12-radio_03"
+  ],
+  "12-radio_03": [
+    "12-boat_01"
+  ],
+  "13-car_05": [
+    "13-camera_05",
+    "13-clock_01",
+    "13-bag_06",
+    "13-pillow_04",
+    "13-bottle_04",
+    "13-sweater_06",
+    "13-plush_04",
+    "13-guitar_02",
+    "13-ball_05",
+    "13-jam_04",
+    "13-jam_01"
+  ],
+  "13-purse_05": [
+    "13-shades_01",
+    "13-radio_03",
+    "13-shell_01",
+    "13-mug_01",
+    "13-mug_05",
+    "13-ball_01",
+    "13-phones_02",
+    "13-car_04",
+    "13-jam_05",
+    "13-pad_02"
+  ],
+  "13-car_06": [
+    "13-shades_06",
+    "13-mug_02",
+    "13-sweater_03",
+    "13-cream_01",
+    "13-cream_03"
+  ],
+  "13-pad_05": [
+    "13-gift_05",
+    "13-mug_06",
+    "13-plush_03",
+    "13-ball_03",
+    "13-pad_03"
+  ],
+  "13-car_02": [
+    "13-camera_02",
+    "13-radio_04",
+    "13-bag_05",
+    "13-pillow_03",
+    "13-bag_06",
+    "13-bottle_04",
+    "13-plush_04",
+    "13-guitar_02",
+    "13-ball_05",
+    "13-purse_06"
+  ],
+  "13-pad_04": [
+    "13-shell_03",
+    "13-plant_03",
+    "13-bag_04",
+    "13-umbrella_03",
+    "13-shoe_05",
+    "13-phones_05",
+    "13-jam_06",
+    "13-cream_06",
+    "13-purse_02"
+  ],
+  "13-cookie_04": [
+    "13-book_04",
+    "13-boat_04",
+    "13-radio_06",
+    "13-gift_02",
+    "13-bottle_05",
+    "13-phones_03",
+    "13-cookie_05",
+    "13-purse_04"
+  ],
+  "13-pad_02": [
+    "13-clock_06",
+    "13-shell_01",
+    "13-fruit_06",
+    "13-pillow_06",
+    "13-guitar_03",
+    "13-purse_01",
+    "13-car_04"
+  ],
+  "13-jam_01": [
+    "13-boat_02",
+    "13-bag_06",
+    "13-pillow_04",
+    "13-bottle_04",
+    "13-sweater_06",
+    "13-sock_05",
+    "13-guitar_02",
+    "13-ball_05",
+    "13-jam_04"
+  ],
+  "13-purse_02": [
+    "13-shell_03",
+    "13-cone_03",
+    "13-plant_03",
+    "13-bag_04",
+    "13-umbrella_03",
+    "13-shoe_05",
+    "13-phones_05",
+    "13-cream_06"
+  ],
+  "13-cream_05": [
+    "13-shell_05",
+    "13-pencil_03",
+    "13-pencil_06",
+    "13-hat_05",
+    "13-bottle_03",
+    "13-sweater_02",
+    "13-cream_06"
+  ],
+  "13-cookie_06": [
+    "13-camera_04",
+    "13-hat_03",
+    "13-bag_03",
+    "13-guitar_04"
+  ],
+  "13-purse_04": [
+    "13-book_04",
+    "13-boat_04",
+    "13-radio_06",
+    "13-gift_02",
+    "13-bottle_05",
+    "13-sock_03",
+    "13-phones_03",
+    "13-cookie_05"
+  ],
+  "13-cream_03": [
+    "13-mug_02",
+    "13-sweater_03",
+    "13-ball_02",
+    "13-cream_01"
+  ],
+  "13-guitar_05": [
+    "13-camera_01",
+    "13-clock_05",
+    "13-book_06",
+    "13-book_05",
+    "13-pencil_04",
+    "13-cone_06",
+    "13-sock_01",
+    "13-plush_06",
+    "13-guitar_06"
+  ],
+  "13-jam_04": [
+    "13-camera_05",
+    "13-shades_05",
+    "13-clock_01",
+    "13-bag_06",
+    "13-pillow_04",
+    "13-bottle_04",
+    "13-sweater_06",
+    "13-plush_04",
+    "13-guitar_02",
+    "13-ball_05",
+    "13-cookie_02"
+  ],
+  "13-purse_01": [
+    "13-pillow_06",
+    "13-hat_04",
+    "13-bottle_02",
+    "13-guitar_03",
+    "13-cookie_01"
+  ],
+  "13-cookie_01": [
+    "13-clock_06",
+    "13-pillow_06",
+    "13-hat_04",
+    "13-plush_02",
+    "13-guitar_03"
+  ],
+  "13-guitar_06": [
+    "13-camera_01",
+    "13-clock_03",
+    "13-book_06",
+    "13-book_05",
+    "13-pencil_04",
+    "13-cone_06",
+    "13-sock_01",
+    "13-plush_06"
+  ],
+  "13-pad_03": [
+    "13-gift_05",
+    "13-mug_06",
+    "13-ball_03"
+  ],
+  "13-pad_01": [
+    "13-gift_06",
+    "13-fruit_02",
+    "13-sock_04",
+    "13-sock_06",
+    "13-ball_06"
+  ],
+  "13-cream_06": [
+    "13-shell_05",
+    "13-shell_03",
+    "13-pencil_02",
+    "13-umbrella_03",
+    "13-hat_05",
+    "13-bottle_03",
+    "13-sweater_02",
+    "13-shoe_05",
+    "13-phones_05"
+  ],
+  "13-ball_06": [
+    "13-gift_06",
+    "13-pencil_02",
+    "13-sock_06",
+    "13-phones_05"
+  ],
+  "13-jam_02": [
+    "13-shell_02",
+    "13-gift_01",
+    "13-pencil_01",
+    "13-bottle_05",
+    "13-sweater_04",
+    "13-phones_03"
+  ],
+  "13-purse_03": [
+    "13-boat_02",
+    "13-radio_01",
+    "13-boat_04",
+    "13-gift_02",
+    "13-pillow_04",
+    "13-sweater_06",
+    "13-sweater_01",
+    "13-sock_05",
+    "13-phones_03"
+  ],
+  "13-cookie_05": [
+    "13-book_04",
+    "13-radio_06",
+    "13-gift_02",
+    "13-bottle_05",
+    "13-sock_03",
+    "13-phones_03"
+  ],
+  "13-cookie_02": [
+    "13-camera_05",
+    "13-shades_05",
+    "13-clock_01",
+    "13-plant_02",
+    "13-pillow_03",
+    "13-bag_06",
+    "13-bottle_04",
+    "13-plush_04",
+    "13-ball_05"
+  ],
+  "13-cookie_03": [
+    "13-camera_02",
+    "13-radio_04",
+    "13-bag_05",
+    "13-pillow_03",
+    "13-guitar_02",
+    "13-phones_04",
+    "13-plush_01"
+  ],
+  "13-car_01": [
+    "13-boat_01",
+    "13-bag_01",
+    "13-bottle_01",
+    "13-pillow_01",
+    "13-phones_06"
+  ],
+  "13-plush_01": [
+    "13-camera_02",
+    "13-bag_05",
+    "13-pillow_03",
+    "13-guitar_02",
+    "13-phones_04"
+  ],
+  "13-purse_06": [
+    "13-radio_06",
+    "13-radio_04",
+    "13-bag_05",
+    "13-bag_06",
+    "13-pillow_04",
+    "13-bottle_04",
+    "13-guitar_02"
+  ],
+  "13-ball_05": [
+    "13-camera_05",
+    "13-shades_05",
+    "13-clock_01",
+    "13-bag_05",
+    "13-bag_06",
+    "13-pillow_04",
+    "13-bottle_04",
+    "13-sweater_06",
+    "13-plush_04",
+    "13-guitar_02"
+  ],
+  "13-jam_03": [
+    "13-camera_06",
+    "13-book_01",
+    "13-cone_04",
+    "13-ball_02",
+    "13-fruit_04"
+  ],
+  "13-fruit_03": [
+    "13-shell_06",
+    "13-fruit_01",
+    "13-shoe_01"
+  ],
+  "13-cream_02": [
+    "13-shades_02",
+    "13-book_02",
+    "13-camera_03",
+    "13-gift_03",
+    "13-pillow_02",
+    "13-phones_01"
+  ],
+  "13-guitar_03": [
+    "13-clock_06",
+    "13-pillow_06",
+    "13-hat_04",
+    "13-plush_02"
+  ],
+  "13-phones_01": [
+    "13-shades_02",
+    "13-book_02",
+    "13-hat_01",
+    "13-pillow_02",
+    "13-sweater_05",
+    "13-sock_02"
+  ],
+  "13-jam_05": [
+    "13-shades_01",
+    "13-shell_01",
+    "13-plant_02",
+    "13-mug_05",
+    "13-ball_01",
+    "13-phones_02"
+  ],
+  "13-car_04": [
+    "13-shades_01",
+    "13-radio_03",
+    "13-shell_01",
+    "13-mug_01",
+    "13-ball_01",
+    "13-phones_02"
+  ],
+  "13-guitar_02": [
+    "13-camera_02",
+    "13-radio_04",
+    "13-bag_05",
+    "13-pillow_03",
+    "13-bag_06",
+    "13-pillow_04",
+    "13-bottle_04",
+    "13-plush_04"
+  ],
+  "13-ball_03": [
+    "13-gift_05",
+    "13-plant_04",
+    "13-mug_06",
+    "13-plush_03"
+  ],
+  "13-jam_06": [
+    "13-plant_03",
+    "13-bag_04",
+    "13-umbrella_03",
+    "13-sweater_02",
+    "13-shoe_05"
+  ],
+  "13-fruit_04": [
+    "13-camera_06",
+    "13-book_01",
+    "13-cone_04",
+    "13-mug_02",
+    "13-ball_02"
+  ],
+  "13-shoe_05": [
+    "13-shell_05",
+    "13-shell_03",
+    "13-plant_03",
+    "13-bag_04",
+    "13-umbrella_03",
+    "13-hat_05",
+    "13-bottle_03",
+    "13-sweater_02"
+  ],
+  "13-phones_05": [
+    "13-shell_03",
+    "13-cone_03",
+    "13-gift_06",
+    "13-plant_03",
+    "13-pencil_02",
+    "13-umbrella_03",
+    "13-sock_06"
+  ],
+  "13-sweater_02": [
+    "13-shell_05",
+    "13-pencil_03",
+    "13-pencil_06",
+    "13-hat_05",
+    "13-bottle_03"
+  ],
+  "13-guitar_01": [
+    "13-clock_02",
+    "13-plant_01",
+    "13-umbrella_05",
+    "13-shoe_02"
+  ],
+  "13-phones_02": [
+    "13-shades_01",
+    "13-shell_01",
+    "13-plant_02",
+    "13-mug_05",
+    "13-ball_01"
+  ],
+  "13-cream_01": [
+    "13-shades_06",
+    "13-mug_02",
+    "13-sweater_03"
+  ],
+  "13-ball_02": [
+    "13-camera_06",
+    "13-book_01",
+    "13-cone_04",
+    "13-mug_02",
+    "13-sweater_03"
+  ],
+  "13-sock_04": [
+    "13-plant_06",
+    "13-fruit_02",
+    "13-pillow_06",
+    "13-bottle_02"
+  ],
+  "13-plush_02": [
+    "13-clock_06",
+    "13-bottle_06",
+    "13-pillow_06",
+    "13-hat_04"
+  ],
+  "13-bottle_02": [
+    "13-pencil_06",
+    "13-hat_04"
+  ],
+  "13-car_03": [
+    "13-mug_03",
+    "13-mug_04",
+    "13-gift_04",
+    "13-umbrella_01",
+    "13-umbrella_02",
+    "13-umbrella_06",
+    "13-hat_06",
+    "13-shoe_03"
+  ],
+  "13-hat_04": [
+    "13-pillow_06"
+  ],
+  "13-sock_02": [
+    "13-shades_02",
+    "13-hat_01",
+    "13-pillow_02",
+    "13-sweater_05"
+  ],
+  "13-shoe_03": [
+    "13-mug_03",
+    "13-mug_04",
+    "13-umbrella_01",
+    "13-umbrella_02",
+    "13-umbrella_06",
+    "13-hat_06",
+    "13-sweater_05"
+  ],
+  "13-sock_05": [
+    "13-boat_02",
+    "13-radio_01",
+    "13-sweater_06",
+    "13-shoe_06",
+    "13-sweater_01"
+  ],
+  "13-sweater_05": [
+    "13-shades_02",
+    "13-shell_04",
+    "13-umbrella_01",
+    "13-umbrella_06",
+    "13-hat_01",
+    "13-pillow_02",
+    "13-hat_06"
+  ],
+  "13-fruit_05": [
+    "13-shades_04",
+    "13-radio_05",
+    "13-plant_05",
+    "13-shoe_04"
+  ],
+  "13-cream_04": [
+    "13-shell_02",
+    "13-radio_02",
+    "13-sweater_04"
+  ],
+  "13-phones_03": [
+    "13-book_04",
+    "13-boat_04",
+    "13-gift_02",
+    "13-gift_01",
+    "13-pencil_01",
+    "13-bottle_05",
+    "13-sweater_04"
+  ],
+  "13-shoe_01": [
+    "13-shades_03",
+    "13-shell_06",
+    "13-radio_05",
+    "13-cone_01",
+    "13-cone_05",
+    "13-fruit_01",
+    "13-shoe_06"
+  ],
+  "13-sweater_01": [
+    "13-boat_02",
+    "13-radio_01",
+    "13-boat_04",
+    "13-gift_02",
+    "13-pillow_04",
+    "13-fruit_01",
+    "13-sweater_06",
+    "13-shoe_06"
+  ],
+  "13-phones_06": [
+    "13-bag_01",
+    "13-bottle_01",
+    "13-pillow_01"
+  ],
+  "13-sock_03": [
+    "13-book_04",
+    "13-boat_04",
+    "13-radio_06",
+    "13-gift_02",
+    "13-pillow_04",
+    "13-sweater_06"
+  ],
+  "13-plush_04": [
+    "13-camera_05",
+    "13-shades_05",
+    "13-clock_01",
+    "13-plant_02",
+    "13-bag_05",
+    "13-pillow_03",
+    "13-bag_06",
+    "13-bottle_04"
+  ],
+  "13-pillow_01": [
+    "13-boat_01",
+    "13-bag_01",
+    "13-bottle_01"
+  ],
+  "13-sweater_06": [
+    "13-book_04",
+    "13-boat_02",
+    "13-radio_01",
+    "13-boat_04",
+    "13-gift_02",
+    "13-pillow_04"
+  ],
+  "13-pad_06": [
+    "13-mug_04",
+    "13-gift_04",
+    "13-pillow_05",
+    "13-hat_03",
+    "13-bag_03"
+  ],
+  "13-guitar_04": [
+    "13-camera_04",
+    "13-pillow_05",
+    "13-hat_03",
+    "13-bag_03"
+  ],
+  "13-bottle_04": [
+    "13-camera_02",
+    "13-camera_05",
+    "13-clock_01",
+    "13-radio_04",
+    "13-bag_05",
+    "13-pillow_03",
+    "13-bag_06"
+  ],
+  "13-pillow_04": [
+    "13-book_04",
+    "13-boat_02",
+    "13-radio_01",
+    "13-boat_04",
+    "13-radio_06",
+    "13-gift_02",
+    "13-bag_06"
+  ],
+  "13-plush_05": [
+    "13-bag_02"
+  ],
+  "13-bottle_03": [
+    "13-shell_05",
+    "13-pencil_03",
+    "13-pencil_06",
+    "13-hat_05"
+  ],
+  "13-shoe_04": [
+    "13-camera_06",
+    "13-shades_04",
+    "13-plant_05",
+    "13-hat_02"
+  ],
+  "13-hat_06": [
+    "13-umbrella_01",
+    "13-umbrella_02",
+    "13-umbrella_06",
+    "13-hat_01"
+  ],
+  "13-pillow_02": [
+    "13-shades_02",
+    "13-hat_01"
+  ],
+  "13-fruit_02": [
+    "13-book_02",
+    "13-plant_06"
+  ],
+  "13-hat_01": [
+    "13-shell_04",
+    "13-umbrella_01",
+    "13-umbrella_06"
+  ],
+  "13-plush_03": [
+    "13-plant_04",
+    "13-mug_06"
+  ],
+  "13-bag_03": [
+    "13-camera_06",
+    "13-camera_04",
+    "13-book_01",
+    "13-mug_04",
+    "13-gift_04",
+    "13-pillow_05",
+    "13-hat_03"
+  ],
+  "13-hat_02": [
+    "13-plant_05"
+  ],
+  "13-bottle_01": [
+    "13-bag_01"
+  ],
+  "13-umbrella_06": [
+    "13-shell_04",
+    "13-mug_03",
+    "13-umbrella_02"
+  ],
+  "13-bag_02": [
+    "13-plant_04"
+  ],
+  "13-ball_01": [
+    "13-shades_01",
+    "13-shell_01",
+    "13-plant_02",
+    "13-mug_05"
+  ],
+  "13-sock_06": [
+    "13-cone_03",
+    "13-gift_06",
+    "13-pencil_02"
+  ],
+  "13-phones_04": [
+    "13-camera_02",
+    "13-pencil_05",
+    "13-bag_05",
+    "13-pillow_03"
+  ],
+  "13-bag_06": [
+    "13-camera_02",
+    "13-camera_05",
+    "13-clock_01",
+    "13-radio_04",
+    "13-bag_05",
+    "13-pillow_03"
+  ],
+  "13-pillow_03": [
+    "13-camera_02",
+    "13-camera_05",
+    "13-clock_01",
+    "13-plant_02",
+    "13-bag_05"
+  ],
+  "13-hat_05": [
+    "13-shell_05",
+    "13-pencil_03",
+    "13-pencil_06"
+  ],
+  "13-hat_03": [
+    "13-camera_04",
+    "13-mug_03",
+    "13-mug_04",
+    "13-gift_04",
+    "13-pillow_05"
+  ],
+  "13-umbrella_03": [
+    "13-shell_03",
+    "13-plant_03",
+    "13-bag_04"
+  ],
+  "13-umbrella_04": [
+    "13-boat_03",
+    "13-boat_05",
+    "13-clock_04",
+    "13-shades_04",
+    "13-plant_03",
+    "13-bag_04"
+  ],
+  "13-sweater_04": [
+    "13-shell_02",
+    "13-radio_02",
+    "13-gift_01",
+    "13-pencil_01"
+  ],
+  "13-shoe_02": [
+    "13-clock_02",
+    "13-plant_01",
+    "13-umbrella_05"
+  ],
+  "13-plush_06": [
+    "13-camera_01",
+    "13-clock_03",
+    "13-book_06",
+    "13-book_03",
+    "13-book_05",
+    "13-pencil_04",
+    "13-cone_06"
+  ],
+  "13-sock_01": [
+    "13-clock_05",
+    "13-book_06",
+    "13-cone_02",
+    "13-cone_06"
+  ],
+  "13-fruit_06": [
+    "13-mug_01"
+  ],
+  "13-ball_04": [
+    "13-boat_06",
+    "13-book_02",
+    "13-camera_03",
+    "13-gift_03"
+  ],
+  "13-pillow_05": [
+    "13-mug_04",
+    "13-gift_04"
+  ],
+  "13-cone_06": [
+    "13-clock_05",
+    "13-book_06",
+    "13-book_03",
+    "13-pencil_04",
+    "13-cone_02"
+  ],
+  "13-mug_06": [
+    "13-gift_05"
+  ],
+  "13-umbrella_02": [
+    "13-cone_03",
+    "13-mug_03",
+    "13-mug_04"
+  ],
+  "13-gift_04": [
+    "13-mug_03",
+    "13-mug_04"
+  ],
+  "13-sweater_03": [
+    "13-shades_06",
+    "13-mug_02"
+  ],
+  "13-bottle_05": [
+    "13-boat_04",
+    "13-gift_02",
+    "13-gift_01"
+  ],
+  "13-pencil_01": [
+    "13-gift_01"
+  ],
+  "13-pencil_06": [
+    "13-shell_05",
+    "13-pencil_03"
+  ],
+  "13-mug_04": [
+    "13-mug_03"
+  ],
+  "13-bag_04": [
+    "13-boat_03",
+    "13-boat_05",
+    "13-clock_04",
+    "13-shades_04",
+    "13-shell_03",
+    "13-plant_03"
+  ],
+  "13-pencil_04": [
+    "13-camera_01",
+    "13-book_03",
+    "13-book_05"
+  ],
+  "13-shoe_06": [
+    "13-shades_03",
+    "13-cone_01",
+    "13-cone_05"
+  ],
+  "13-fruit_01": [
+    "13-boat_02",
+    "13-shell_06",
+    "13-cone_05"
+  ],
+  "13-pencil_02": [
+    "13-gift_06"
+  ],
+  "13-cone_04": [
+    "13-camera_06",
+    "13-book_01"
+  ],
+  "13-bag_05": [
+    "13-camera_02",
+    "13-radio_04"
+  ],
+  "13-gift_02": [
+    "13-book_04",
+    "13-boat_04",
+    "13-radio_06"
+  ],
+  "13-gift_01": [
+    "13-shell_02",
+    "13-radio_02",
+    "13-boat_04"
+  ],
+  "13-plant_03": [
+    "13-boat_03",
+    "13-boat_05",
+    "13-clock_04",
+    "13-shades_04",
+    "13-shell_03",
+    "13-cone_03"
+  ],
+  "13-plant_05": [
+    "13-radio_05"
+  ],
+  "13-cone_01": [
+    "13-clock_05",
+    "13-shades_03",
+    "13-radio_05"
+  ],
+  "13-cone_03": [
+    "13-shell_03"
+  ],
+  "13-mug_02": [
+    "13-shades_06"
+  ],
+  "13-umbrella_01": [
+    "13-shell_04"
+  ],
+  "13-cone_02": [
+    "13-clock_05",
+    "13-book_06",
+    "13-book_03"
+  ],
+  "13-book_05": [
+    "13-camera_01",
+    "13-clock_03",
+    "13-book_03"
+  ],
+  "13-mug_05": [
+    "13-shell_01"
+  ],
+  "13-cone_05": [
+    "13-shades_03",
+    "13-shell_06"
+  ],
+  "13-mug_01": [
+    "13-radio_03"
+  ],
+  "13-shell_01": [
+    "13-radio_03"
+  ],
+  "13-radio_01": [
+    "13-boat_02"
+  ],
+  "13-radio_03": [
+    "13-shades_01"
+  ],
+  "13-gift_03": [
+    "13-boat_06",
+    "13-book_02",
+    "13-camera_03"
+  ],
+  "13-radio_06": [
+    "13-book_04"
+  ],
+  "13-boat_04": [
+    "13-book_04"
+  ],
+  "13-bag_01": [
+    "13-boat_01"
+  ],
+  "13-shades_04": [
+    "13-boat_03",
+    "13-boat_05",
+    "13-clock_04"
+  ],
+  "13-plant_02": [
+    "13-camera_05",
+    "13-shades_05",
+    "13-clock_01"
+  ],
+  "13-camera_03": [
+    "13-boat_06",
+    "13-book_02"
+  ],
+  "13-clock_04": [
+    "13-boat_03",
+    "13-boat_05"
+  ],
+  "13-pencil_03": [
+    "13-shell_05"
+  ],
+  "13-book_02": [
+    "13-shades_02",
+    "13-boat_06"
+  ],
+  "13-umbrella_05": [
+    "13-clock_02"
+  ],
+  "13-plant_01": [
+    "13-clock_02"
+  ],
+  "13-clock_01": [
+    "13-camera_05",
+    "13-shades_05"
+  ],
+  "13-boat_05": [
+    "13-boat_03"
+  ],
+  "13-book_06": [
+    "13-clock_05"
+  ],
+  "13-shades_03": [
+    "13-clock_05"
+  ],
+  "13-shades_05": [
+    "13-camera_05"
+  ],
+  "13-radio_02": [
+    "13-shell_02"
+  ],
+  "13-radio_04": [
+    "13-camera_02"
+  ],
+  "13-pillow_06": [
+    "13-clock_06"
+  ],
+  "13-bottle_06": [
+    "13-clock_06"
+  ],
+  "13-book_01": [
+    "13-camera_06"
+  ],
+  "13-book_03": [
+    "13-camera_01"
+  ],
+  "13-clock_03": [
+    "13-camera_01"
   ]
 }

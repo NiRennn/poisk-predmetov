@@ -21,10 +21,13 @@ const text = {
   pause: "Пауза",
   resume: "Продолжить",
   restart: "Повторить",
+  again: "Начать заново?",
+  resetInfo: "Текущая попытка и купленные для неё улучшения будут сброшены.",
   home: "Домой",
   won: "GREAT!",
   lost: "Нет свободных ходов",
   next: "Следующая комната",
+  coastOpen: "Побережье открыто!",
   sound: "Звук",
   music: "Музыка",
   vibration: "Вибрация",
@@ -35,7 +38,6 @@ const text = {
   found: "Собрано",
   done: "Пройдено",
   empty: "Здесь появятся результаты после первой уборки",
-  blocked: "Сначала уберите верхний предмет",
   full: "Лоток заполнен. Выберите предмет для открытой коробки.",
   loading: "Открываем комнату…",
   error: "Не удалось открыть комнату",
@@ -46,7 +48,7 @@ const text = {
   lesson: [
     [
       "Собери по 3 вещи",
-      "Нажми на красную туфельку. Она сама полетит в коробку «Обувь».",
+      "Нажми на красную туфельку. Чтобы увидеть, какие вещи нужны, нажми на «i» у коробки.",
     ],
     [
       "Освободи котёнка",
@@ -58,11 +60,11 @@ const text = {
     ],
     [
       "Осмотри комнату",
-      "Проведи в сторону, чтобы увидеть больше вещей. Для приближения раздвинь два пальца.",
+      "Раздвинь два пальца, чтобы приблизить комнату. Сведи их, чтобы отдалить. Проведи в сторону, чтобы осмотреться.",
     ],
   ],
   desktopPan:
-    "Перетащи комнату мышью, чтобы найти другие вещи. Колёсико меняет масштаб.",
+    "Крути колёсико мыши, чтобы приблизить или отдалить комнату. Перетащи её в сторону.",
   ready: "Теперь твоя очередь! Собери ещё 6 вещей, чтобы открыть спальню.",
 };
 export interface BrandConfig {
@@ -127,10 +129,13 @@ const en: typeof text = {
   pause: "Pause",
   resume: "Resume",
   restart: "Retry",
+  again: "Start over?",
+  resetInfo: "This will reset the current attempt and its upgrades.",
   home: "Home",
   won: "GREAT!",
   lost: "No moves left",
   next: "Next room",
+  coastOpen: "Seaside unlocked!",
   sound: "Sound",
   music: "Music",
   vibration: "Vibration",
@@ -141,7 +146,6 @@ const en: typeof text = {
   found: "Found",
   done: "Completed",
   empty: "Finish a room to see your scores",
-  blocked: "Remove the top item first",
   full: "Tray full. Pick an item for an open box.",
   loading: "Loading…",
   error: "Could not load room",
@@ -152,7 +156,7 @@ const en: typeof text = {
   lesson: [
     [
       "Collect three per box",
-      "Tap the red shoe. It will fly into the Shoes box.",
+      "Tap the red shoe. Tap the “i” on a box to see which items you need.",
     ],
     [
       "Free the kitten",
@@ -164,7 +168,7 @@ const en: typeof text = {
     ],
     [
       "Explore the room",
-      "Drag sideways to see more items. Spread two fingers to zoom in.",
+      "Spread two fingers to zoom in and pinch to zoom out. Swipe sideways to explore.",
     ],
   ],
   desktopPan:
@@ -175,7 +179,7 @@ const russianRooms = levels.map((l) => l.name);
 const englishCatalog = Object.fromEntries(
   Object.keys(catalog).map((k, i) => [
     k,
-    "Books,Mugs,Pillows,Shoes,Socks,Toys,Cars,Pencils,Bags,Headsets,Plants,Clocks,Cameras,Creams,Bottles,Plates,Fruit,Cookies,Hats,Gifts,Purses,Guitars,Balls,Sweaters,Gamepads,Radios,Umbrellas,Mitts,Kettles,Pots,Spatulas,Toasters,Jam,Cupcakes,Veggies,Milk".split(
+    "Books,Mugs,Pillows,Shoes,Socks,Toys,Cars,Pencils,Bags,Headsets,Plants,Clocks,Cameras,Creams,Bottles,Plates,Fruit,Cookies,Hats,Gifts,Purses,Guitars,Balls,Sweaters,Gamepads,Radios,Umbrellas,Mitts,Kettles,Pots,Spatulas,Toasters,Jam,Cupcakes,Veggies,Milk,Shells,Sailboats,Sunglasses,Ice cream".split(
       ",",
     )[i],
   ]),
@@ -198,6 +202,12 @@ export function setLanguage(lang: string) {
               "Playroom",
               "Bakery",
               "Music loft",
+              "Sunny beach",
+              "Pier",
+              "Gelateria",
+              "Art studio",
+              "Sailboat",
+              "Lighthouse",
             ][i] ?? russianRooms[i])
           : russianRooms[i]),
   );

@@ -1,3 +1,4 @@
+import { HeaderButton } from "./HeaderButton";
 import { useState } from "react";
 import { brand, t } from "../brands/config";
 import { progressStore, settingsStore } from "./store";
@@ -11,6 +12,11 @@ const rows = [
   [5, 4, 3],
   [7, 6, 8],
 ];
+const coastRows = [
+  [9, 10],
+  [11, 12],
+  [13, 14],
+];
 export function House({
   close,
   play,
@@ -21,20 +27,42 @@ export function House({
   const { best, unlocked, runs, recent } = progressStore();
   const en = settingsStore((s) => s.language === "en");
   const [selected, set] = useState(recent ?? unlocked - 1);
-  const sum = Object.values(best).reduce((a, r) => a + (r.stars ?? 1), 0);
+  const coast = selected >= 9;
+  const area = coast ? coastRows : rows;
+  const sum = area
+    .flat()
+    .reduce((a, n) => a + (best[n] ? (best[n].stars ?? 1) : 0), 0);
+  const houseTitle = en ? "My house" : "Мой дом",
+    seaTitle = en ? "Seaside" : "Побережье";
   return (
-    <div className={c.map} role="dialog" aria-label={t.rooms}>
+    <div
+      className={c.map}
+      data-coast={coast || undefined}
+      role="dialog"
+      aria-label={t.rooms}
+    >
       <div className={c.top}>
-        <button className={d.icon} aria-label={t.back} onClick={close}>
-          ‹
-        </button>
-        <strong>{en ? "My house" : "Мой дом"}</strong>
+        <HeaderButton name="back" onClick={close} />
+        <strong>{coast ? seaTitle : houseTitle}</strong>
         <span>
-          ⭐ {sum}/{brand.levels.length * 3}
+          ⭐ {sum}/{area.flat().length * 3}
         </span>
       </div>
-      <div className={c.house}>
-        {rows.map((row, y) =>
+      <button
+        className={c.switchMap}
+        disabled={unlocked <= 9}
+        onClick={() => set(coast ? 8 : unlocked - 1)}
+      >
+        {coast
+          ? "‹ " + houseTitle
+          : unlocked > 9
+            ? seaTitle + " ›"
+            : en
+              ? "Seaside after level 9"
+              : "Побережье после уровня 9"}
+      </button>
+      <div className={coast ? c.sea : c.house}>
+        {area.map((row, y) =>
           row.map((n, x) => {
             const r = best[n],
               locked = n >= unlocked;
@@ -46,12 +74,16 @@ export function House({
                 data-done={!!r}
                 aria-label={`${n + 1}. ${brand.levels[n].name}`}
                 aria-pressed={n === selected}
-                style={{
-                  left: [3, 35.6, 66][x] + "%",
-                  top: [65.4, 42, 19.8][y] + "%",
-                  height: [24.3, 21.8, 20.5][y] + "%",
-                  width: [30.7, 28.5, 31][x] + "%",
-                }}
+                style={
+                  coast
+                    ? { left: (x ? 75 : 24) + "%", top: [72, 52, 29][y] + "%" }
+                    : {
+                        left: [3, 35.6, 66][x] + "%",
+                        top: [65.4, 42, 19.8][y] + "%",
+                        height: [24.3, 21.8, 20.5][y] + "%",
+                        width: [30.7, 28.5, 31][x] + "%",
+                      }
+                }
                 onClick={() => set(n)}
               >
                 <strong>{n + 1}</strong>
@@ -69,7 +101,7 @@ export function House({
                   </svg>
                 ) : r ? (
                   <Stars count={r.stars ?? 1} />
-                ) : (
+                ) : coast ? null : (
                   <img src="/default/peek.webp" alt="" />
                 )}
               </button>

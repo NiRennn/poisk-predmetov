@@ -13,17 +13,19 @@ import {
 } from "pixi.js";
 import c from "../ui.module.css";
 import { brand, t } from "../brands/config";
-import {
-  gameStore as game,
-  commit,
-  finishTutorial,
-  checkpoint,
-  cleanItem,
-} from "./store";
+import { gameStore as game, commit, finishTutorial, checkpoint } from "./store";
 import { dustyTexture, puff } from "./effects";
 import { Tutorial } from "./Tutorial";
 import { tutorialItems, panStep } from "./lesson";
-import { blocker, move, slot, type Item, type Level } from "./engine";
+import {
+  blocker,
+  move,
+  slot,
+  wipe,
+  type Board,
+  type Item,
+  type Level,
+} from "./engine";
 import { sound } from "../features/audio";
 
 function alphaHit(texture: Texture) {
@@ -103,17 +105,16 @@ async function mount(
 
   let w = 0,
     h = 0,
-    frame = 0,
     timer = 0;
-  function animate(ms: number, draw: (p: number) => void) {
+  function animate(ms: number, draw: (p: number) => void, render = true) {
     return new Promise<void>((resolve) => {
       const start = performance.now();
       function tick(now: number) {
         if (signal.aborted) return;
-        const p = Math.min(1, (now - start) / ms);
+        const p = Math.max(0, Math.min(1, (now - start) / ms));
         draw(p);
-        app.render();
-        if (p < 1) frame = requestAnimationFrame(tick);
+        if (render) app.render();
+        if (p < 1) requestAnimationFrame(tick);
         else resolve();
       }
       tick(start);
@@ -130,8 +131,10 @@ async function mount(
     };
   }
   // A flight is in screen coordinates above the HUD. Only the room follows the camera.
-  const airborne = new Set<Sprite>();
-  let check: { graphic: Graphics; item: Item } | undefined;
+  // Reserve destinations at tap time. Only HUD updates wait for earlier arrivals.
+  let reserved: Board | undefined;
+  let arrivals = Promise.resolve();
+  let pending = 0;
   function fly(
     s: Sprite,
     to: { x: number; y: number; width?: number; tilt?: number; rim?: number },
@@ -157,7 +160,6 @@ async function mount(
     layer.style.cssText =
       "position:absolute;inset:0 auto auto 0;z-index:3;pointer-events:none;transform-origin:0 0";
     el.append(layer);
-    airborne.add(s);
     s.visible = false;
     sync();
     const box = to.rim !== undefined;
@@ -169,41 +171,45 @@ async function mount(
       signal.removeEventListener("abort", cleanup);
     }
     signal.addEventListener("abort", cleanup, { once: true });
-    return animate(box ? 540 : 420, (p) => {
-      const travel = Math.min(1, p / (box ? 0.76 : 1));
-      const u = travel * travel * (3 - 2 * travel);
-      const drop = box ? Math.max(0, (p - 0.76) / 0.24) : 0;
-      const centerX = x + (to.x - x) * u;
-      const centerY =
-        y +
-        (to.y - y) * u -
-        (box ? size * 0.72 * u : 0) -
-        Math.min(60, h * 0.085) * Math.sin(Math.PI * travel) +
-        drop * drop * size * 0.72;
-      const edge =
-        width * (1 - u + 0.15 * Math.sin(Math.PI * travel)) + size * u;
-      const tilt = angle * (1 - u) + (to.tilt ?? 0) * u;
-      layer.style.transform =
-        "translate(" +
-        centerX +
-        "px," +
-        centerY +
-        "px) rotate(" +
-        tilt +
-        "deg) scale(" +
-        edge / f.width +
-        ") translate(-50%,-50%)";
-      if (drop > 0) {
-        const cut = 50 + ((rim - centerY) * 100) / edge;
-        const slope = Math.tan((tilt * Math.PI) / 180) * 50;
-        layer.style.clipPath =
-          "polygon(0 0,100% 0,100% " +
-          (cut - slope) +
-          "%,0 " +
-          (cut + slope) +
-          "%)";
-      }
-    }).then(cleanup);
+    return animate(
+      box ? 540 : 420,
+      (p) => {
+        const travel = Math.min(1, p / (box ? 0.76 : 1));
+        const u = travel * travel * (3 - 2 * travel);
+        const drop = box ? Math.max(0, (p - 0.76) / 0.24) : 0;
+        const centerX = x + (to.x - x) * u;
+        const centerY =
+          y +
+          (to.y - y) * u -
+          (box ? size * 0.72 * u : 0) -
+          Math.min(60, h * 0.085) * Math.sin(Math.PI * travel) +
+          drop * drop * size * 0.72;
+        const edge =
+          width * (1 - u + 0.15 * Math.sin(Math.PI * travel)) + size * u;
+        const tilt = angle * (1 - u) + (to.tilt ?? 0) * u;
+        layer.style.transform =
+          "translate(" +
+          centerX +
+          "px," +
+          centerY +
+          "px) rotate(" +
+          tilt +
+          "deg) scale(" +
+          edge / f.width +
+          ") translate(-50%,-50%)";
+        if (drop > 0) {
+          const cut = 50 + ((rim - centerY) * 100) / edge;
+          const slope = Math.tan((tilt * Math.PI) / 180) * 50;
+          layer.style.clipPath =
+            "polygon(0 0,100% 0,100% " +
+            (cut - slope) +
+            "%,0 " +
+            (cut + slope) +
+            "%)";
+        }
+      },
+      false,
+    ).then(cleanup);
   }
   function mouth(index: number, position: number) {
     const r = el
@@ -222,9 +228,10 @@ async function mount(
     };
   }
   async function pick(i: Item) {
-    const { board, busy, status, tutorial, found } = game.getState();
-    if (busy || status !== "playing") return;
-    if (tutorial && i.spriteId !== tutorialItems[found]) return;
+    const g = game.getState();
+    const board = reserved ?? g.board;
+    if (g.status !== "playing" || !board.items.includes(i)) return;
+    if (g.tutorial && i.spriteId !== tutorialItems[g.found + pending]) return;
     clearTimeout(timer);
     if (board.dust.includes(i.id) && !blocker(board, i)) {
       game.setState({ notice: t.dust });
@@ -237,8 +244,7 @@ async function mount(
       const over = blocker(board, i);
       sound("wrong");
       game.setState({
-        busy: true,
-        notice: over ? t.blocked : t.full,
+        notice: over ? "" : t.full,
       });
       const focus = over ?? i;
       const sprite = sprites.get(focus.id)!;
@@ -247,10 +253,12 @@ async function mount(
         (p) =>
           (sprite.x = focus.x * side - panX + 5 * Math.sin(4 * Math.PI * p)),
       );
-      game.setState({ busy: false });
-      timer = window.setTimeout(() => game.setState({ notice: "" }), 1500);
+      if (!over)
+        timer = window.setTimeout(() => game.setState({ notice: "" }), 1500);
       return;
     }
+    reserved = next;
+    pending++;
     game.setState({ busy: true, notice: "" });
     sound("pick");
     const k = slot(board, i),
@@ -258,26 +266,22 @@ async function mount(
         k < 0
           ? '[data-cell="' + board.buffer.length + '"]'
           : '[data-box="' + k + '"]';
-    if (k >= 0) {
-      const mark = app.stage.addChild(new Graphics());
-      mark
-        .moveTo(-10, 0)
-        .lineTo(-3, 7)
-        .lineTo(11, -8)
-        .stroke({ color: 0x385921, width: 7, cap: "round", join: "round" })
-        .moveTo(-10, 0)
-        .lineTo(-3, 7)
-        .lineTo(11, -8)
-        .stroke({ color: 0x8bef21, width: 4, cap: "round", join: "round" });
-      check = { graphic: mark, item: i };
-      const flight = fly(s, mouth(k, board.boxes[k]!.contents.length));
-
+    const flight = fly(
+      s,
+      k >= 0 ? mouth(k, board.boxes[k]!.contents.length) : target(selector),
+    );
+    arrivals = arrivals.then(async () => {
       await flight;
-      if (signal.aborted) return;
-      mark.destroy();
-      check = undefined;
-      sync();
-    } else await fly(s, target(selector));
+      if (!signal.aborted) await land(i, board, next, k, selector);
+    });
+  }
+  async function land(
+    i: Item,
+    board: Board,
+    next: Board,
+    k: number,
+    selector: string,
+  ) {
     const destination =
       el.parentElement?.parentElement?.querySelector(selector);
     destination?.animate(
@@ -358,8 +362,10 @@ async function mount(
     }
     if (!signal.aborted) {
       canvas.style.clipPath = "inset(" + top + "px 0 0 0)";
-      airborne.clear();
-      commit(next);
+      pending--;
+      const dust = reserved!.dust;
+      if (!pending) reserved = undefined;
+      commit({ ...next, dust }, pending > 0);
     }
   }
   for (const i of ordered) {
@@ -371,10 +377,9 @@ async function mount(
       s.on("pointerdown", () => {
         const g = game.getState();
         if (
-          !g.busy &&
           g.status === "playing" &&
-          g.board.dust.includes(i.id) &&
-          !blocker(g.board, i)
+          (reserved ?? g.board).dust.includes(i.id) &&
+          !blocker(reserved ?? g.board, i)
         )
           wipeTarget = i;
       });
@@ -481,9 +486,16 @@ async function mount(
         const s = sprites.get(wipeTarget.id)!;
         if (
           swiped >= Math.min(42, s.width * 0.42) &&
-          game.getState().board.dust.includes(wipeTarget.id)
+          (reserved ?? game.getState().board).dust.includes(wipeTarget.id)
         ) {
-          cleanItem(wipeTarget.id);
+          const g = game.getState();
+          const cleaned = wipe(reserved ?? g.board, wipeTarget.id);
+          if (reserved) reserved = cleaned;
+          game.setState({
+            board: { ...g.board, dust: cleaned.dust },
+            notice: "",
+          });
+          checkpoint();
           puff(el, s.x, s.y, s.width);
           sound("pick");
         }
@@ -602,20 +614,18 @@ async function mount(
     room.position.set(-panX, top - panY - side * 0.28);
     canvas.dataset.pan = [panX, panY, side, top].join(",");
 
-    if (check)
-      check.graphic.position.set(
-        side * check.item.x - panX,
-        top + side * check.item.y - panY,
-      );
+    const visibleBoard = reserved ?? g.board;
     shadows.clear();
     for (const i of ordered) {
       const s = sprites.get(i.id)!;
-      s.visible = g.board.items.includes(i) && !airborne.has(s);
+      s.visible = visibleBoard.items.includes(i);
       if (!s.visible) continue;
       s.position.set(side * i.x - panX, top + side * i.y - panY);
       const skin = dust.get(i.id);
       if (skin)
-        s.texture = g.board.dust.includes(i.id) ? skin.coated : skin.original;
+        s.texture = visibleBoard.dust.includes(i.id)
+          ? skin.coated
+          : skin.original;
       const p = clamp(entrance * 1.65 - i.y * 0.65, 1);
       s.width = s.height =
         i.scale *
@@ -630,7 +640,7 @@ async function mount(
       s.tint =
         target && i !== target
           ? 0x99827b
-          : blocker(g.board, i)
+          : blocker(visibleBoard, i)
             ? 0xf3e7d9
             : 0xffffff;
     }
@@ -691,7 +701,6 @@ async function mount(
       cancelAnimationFrame(coast);
       cancelAnimationFrame(intro);
       for (const { coated } of dust.values()) coated.destroy(true);
-      cancelAnimationFrame(frame);
       destroy();
     },
     { once: true },

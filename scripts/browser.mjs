@@ -87,8 +87,8 @@ try {
         .filter({ hasText: category })
         .waitFor();
       await p.getByText("360", { exact: true }).waitFor();
-      await click("Настройки");
       await click("Повторить");
+      await p.getByRole("dialog").getByText("Повторить").click();
     }
     let b = start(l);
     let peak = 0;
